@@ -1,33 +1,19 @@
 import Papa from "papaparse";
 
 let sqlPromise = null;
-let wasmUrl = null;
+let wasmUrl = "https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.11.0/sql-wasm.wasm";
 
 export function setWasmUrl(url) {
   wasmUrl = url;
   sqlPromise = null;
 }
 
-async function resolveWasmPath() {
-  if (wasmUrl) return wasmUrl;
-  const isBrowser =
-    typeof window !== "undefined" && typeof window.document !== "undefined";
-  if (isBrowser)
-    return "https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.11.0/sql-wasm.wasm";
-  const { createRequire } = await import("node:module");
-  const require = createRequire(import.meta.url);
-  const sqlJsPath = require.resolve("sql.js");
-  const { dirname, join } = await import("node:path");
-  return join(dirname(sqlJsPath), "sql-wasm.wasm");
-}
-
 async function getSqlJs() {
   if (!sqlPromise) {
     sqlPromise = (async () => {
-      const locator = await resolveWasmPath();
       const mod = await import("sql.js");
       const initSqlJs = mod.default;
-      return initSqlJs({ locateFile: () => locator });
+      return initSqlJs({ locateFile: () => wasmUrl });
     })();
   }
   return sqlPromise;
