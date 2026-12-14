@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test Datasets Catalog</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: #f5f5f5;
+    color: #333;
+    padding: 2rem;
+  }
+
+  h1 {
+    text-align: center;
+    margin-bottom: 0.5rem;
+    font-size: 1.8rem;
+  }
+
+  .subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 2rem;
+  }
+
+  .catalog {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+    padding: 1.5rem;
+    cursor: pointer;
+    transition: box-shadow 0.15s;
+  }
+
+  .card:hover {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+  }
+
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 0.75rem;
+  }
+
+  .card-header h2 {
+    font-size: 1.3rem;
+  }
+
+  .card-header .date {
+    font-size: 0.85rem;
+    color: #888;
+  }
+
+  .description {
+    color: #555;
+    margin-bottom: 1rem;
+  }
+
+  .stats {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  .stat {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .stat-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: #888;
+    letter-spacing: 0.05em;
+  }
+
+  .stat-value {
+    font-size: 1.2rem;
+    font-weight: 600;
+  }
+
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .links a {
+    display: inline-block;
+    padding: 0.35rem 0.75rem;
+    background: #e8f0fe;
+    color: #1a73e8;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: background 0.15s;
+  }
+
+  .links a:hover {
+    background: #d2e3fc;
+  }
+
+  .csv-path {
+    font-size: 0.8rem;
+    color: #888;
+    margin-top: 0.75rem;
+    font-family: monospace;
+  }
+
+  .card.selected {
+    border: 2px solid #1a73e8;
+    padding: calc(1.5rem - 2px);
+  }
+
+  .btn-delete {
+    background: #fff;
+    color: #d93025;
+    border: 1px solid #d93025;
+  }
+
+  .btn-delete:hover { background: #fce8e6; }
+
+  .btn-save {
+    background: #34a853;
+    color: #fff;
+  }
+
+  .btn-save:hover { background: #2d8e47; }
+
+  .btn-download {
+    background: #ff9800;
+    color: #fff;
+  }
+
+  .btn-download:hover { background: #e68900; }
+
+  .form-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+  }
+
+  .form-title-row h2 { margin: 0; }
+
+  .dirty-notice {
+    display: none;
+    font-size: 0.85rem;
+    color: #d93025;
+    font-weight: 500;
+  }
+
+  #add-form {
+    max-width: 900px;
+    margin: 2rem auto 0;
+  }
+
+  #add-form h2 {
+    margin-bottom: 1rem;
+  }
+
+  .form-card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+    padding: 1.5rem;
+  }
+
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .form-grid .full {
+    grid-column: 1 / -1;
+  }
+
+  label {
+    display: block;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: #666;
+    margin-bottom: 0.25rem;
+    letter-spacing: 0.03em;
+  }
+
+  input, textarea {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    font-family: inherit;
+  }
+
+  textarea { resize: vertical; height: 60px; }
+
+  .form-actions {
+    margin-top: 1rem;
+    display: flex;
+    gap: 0.75rem;
+  }
+
+  button {
+    padding: 0.5rem 1.25rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+  }
+
+  .btn-primary {
+    background: #1a73e8;
+    color: #fff;
+  }
+
+  .btn-primary:hover { background: #1557b0; }
+
+  .btn-secondary {
+    background: #e0e0e0;
+    color: #333;
+  }
+
+  .btn-secondary:hover { background: #d0d0d0; }
+
+</style>
+</head>
+<body>
+
+<h1>Test Datasets Catalog</h1>
+<p class="subtitle">Datasets for testing apps</p>
+
+<div class="catalog" id="catalog"></div>
+
+<div id="add-form">
+  <div class="form-title-row">
+    <h2 id="form-heading">Add a Dataset</h2>
+    <span class="dirty-notice" id="dirty-notice">Unsaved changes — download JSON to save</span>
+  </div>
+  <div class="form-card">
+    <div class="form-grid">
+      <div>
+        <label>Name</label>
+        <input id="f-name" placeholder="e.g. Olympics">
+      </div>
+      <div>
+        <label>CSV File</label>
+        <input id="f-csv" placeholder="./csv/filename.csv">
+      </div>
+      <div class="full">
+        <label>Description</label>
+        <textarea id="f-desc" placeholder="Short description of the dataset"></textarea>
+      </div>
+      <div>
+        <label>Source URL</label>
+        <input id="f-source" placeholder="https://...">
+      </div>
+      <div>
+        <label>Repo URL</label>
+        <input id="f-repo" placeholder="https://github.com/...">
+      </div>
+      <div>
+        <label>Google Sheets URL</label>
+        <input id="f-sheets" placeholder="https://docs.google.com/...">
+      </div>
+      <div>
+        <label>FilterPanel URL</label>
+        <input id="f-filter" placeholder="https://filterpanel-csv.vercel.app/...">
+      </div>
+      <div>
+        <label>Breakdown URL</label>
+        <input id="f-breakdown" placeholder="https://breakdown.johndimm.org/...">
+      </div>
+      <div>
+        <label>Rows</label>
+        <input id="f-rows" type="number" placeholder="0">
+      </div>
+      <div>
+        <label>Columns</label>
+        <input id="f-cols" type="number" placeholder="0">
+      </div>
+    </div>
+    <div class="form-actions">
+      <button class="btn-primary btn-save" id="btn-save" onclick="saveEntry()" style="display:none">Save Changes</button>
+      <button class="btn-delete" id="btn-delete" onclick="deleteDataset()" style="display:none">Delete</button>
+      <button class="btn-primary" id="btn-add" onclick="addEntry()">Add Dataset</button>
+      <button class="btn-secondary" onclick="cancelForm()">Cancel</button>
+      <button class="btn-download" onclick="downloadJSON()">Download datasets.json</button>
+    </div>
+  </div>
+</div>
+
+
+<script>
+  let datasets = [];
+
+  async function loadDatasets() {
+    try {
+      const resp = await fetch('datasets.json');
+      datasets = await resp.json();
+    } catch (e) {
+      datasets = EMBEDDED_DATA;
+    }
+    render();
+  }
+
+  const EMBEDDED_DATA = [{"name":"Olympics","description":"Olympic medals up to 2014","rows":36935,"columns":11,"csv_file":"./csv/olympic_medals_fact.csv","source_url":"https://query.data.world/s/lt76nsufm5v76w2au4mmkksoh6wu6a","repo_url":"","google_sheets_url":"https://docs.google.com/spreadsheets/d/1_aTOkjLMDw6Mjyxf3JvmwHnwj3P85CIcE-WfwHpB0Yk/edit?usp=sharing","filterpanel_url":"https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fquery.data.world%2Fs%2F45jwacgkggx55n2p3yox4qyiug7n6l","breakdown_url":"https://breakdown.johndimm.org/?url=https%3A%2F%2Fquery.data.world%2Fs%2F45jwacgkggx55n2p3yox4qyiug7n6l&title=Olympics","date_added":"2026-12-14"},{"name":"IMDB Movies","description":"Sample of movies from IMDB with ratings, cast, and poster info","rows":5273,"columns":27,"csv_file":"./csv/IMDBdata_MainData_poster_refresh.csv","source_url":"","repo_url":"","google_sheets_url":"","filterpanel_url":"","breakdown_url":"","date_added":"2026-12-14"}];
+
+  function formatNumber(n) {
+    return n.toLocaleString();
+  }
+
+  function linkBtn(url, label) {
+    if (!url) return '';
+    return `<a href="${url}" target="_blank" rel="noopener">${label}</a>`;
+  }
+
+  let editingIndex = -1;
+  let dirty = false;
+
+  function render() {
+    const el = document.getElementById('catalog');
+    el.innerHTML = datasets.map((d, i) => `
+      <div class="card${editingIndex === i ? ' selected' : ''}" onclick="editDataset(${i}, event)">
+        <div class="card-header">
+          <h2>${d.name}</h2>
+          <span class="date">Added ${d.date_added}</span>
+        </div>
+        <p class="description">${d.description}</p>
+        <div class="stats">
+          <div class="stat">
+            <span class="stat-label">Rows</span>
+            <span class="stat-value">${formatNumber(d.rows)}</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Columns</span>
+            <span class="stat-value">${formatNumber(d.columns)}</span>
+          </div>
+        </div>
+        <div class="links">
+          ${linkBtn(d.source_url, 'Source')}
+          ${linkBtn(d.repo_url, 'Repo')}
+          ${linkBtn(d.google_sheets_url, 'Google Sheets')}
+          ${linkBtn(d.filterpanel_url, 'FilterPanel')}
+          ${linkBtn(d.breakdown_url, 'Breakdown')}
+        </div>
+        <div class="csv-path">${d.csv_file}</div>
+      </div>
+    `).join('');
+  }
+
+  function readForm() {
+    return {
+      name: document.getElementById('f-name').value,
+      description: document.getElementById('f-desc').value,
+      rows: parseInt(document.getElementById('f-rows').value) || 0,
+      columns: parseInt(document.getElementById('f-cols').value) || 0,
+      csv_file: document.getElementById('f-csv').value,
+      source_url: document.getElementById('f-source').value,
+      repo_url: document.getElementById('f-repo').value,
+      google_sheets_url: document.getElementById('f-sheets').value,
+      filterpanel_url: document.getElementById('f-filter').value,
+      breakdown_url: document.getElementById('f-breakdown').value,
+      date_added: new Date().toISOString().slice(0, 10)
+    };
+  }
+
+  function populateForm(d) {
+    document.getElementById('f-name').value = d.name || '';
+    document.getElementById('f-desc').value = d.description || '';
+    document.getElementById('f-rows').value = d.rows || '';
+    document.getElementById('f-cols').value = d.columns || '';
+    document.getElementById('f-csv').value = d.csv_file || '';
+    document.getElementById('f-source').value = d.source_url || '';
+    document.getElementById('f-repo').value = d.repo_url || '';
+    document.getElementById('f-sheets').value = d.google_sheets_url || '';
+    document.getElementById('f-filter').value = d.filterpanel_url || '';
+    document.getElementById('f-breakdown').value = d.breakdown_url || '';
+  }
+
+  function setFormMode(mode) {
+    const heading = document.getElementById('form-heading');
+    const btnSave = document.getElementById('btn-save');
+    const btnDelete = document.getElementById('btn-delete');
+    const btnAdd = document.getElementById('btn-add');
+    if (mode === 'edit') {
+      heading.textContent = 'Edit Dataset';
+      btnSave.style.display = '';
+      btnDelete.style.display = '';
+      btnAdd.style.display = 'none';
+    } else {
+      heading.textContent = 'Add a Dataset';
+      btnSave.style.display = 'none';
+      btnDelete.style.display = 'none';
+      btnAdd.style.display = '';
+    }
+  }
+
+  function markDirty() {
+    dirty = true;
+    document.getElementById('dirty-notice').style.display = '';
+  }
+
+  function editDataset(i, evt) {
+    if (evt && evt.target.closest('a')) return;
+    editingIndex = i;
+    populateForm(datasets[i]);
+    setFormMode('edit');
+    render();
+    document.getElementById('add-form').scrollIntoView({ behavior: 'smooth' });
+  }
+
+  function saveEntry() {
+    if (editingIndex < 0) return;
+    const entry = readForm();
+    entry.date_added = datasets[editingIndex].date_added;
+    datasets[editingIndex] = entry;
+    editingIndex = -1;
+    setFormMode('add');
+    clearFormFields();
+    markDirty();
+    render();
+  }
+
+  function addEntry() {
+    const entry = readForm();
+    if (!entry.name) return;
+    datasets.push(entry);
+    clearFormFields();
+    markDirty();
+    render();
+  }
+
+  function deleteDataset() {
+    if (editingIndex < 0) return;
+    if (!confirm('Delete "' + datasets[editingIndex].name + '"?')) return;
+    datasets.splice(editingIndex, 1);
+    editingIndex = -1;
+    setFormMode('add');
+    clearFormFields();
+    markDirty();
+    render();
+  }
+
+  function cancelForm() {
+    editingIndex = -1;
+    setFormMode('add');
+    clearFormFields();
+    render();
+  }
+
+  function clearFormFields() {
+    document.querySelectorAll('#add-form input, #add-form textarea').forEach(el => el.value = '');
+  }
+
+  function downloadJSON() {
+    const blob = new Blob([JSON.stringify(datasets, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'datasets.json';
+    a.click();
+    URL.revokeObjectURL(a.href);
+    dirty = false;
+    document.getElementById('dirty-notice').style.display = 'none';
+  }
+
+  loadDatasets();
+</script>
+
+</body>
+</html>

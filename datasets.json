@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Olympics",
+    "description": "Olympic medals up to 2014",
+    "rows": 36935,
+    "columns": 11,
+    "csv_file": "./csv/olympic_medals_fact.csv",
+    "source_url": "https://query.data.world/s/lt76nsufm5v76w2au4mmkksoh6wu6a",
+    "repo_url": "",
+    "google_sheets_url": "https://docs.google.com/spreadsheets/d/1_aTOkjLMDw6Mjyxf3JvmwHnwj3P85CIcE-WfwHpB0Yk/edit?usp=sharing",
+    "filterpanel_url": "https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fquery.data.world%2Fs%2F45jwacgkggx55n2p3yox4qyiug7n6l",
+    "breakdown_url": "https://breakdown.johndimm.org/?url=https%3A%2F%2Fquery.data.world%2Fs%2F45jwacgkggx55n2p3yox4qyiug7n6l&title=Olympics",
+    "date_added": "2026-12-14"
+  },
+  {
+    "name": "IMDB Movies",
+    "description": "Sample of movies from IMDB with ratings, cast, and poster info",
+    "rows": 5273,
+    "columns": 27,
+    "csv_file": "./csv/IMDBdata_MainData_poster_refresh.csv",
+    "source_url": "",
+    "repo_url": "",
+    "google_sheets_url": "",
+    "filterpanel_url": "",
+    "breakdown_url": "",
+    "date_added": "2026-12-14"
+  }
+]

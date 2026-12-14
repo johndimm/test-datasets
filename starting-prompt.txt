@@ -1,0 +1,44 @@
+I want to create a catalog of datasets that I can use for testing my apps.  
+
+Generally they will be .csv files but there will be .db as well.
+
+The catalog UI will show several things about each dataset:
+
+- name
+- description
+- rows
+- columns
+- url to source
+- url to this repo
+- link to google sheets
+- link to filterpanel
+- link to breakdown
+- date added to this repo
+
+Let's build a simple app to make it easy to gather this info and display it.
+
+Example --
+
+- name
+  Olympics
+- description
+  Olympic medals up to 2014
+- rows 36,936
+- columns 11
+- url to source
+  https://query.data.world/s/lt76nsufm5v76w2au4mmkksoh6wu6a
+- url to this repo
+  (to be determined when synced)
+- csv file
+  ./csv/olympic_medals_fact.csv
+- link to google sheets
+  https://docs.google.com/spreadsheets/d/1_aTOkjLMDw6Mjyxf3JvmwHnwj3P85CIcE-WfwHpB0Yk/edit?usp=sharing
+- link to filterpanel
+  https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fquery.data.world%2Fs%2F45jwacgkggx55n2p3yox4qyiug7n6l
+- link to breakdown
+  https://breakdown.johndimm.org/?url=https%3A%2F%2Fquery.data.world%2Fs%2F45jwacgkggx55n2p3yox4qyiug7n6l&title=Olympics
+- date added to this repo
+  2026-12-14
+
+
+At the moment, there is only one other dataset, a sample of movies from imdb.  But I hope to find more.  The general category of these datasets might be "catalog" or "product list".  
