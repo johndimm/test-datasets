@@ -159,12 +159,7 @@
 <script>
 const FILTERPANEL_BASE = 'https://filterpanel-csv.vercel.app/FetchCSV?url=';
 const BREAKDOWN_BASE = 'https://breakdown.johndimm.org/?url=';
-
-function getBaseUrl() {
-  const loc = window.location;
-  const path = loc.pathname.endsWith('/') ? loc.pathname : loc.pathname.replace(/\/[^/]*$/, '/');
-  return loc.origin + path;
-}
+const RELEASE_BASE = 'https://github.com/johndimm/test-datasets/releases/download/amazon-v1/';
 
 function formatNumber(n) {
   return n.toLocaleString();
@@ -179,7 +174,6 @@ function formatSize(bytes) {
 function render(files, query) {
   const catalog = document.getElementById('catalog');
   const summary = document.getElementById('summary');
-  const baseUrl = getBaseUrl();
 
   const filtered = query
     ? files.filter(f => f.name.toLowerCase().includes(query.toLowerCase()))
@@ -194,7 +188,8 @@ function render(files, query) {
   }
 
   catalog.innerHTML = filtered.map(f => {
-    const csvUrl = baseUrl + encodeURIComponent(f.file).replace(/%20/g, '+');
+    const releaseFile = f.release_file || f.file.replace(/ /g, '.');
+    const csvUrl = RELEASE_BASE + releaseFile;
     const encodedCsvUrl = encodeURIComponent(csvUrl);
     const fpUrl = FILTERPANEL_BASE + encodedCsvUrl;
     const bdUrl = BREAKDOWN_BASE + encodedCsvUrl + '&title=' + encodeURIComponent(f.name);
@@ -207,7 +202,7 @@ function render(files, query) {
       <div class="card-links">
         <a href="${fpUrl}" target="_blank">FilterPanel</a>
         <a href="${bdUrl}" target="_blank">Breakdown</a>
-        <a href="${f.file}" class="download" download>CSV</a>
+        <a href="${csvUrl}" class="download" download>CSV</a>
       </div>
     </div>`;
   }).join('');

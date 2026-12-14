@@ -4,790 +4,903 @@
     "file": "Air Conditioners.csv",
     "rows": 720,
     "columns": 9,
-    "size_bytes": 247753
+    "size_bytes": 247753,
+    "release_file": "Air.Conditioners.csv"
   },
   {
     "name": "All Appliances",
     "file": "All Appliances.csv",
     "rows": 9576,
     "columns": 9,
-    "size_bytes": 3490779
+    "size_bytes": 3490779,
+    "release_file": "All.Appliances.csv"
   },
   {
     "name": "All Car and Motorbike Products",
     "file": "All Car and Motorbike Products.csv",
     "rows": 1272,
     "columns": 9,
-    "size_bytes": 474820
+    "size_bytes": 474820,
+    "release_file": "All.Car.and.Motorbike.Products.csv"
   },
   {
     "name": "All Electronics",
     "file": "All Electronics.csv",
     "rows": 9600,
     "columns": 9,
-    "size_bytes": 3691715
+    "size_bytes": 3691715,
+    "release_file": "All.Electronics.csv"
   },
   {
     "name": "All Exercise and Fitness",
     "file": "All Exercise and Fitness.csv",
     "rows": 1176,
     "columns": 9,
-    "size_bytes": 410062
+    "size_bytes": 410062,
+    "release_file": "All.Exercise.and.Fitness.csv"
   },
   {
     "name": "All Grocery and Gourmet Foods",
     "file": "All Grocery and Gourmet Foods.csv",
     "rows": 960,
     "columns": 9,
-    "size_bytes": 336128
+    "size_bytes": 336128,
+    "release_file": "All.Grocery.and.Gourmet.Foods.csv"
   },
   {
     "name": "All Home and Kitchen",
     "file": "All Home and Kitchen.csv",
     "rows": 1224,
     "columns": 9,
-    "size_bytes": 451431
+    "size_bytes": 451431,
+    "release_file": "All.Home.and.Kitchen.csv"
   },
   {
     "name": "All Pet Supplies",
     "file": "All Pet Supplies.csv",
     "rows": 648,
     "columns": 9,
-    "size_bytes": 226297
+    "size_bytes": 226297,
+    "release_file": "All.Pet.Supplies.csv"
   },
   {
     "name": "All Sports Fitness and Outdoors",
     "file": "All Sports Fitness and Outdoors.csv",
     "rows": 1224,
     "columns": 9,
-    "size_bytes": 444480
+    "size_bytes": 444480,
+    "release_file": "All.Sports.Fitness.and.Outdoors.csv"
   },
   {
     "name": "Amazon Fashion",
     "file": "Amazon Fashion.csv",
     "rows": 2352,
     "columns": 9,
-    "size_bytes": 793483
+    "size_bytes": 793483,
+    "release_file": "Amazon.Fashion.csv"
   },
   {
     "name": "Amazon-Products",
     "file": "Amazon-Products.csv",
     "rows": 551585,
     "columns": 10,
-    "size_bytes": 188603963
+    "size_bytes": 188603963,
+    "release_file": "Amazon-Products.csv"
   },
   {
     "name": "Baby Bath Skin and Grooming",
     "file": "Baby Bath Skin and Grooming.csv",
     "rows": 1392,
     "columns": 9,
-    "size_bytes": 513455
+    "size_bytes": 513455,
+    "release_file": "Baby.Bath.Skin.and.Grooming.csv"
   },
   {
     "name": "Baby Fashion",
     "file": "Baby Fashion.csv",
     "rows": 2208,
     "columns": 9,
-    "size_bytes": 732098
+    "size_bytes": 732098,
+    "release_file": "Baby.Fashion.csv"
   },
   {
     "name": "Baby Products",
     "file": "Baby Products.csv",
     "rows": 1056,
     "columns": 9,
-    "size_bytes": 383790
+    "size_bytes": 383790,
+    "release_file": "Baby.Products.csv"
   },
   {
     "name": "Backpacks",
     "file": "Backpacks.csv",
     "rows": 2064,
     "columns": 9,
-    "size_bytes": 697757
+    "size_bytes": 697757,
+    "release_file": "Backpacks.csv"
   },
   {
     "name": "Badminton",
     "file": "Badminton.csv",
     "rows": 1200,
     "columns": 9,
-    "size_bytes": 395399
+    "size_bytes": 395399,
+    "release_file": "Badminton.csv"
   },
   {
     "name": "Bags and Luggage",
     "file": "Bags and Luggage.csv",
     "rows": 19152,
     "columns": 9,
-    "size_bytes": 6563675
+    "size_bytes": 6563675,
+    "release_file": "Bags.and.Luggage.csv"
   },
   {
     "name": "Ballerinas",
     "file": "Ballerinas.csv",
     "rows": 1392,
     "columns": 9,
-    "size_bytes": 433709
+    "size_bytes": 433709,
+    "release_file": "Ballerinas.csv"
   },
   {
     "name": "Beauty and Grooming",
     "file": "Beauty and Grooming.csv",
     "rows": 1920,
     "columns": 9,
-    "size_bytes": 681311
+    "size_bytes": 681311,
+    "release_file": "Beauty.and.Grooming.csv"
   },
   {
     "name": "Bedroom Linen",
     "file": "Bedroom Linen.csv",
     "rows": 1224,
     "columns": 9,
-    "size_bytes": 451595
+    "size_bytes": 451595,
+    "release_file": "Bedroom.Linen.csv"
   },
   {
     "name": "Camera Accessories",
     "file": "Camera Accessories.csv",
     "rows": 9600,
     "columns": 9,
-    "size_bytes": 3681698
+    "size_bytes": 3681698,
+    "release_file": "Camera.Accessories.csv"
   },
   {
     "name": "Cameras",
     "file": "Cameras.csv",
     "rows": 9600,
     "columns": 9,
-    "size_bytes": 3596052
+    "size_bytes": 3596052,
+    "release_file": "Cameras.csv"
   },
   {
     "name": "Camping and Hiking",
     "file": "Camping and Hiking.csv",
     "rows": 792,
     "columns": 9,
-    "size_bytes": 286071
+    "size_bytes": 286071,
+    "release_file": "Camping.and.Hiking.csv"
   },
   {
     "name": "Car Accessories",
     "file": "Car Accessories.csv",
     "rows": 1392,
     "columns": 9,
-    "size_bytes": 512713
+    "size_bytes": 512713,
+    "release_file": "Car.Accessories.csv"
   },
   {
     "name": "Car Electronics",
     "file": "Car Electronics.csv",
     "rows": 1008,
     "columns": 9,
-    "size_bytes": 378730
+    "size_bytes": 378730,
+    "release_file": "Car.Electronics.csv"
   },
   {
     "name": "Car Parts",
     "file": "Car Parts.csv",
     "rows": 1224,
     "columns": 9,
-    "size_bytes": 423697
+    "size_bytes": 423697,
+    "release_file": "Car.Parts.csv"
   },
   {
     "name": "Car and Bike Care",
     "file": "Car and Bike Care.csv",
     "rows": 960,
     "columns": 9,
-    "size_bytes": 341209
+    "size_bytes": 341209,
+    "release_file": "Car.and.Bike.Care.csv"
   },
   {
     "name": "Cardio Equipment",
     "file": "Cardio Equipment.csv",
     "rows": 240,
     "columns": 9,
-    "size_bytes": 86997
+    "size_bytes": 86997,
+    "release_file": "Cardio.Equipment.csv"
   },
   {
     "name": "Casual Shoes",
     "file": "Casual Shoes.csv",
     "rows": 19056,
     "columns": 9,
-    "size_bytes": 5736321
+    "size_bytes": 5736321,
+    "release_file": "Casual.Shoes.csv"
   },
   {
     "name": "Clothing",
     "file": "Clothing.csv",
     "rows": 19152,
     "columns": 9,
-    "size_bytes": 6402549
+    "size_bytes": 6402549,
+    "release_file": "Clothing.csv"
   },
   {
     "name": "Coffee Tea and Beverages",
     "file": "Coffee Tea and Beverages.csv",
     "rows": 1296,
     "columns": 9,
-    "size_bytes": 459639
+    "size_bytes": 459639,
+    "release_file": "Coffee.Tea.and.Beverages.csv"
   },
   {
     "name": "Cricket",
     "file": "Cricket.csv",
     "rows": 1224,
     "columns": 9,
-    "size_bytes": 388540
+    "size_bytes": 388540,
+    "release_file": "Cricket.csv"
   },
   {
     "name": "Cycling",
     "file": "Cycling.csv",
     "rows": 1152,
     "columns": 9,
-    "size_bytes": 390473
+    "size_bytes": 390473,
+    "release_file": "Cycling.csv"
   },
   {
     "name": "Diapers",
     "file": "Diapers.csv",
     "rows": 1080,
     "columns": 9,
-    "size_bytes": 389043
+    "size_bytes": 389043,
+    "release_file": "Diapers.csv"
   },
   {
     "name": "Diet and Nutrition",
     "file": "Diet and Nutrition.csv",
     "rows": 1200,
     "columns": 9,
-    "size_bytes": 409520
+    "size_bytes": 409520,
+    "release_file": "Diet.and.Nutrition.csv"
   },
   {
     "name": "Dog supplies",
     "file": "Dog supplies.csv",
     "rows": 984,
     "columns": 9,
-    "size_bytes": 350208
+    "size_bytes": 350208,
+    "release_file": "Dog.supplies.csv"
   },
   {
     "name": "Ethnic Wear",
     "file": "Ethnic Wear.csv",
     "rows": 19056,
     "columns": 9,
-    "size_bytes": 6344238
+    "size_bytes": 6344238,
+    "release_file": "Ethnic.Wear.csv"
   },
   {
     "name": "Fashion Sales and Deals",
     "file": "Fashion Sales and Deals.csv",
     "rows": 44,
     "columns": 9,
-    "size_bytes": 13025
+    "size_bytes": 13025,
+    "release_file": "Fashion.Sales.and.Deals.csv"
   },
   {
     "name": "Fashion Sandals",
     "file": "Fashion Sandals.csv",
     "rows": 2208,
     "columns": 9,
-    "size_bytes": 665372
+    "size_bytes": 665372,
+    "release_file": "Fashion.Sandals.csv"
   },
   {
     "name": "Fashion and Silver Jewellery",
     "file": "Fashion and Silver Jewellery.csv",
     "rows": 19104,
     "columns": 9,
-    "size_bytes": 7045316
+    "size_bytes": 7045316,
+    "release_file": "Fashion.and.Silver.Jewellery.csv"
   },
   {
     "name": "Fitness Accessories",
     "file": "Fitness Accessories.csv",
     "rows": 1296,
     "columns": 9,
-    "size_bytes": 470308
+    "size_bytes": 470308,
+    "release_file": "Fitness.Accessories.csv"
   },
   {
     "name": "Football",
     "file": "Football.csv",
     "rows": 1224,
     "columns": 9,
-    "size_bytes": 390473
+    "size_bytes": 390473,
+    "release_file": "Football.csv"
   },
   {
     "name": "Formal Shoes",
     "file": "Formal Shoes.csv",
     "rows": 19200,
     "columns": 9,
-    "size_bytes": 5785257
+    "size_bytes": 5785257,
+    "release_file": "Formal.Shoes.csv"
   },
   {
     "name": "Furniture",
     "file": "Furniture.csv",
     "rows": 1320,
     "columns": 9,
-    "size_bytes": 485076
+    "size_bytes": 485076,
+    "release_file": "Furniture.csv"
   },
   {
     "name": "Garden and Outdoors",
     "file": "Garden and Outdoors.csv",
     "rows": 1104,
     "columns": 9,
-    "size_bytes": 392254
+    "size_bytes": 392254,
+    "release_file": "Garden.and.Outdoors.csv"
   },
   {
     "name": "Gold and Diamond Jewellery",
     "file": "Gold and Diamond Jewellery.csv",
     "rows": 19104,
     "columns": 9,
-    "size_bytes": 6058375
+    "size_bytes": 6058375,
+    "release_file": "Gold.and.Diamond.Jewellery.csv"
   },
   {
     "name": "Handbags and Clutches",
     "file": "Handbags and Clutches.csv",
     "rows": 19104,
     "columns": 9,
-    "size_bytes": 6260299
+    "size_bytes": 6260299,
+    "release_file": "Handbags.and.Clutches.csv"
   },
   {
     "name": "Headphones",
     "file": "Headphones.csv",
     "rows": 9600,
     "columns": 9,
-    "size_bytes": 3627183
+    "size_bytes": 3627183,
+    "release_file": "Headphones.csv"
   },
   {
     "name": "Health and Personal Care",
     "file": "Health and Personal Care.csv",
     "rows": 1104,
     "columns": 9,
-    "size_bytes": 399638
+    "size_bytes": 399638,
+    "release_file": "Health.and.Personal.Care.csv"
   },
   {
     "name": "Heating and Cooling Appliances",
     "file": "Heating and Cooling Appliances.csv",
     "rows": 9600,
     "columns": 9,
-    "size_bytes": 3489840
+    "size_bytes": 3489840,
+    "release_file": "Heating.and.Cooling.Appliances.csv"
   },
   {
     "name": "Home Audio and Theater",
     "file": "Home Audio and Theater.csv",
     "rows": 403,
     "columns": 9,
-    "size_bytes": 142420
+    "size_bytes": 142420,
+    "release_file": "Home.Audio.and.Theater.csv"
   },
   {
     "name": "Home Dcor",
     "file": "Home Dcor.csv",
     "rows": 1272,
     "columns": 9,
-    "size_bytes": 461369
+    "size_bytes": 461369,
+    "release_file": "Home.Dcor.csv"
   },
   {
     "name": "Home Entertainment Systems",
     "file": "Home Entertainment Systems.csv",
     "rows": 9576,
     "columns": 9,
-    "size_bytes": 3724917
+    "size_bytes": 3724917,
+    "release_file": "Home.Entertainment.Systems.csv"
   },
   {
     "name": "Home Furnishing",
     "file": "Home Furnishing.csv",
     "rows": 1416,
     "columns": 9,
-    "size_bytes": 521791
+    "size_bytes": 521791,
+    "release_file": "Home.Furnishing.csv"
   },
   {
     "name": "Home Improvement",
     "file": "Home Improvement.csv",
     "rows": 1032,
     "columns": 9,
-    "size_bytes": 379822
+    "size_bytes": 379822,
+    "release_file": "Home.Improvement.csv"
   },
   {
     "name": "Home Storage",
     "file": "Home Storage.csv",
     "rows": 1224,
     "columns": 9,
-    "size_bytes": 451264
+    "size_bytes": 451264,
+    "release_file": "Home.Storage.csv"
   },
   {
     "name": "Household Supplies",
     "file": "Household Supplies.csv",
     "rows": 1104,
     "columns": 9,
-    "size_bytes": 384315
+    "size_bytes": 384315,
+    "release_file": "Household.Supplies.csv"
   },
   {
     "name": "Indoor Lighting",
     "file": "Indoor Lighting.csv",
     "rows": 1248,
     "columns": 9,
-    "size_bytes": 449612
+    "size_bytes": 449612,
+    "release_file": "Indoor.Lighting.csv"
   },
   {
     "name": "Industrial and Scientific Supplies",
     "file": "Industrial and Scientific Supplies.csv",
     "rows": 624,
     "columns": 9,
-    "size_bytes": 238974
+    "size_bytes": 238974,
+    "release_file": "Industrial.and.Scientific.Supplies.csv"
   },
   {
     "name": "Innerwear",
     "file": "Innerwear.csv",
     "rows": 19152,
     "columns": 9,
-    "size_bytes": 6085573
+    "size_bytes": 6085573,
+    "release_file": "Innerwear.csv"
   },
   {
     "name": "International Toy Store",
     "file": "International Toy Store.csv",
     "rows": 24,
     "columns": 9,
-    "size_bytes": 8329
+    "size_bytes": 8329,
+    "release_file": "International.Toy.Store.csv"
   },
   {
     "name": "Janitorial and Sanitation Supplies",
     "file": "Janitorial and Sanitation Supplies.csv",
     "rows": 912,
     "columns": 9,
-    "size_bytes": 355062
+    "size_bytes": 355062,
+    "release_file": "Janitorial.and.Sanitation.Supplies.csv"
   },
   {
     "name": "Jeans",
     "file": "Jeans.csv",
     "rows": 19200,
     "columns": 9,
-    "size_bytes": 5689779
+    "size_bytes": 5689779,
+    "release_file": "Jeans.csv"
   },
   {
     "name": "Jewellery",
     "file": "Jewellery.csv",
     "rows": 19152,
     "columns": 9,
-    "size_bytes": 6730217
+    "size_bytes": 6730217,
+    "release_file": "Jewellery.csv"
   },
   {
     "name": "Kids Clothing",
     "file": "Kids Clothing.csv",
     "rows": 2064,
     "columns": 9,
-    "size_bytes": 673575
+    "size_bytes": 673575,
+    "release_file": "Kids.Clothing.csv"
   },
   {
     "name": "Kids Fashion",
     "file": "Kids Fashion.csv",
     "rows": 2736,
     "columns": 9,
-    "size_bytes": 918331
+    "size_bytes": 918331,
+    "release_file": "Kids.Fashion.csv"
   },
   {
     "name": "Kids Shoes",
     "file": "Kids Shoes.csv",
     "rows": 2112,
     "columns": 9,
-    "size_bytes": 682969
+    "size_bytes": 682969,
+    "release_file": "Kids.Shoes.csv"
   },
   {
     "name": "Kids Watches",
     "file": "Kids Watches.csv",
     "rows": 2016,
     "columns": 9,
-    "size_bytes": 712544
+    "size_bytes": 712544,
+    "release_file": "Kids.Watches.csv"
   },
   {
     "name": "Kitchen Storage and Containers",
     "file": "Kitchen Storage and Containers.csv",
     "rows": 1032,
     "columns": 9,
-    "size_bytes": 385771
+    "size_bytes": 385771,
+    "release_file": "Kitchen.Storage.and.Containers.csv"
   },
   {
     "name": "Kitchen and Dining",
     "file": "Kitchen and Dining.csv",
     "rows": 1200,
     "columns": 9,
-    "size_bytes": 440515
+    "size_bytes": 440515,
+    "release_file": "Kitchen.and.Dining.csv"
   },
   {
     "name": "Kitchen and Home Appliances",
     "file": "Kitchen and Home Appliances.csv",
     "rows": 9600,
     "columns": 9,
-    "size_bytes": 3545354
+    "size_bytes": 3545354,
+    "release_file": "Kitchen.and.Home.Appliances.csv"
   },
   {
     "name": "Lab and Scientific",
     "file": "Lab and Scientific.csv",
     "rows": 1128,
     "columns": 9,
-    "size_bytes": 397455
+    "size_bytes": 397455,
+    "release_file": "Lab.and.Scientific.csv"
   },
   {
     "name": "Lingerie and Nightwear",
     "file": "Lingerie and Nightwear.csv",
     "rows": 19104,
     "columns": 9,
-    "size_bytes": 6609118
+    "size_bytes": 6609118,
+    "release_file": "Lingerie.and.Nightwear.csv"
   },
   {
     "name": "Luxury Beauty",
     "file": "Luxury Beauty.csv",
     "rows": 864,
     "columns": 9,
-    "size_bytes": 293659
+    "size_bytes": 293659,
+    "release_file": "Luxury.Beauty.csv"
   },
   {
     "name": "Make-up",
     "file": "Make-up.csv",
     "rows": 2640,
     "columns": 9,
-    "size_bytes": 891819
+    "size_bytes": 891819,
+    "release_file": "Make-up.csv"
   },
   {
     "name": "Mens Fashion",
     "file": "Mens Fashion.csv",
     "rows": 19200,
     "columns": 9,
-    "size_bytes": 6193234
+    "size_bytes": 6193234,
+    "release_file": "Mens.Fashion.csv"
   },
   {
     "name": "Motorbike Accessories and Parts",
     "file": "Motorbike Accessories and Parts.csv",
     "rows": 1224,
     "columns": 9,
-    "size_bytes": 446241
+    "size_bytes": 446241,
+    "release_file": "Motorbike.Accessories.and.Parts.csv"
   },
   {
     "name": "Musical Instruments and Professional Audio",
     "file": "Musical Instruments and Professional Audio.csv",
     "rows": 1080,
     "columns": 9,
-    "size_bytes": 403018
+    "size_bytes": 403018,
+    "release_file": "Musical.Instruments.and.Professional.Audio.csv"
   },
   {
     "name": "Nursing and Feeding",
     "file": "Nursing and Feeding.csv",
     "rows": 1056,
     "columns": 9,
-    "size_bytes": 385563
+    "size_bytes": 385563,
+    "release_file": "Nursing.and.Feeding.csv"
   },
   {
     "name": "Personal Care Appliances",
     "file": "Personal Care Appliances.csv",
     "rows": 1224,
     "columns": 9,
-    "size_bytes": 449961
+    "size_bytes": 449961,
+    "release_file": "Personal.Care.Appliances.csv"
   },
   {
     "name": "Refrigerators",
     "file": "Refrigerators.csv",
     "rows": 2160,
     "columns": 9,
-    "size_bytes": 747127
+    "size_bytes": 747127,
+    "release_file": "Refrigerators.csv"
   },
   {
     "name": "Refurbished and Open Box",
     "file": "Refurbished and Open Box.csv",
     "rows": 24,
     "columns": 9,
-    "size_bytes": 8161
+    "size_bytes": 8161,
+    "release_file": "Refurbished.and.Open.Box.csv"
   },
   {
     "name": "Rucksacks",
     "file": "Rucksacks.csv",
     "rows": 2208,
     "columns": 9,
-    "size_bytes": 826483
+    "size_bytes": 826483,
+    "release_file": "Rucksacks.csv"
   },
   {
     "name": "Running",
     "file": "Running.csv",
     "rows": 912,
     "columns": 9,
-    "size_bytes": 285922
+    "size_bytes": 285922,
+    "release_file": "Running.csv"
   },
   {
     "name": "STEM Toys Store",
     "file": "STEM Toys Store.csv",
     "rows": 48,
     "columns": 9,
-    "size_bytes": 18136
+    "size_bytes": 18136,
+    "release_file": "STEM.Toys.Store.csv"
   },
   {
     "name": "School Bags",
     "file": "School Bags.csv",
     "rows": 2352,
     "columns": 9,
-    "size_bytes": 782792
+    "size_bytes": 782792,
+    "release_file": "School.Bags.csv"
   },
   {
     "name": "Security Cameras",
     "file": "Security Cameras.csv",
     "rows": 9576,
     "columns": 9,
-    "size_bytes": 3619595
+    "size_bytes": 3619595,
+    "release_file": "Security.Cameras.csv"
   },
   {
     "name": "Sewing and Craft Supplies",
     "file": "Sewing and Craft Supplies.csv",
     "rows": 1272,
     "columns": 9,
-    "size_bytes": 467899
+    "size_bytes": 467899,
+    "release_file": "Sewing.and.Craft.Supplies.csv"
   },
   {
     "name": "Shirts",
     "file": "Shirts.csv",
     "rows": 19200,
     "columns": 9,
-    "size_bytes": 5751549
+    "size_bytes": 5751549,
+    "release_file": "Shirts.csv"
   },
   {
     "name": "Shoes",
     "file": "Shoes.csv",
     "rows": 1872,
     "columns": 9,
-    "size_bytes": 560965
+    "size_bytes": 560965,
+    "release_file": "Shoes.csv"
   },
   {
     "name": "Snack Foods",
     "file": "Snack Foods.csv",
     "rows": 1056,
     "columns": 9,
-    "size_bytes": 363955
+    "size_bytes": 363955,
+    "release_file": "Snack.Foods.csv"
   },
   {
     "name": "Speakers",
     "file": "Speakers.csv",
     "rows": 9600,
     "columns": 9,
-    "size_bytes": 3571993
+    "size_bytes": 3571993,
+    "release_file": "Speakers.csv"
   },
   {
     "name": "Sports Shoes",
     "file": "Sports Shoes.csv",
     "rows": 19200,
     "columns": 9,
-    "size_bytes": 5892581
+    "size_bytes": 5892581,
+    "release_file": "Sports.Shoes.csv"
   },
   {
     "name": "Sportswear",
     "file": "Sportswear.csv",
     "rows": 7371,
     "columns": 9,
-    "size_bytes": 2129639
+    "size_bytes": 2129639,
+    "release_file": "Sportswear.csv"
   },
   {
     "name": "Strength Training",
     "file": "Strength Training.csv",
     "rows": 1104,
     "columns": 9,
-    "size_bytes": 403990
+    "size_bytes": 403990,
+    "release_file": "Strength.Training.csv"
   },
   {
     "name": "Strollers and Prams",
     "file": "Strollers and Prams.csv",
     "rows": 624,
     "columns": 9,
-    "size_bytes": 225954
+    "size_bytes": 225954,
+    "release_file": "Strollers.and.Prams.csv"
   },
   {
     "name": "Suitcases and Trolley Bags",
     "file": "Suitcases and Trolley Bags.csv",
     "rows": 1152,
     "columns": 9,
-    "size_bytes": 417911
+    "size_bytes": 417911,
+    "release_file": "Suitcases.and.Trolley.Bags.csv"
   },
   {
     "name": "Sunglasses",
     "file": "Sunglasses.csv",
     "rows": 1392,
     "columns": 9,
-    "size_bytes": 463184
+    "size_bytes": 463184,
+    "release_file": "Sunglasses.csv"
   },
   {
     "name": "T-shirts and Polos",
     "file": "T-shirts and Polos.csv",
     "rows": 19104,
     "columns": 9,
-    "size_bytes": 6145385
+    "size_bytes": 6145385,
+    "release_file": "T-shirts.and.Polos.csv"
   },
   {
     "name": "Televisions",
     "file": "Televisions.csv",
     "rows": 1104,
     "columns": 9,
-    "size_bytes": 369823
+    "size_bytes": 369823,
+    "release_file": "Televisions.csv"
   },
   {
     "name": "Test Measure and Inspect",
     "file": "Test Measure and Inspect.csv",
     "rows": 1440,
     "columns": 9,
-    "size_bytes": 530554
+    "size_bytes": 530554,
+    "release_file": "Test.Measure.and.Inspect.csv"
   },
   {
     "name": "The Designer Boutique",
     "file": "The Designer Boutique.csv",
     "rows": 1824,
     "columns": 9,
-    "size_bytes": 556626
+    "size_bytes": 556626,
+    "release_file": "The.Designer.Boutique.csv"
   },
   {
     "name": "Toys Gifting Store",
     "file": "Toys Gifting Store.csv",
     "rows": 24,
     "columns": 9,
-    "size_bytes": 8573
+    "size_bytes": 8573,
+    "release_file": "Toys.Gifting.Store.csv"
   },
   {
     "name": "Toys and Games",
     "file": "Toys and Games.csv",
     "rows": 912,
     "columns": 9,
-    "size_bytes": 339167
+    "size_bytes": 339167,
+    "release_file": "Toys.and.Games.csv"
   },
   {
     "name": "Travel Accessories",
     "file": "Travel Accessories.csv",
     "rows": 1824,
     "columns": 9,
-    "size_bytes": 662838
+    "size_bytes": 662838,
+    "release_file": "Travel.Accessories.csv"
   },
   {
     "name": "Travel Duffles",
     "file": "Travel Duffles.csv",
     "rows": 1152,
     "columns": 9,
-    "size_bytes": 406106
+    "size_bytes": 406106,
+    "release_file": "Travel.Duffles.csv"
   },
   {
     "name": "Value Bazaar",
     "file": "Value Bazaar.csv",
     "rows": 66,
     "columns": 9,
-    "size_bytes": 21482
+    "size_bytes": 21482,
+    "release_file": "Value.Bazaar.csv"
   },
   {
     "name": "Wallets",
     "file": "Wallets.csv",
     "rows": 2016,
     "columns": 9,
-    "size_bytes": 663393
+    "size_bytes": 663393,
+    "release_file": "Wallets.csv"
   },
   {
     "name": "Washing Machines",
     "file": "Washing Machines.csv",
     "rows": 1440,
     "columns": 9,
-    "size_bytes": 510337
+    "size_bytes": 510337,
+    "release_file": "Washing.Machines.csv"
   },
   {
     "name": "Watches",
     "file": "Watches.csv",
     "rows": 19133,
     "columns": 9,
-    "size_bytes": 6151619
+    "size_bytes": 6151619,
+    "release_file": "Watches.csv"
   },
   {
     "name": "Western Wear",
     "file": "Western Wear.csv",
     "rows": 19200,
     "columns": 9,
-    "size_bytes": 6114125
+    "size_bytes": 6114125,
+    "release_file": "Western.Wear.csv"
   },
   {
     "name": "Womens Fashion",
     "file": "Womens Fashion.csv",
     "rows": 2112,
     "columns": 9,
-    "size_bytes": 698356
+    "size_bytes": 698356,
+    "release_file": "Womens.Fashion.csv"
   },
   {
     "name": "Yoga",
     "file": "Yoga.csv",
     "rows": 1104,
     "columns": 9,
-    "size_bytes": 357865
+    "size_bytes": 357865,
+    "release_file": "Yoga.csv"
   }
 ]
