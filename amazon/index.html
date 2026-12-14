@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amazon Products - Browse by Category</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: #f5f5f5;
+    color: #333;
+    padding: 2rem;
+  }
+
+  h1 {
+    text-align: center;
+    margin-bottom: 0.5rem;
+    font-size: 1.8rem;
+  }
+
+  .subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 0.5rem;
+  }
+
+  .back-link {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+
+  .back-link a {
+    color: #1a73e8;
+    text-decoration: none;
+    font-size: 0.9rem;
+  }
+
+  .back-link a:hover { text-decoration: underline; }
+
+  .search-bar {
+    max-width: 900px;
+    margin: 0 auto 1.5rem;
+  }
+
+  .search-bar input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+  }
+
+  .search-bar input:focus {
+    border-color: #1a73e8;
+    box-shadow: 0 0 0 2px rgba(26,115,232,0.2);
+  }
+
+  .summary {
+    max-width: 900px;
+    margin: 0 auto 1.5rem;
+    color: #666;
+    font-size: 0.9rem;
+  }
+
+  .catalog {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+    padding: 1rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    transition: box-shadow 0.15s;
+  }
+
+  .card:hover {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+  }
+
+  .card-info {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .card-info h2 {
+    font-size: 1.1rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .card-meta {
+    font-size: 0.85rem;
+    color: #888;
+  }
+
+  .card-links {
+    display: flex;
+    gap: 0.5rem;
+    flex-shrink: 0;
+  }
+
+  .card-links a {
+    display: inline-block;
+    padding: 0.35rem 0.75rem;
+    background: #e8f0fe;
+    color: #1a73e8;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: background 0.15s;
+    white-space: nowrap;
+  }
+
+  .card-links a:hover {
+    background: #d2e3fc;
+  }
+
+  .card-links a.download {
+    background: #e6f4ea;
+    color: #137333;
+  }
+
+  .card-links a.download:hover {
+    background: #ceead6;
+  }
+
+  .empty {
+    text-align: center;
+    color: #888;
+    padding: 3rem;
+    font-size: 1.1rem;
+  }
+</style>
+</head>
+<body>
+
+<h1>Amazon Products</h1>
+<p class="subtitle">Browse Amazon product categories — each is a CSV with name, category, image, ratings, and prices</p>
+<p class="back-link"><a href="../">&larr; Back to catalog</a></p>
+
+<div class="search-bar">
+  <input type="text" id="search" placeholder="Filter categories...">
+</div>
+
+<div class="summary" id="summary"></div>
+<div class="catalog" id="catalog"></div>
+
+<script>
+const FILTERPANEL_BASE = 'https://filterpanel-csv.vercel.app/FetchCSV?url=';
+const BREAKDOWN_BASE = 'https://breakdown.johndimm.org/?url=';
+
+function getBaseUrl() {
+  const loc = window.location;
+  const path = loc.pathname.endsWith('/') ? loc.pathname : loc.pathname.replace(/\/[^/]*$/, '/');
+  return loc.origin + path;
+}
+
+function formatNumber(n) {
+  return n.toLocaleString();
+}
+
+function formatSize(bytes) {
+  if (bytes < 1024) return bytes + ' B';
+  if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(0) + ' KB';
+  return (bytes / (1024 * 1024)).toFixed(1) + ' MB';
+}
+
+function render(files, query) {
+  const catalog = document.getElementById('catalog');
+  const summary = document.getElementById('summary');
+  const baseUrl = getBaseUrl();
+
+  const filtered = query
+    ? files.filter(f => f.name.toLowerCase().includes(query.toLowerCase()))
+    : files;
+
+  const totalRows = filtered.reduce((s, f) => s + f.rows, 0);
+  summary.textContent = `${filtered.length} categories · ${formatNumber(totalRows)} total rows`;
+
+  if (filtered.length === 0) {
+    catalog.innerHTML = '<div class="empty">No matching categories</div>';
+    return;
+  }
+
+  catalog.innerHTML = filtered.map(f => {
+    const csvUrl = baseUrl + encodeURIComponent(f.file).replace(/%20/g, '+');
+    const encodedCsvUrl = encodeURIComponent(csvUrl);
+    const fpUrl = FILTERPANEL_BASE + encodedCsvUrl;
+    const bdUrl = BREAKDOWN_BASE + encodedCsvUrl + '&title=' + encodeURIComponent(f.name);
+
+    return `<div class="card">
+      <div class="card-info">
+        <h2>${f.name}</h2>
+        <span class="card-meta">${formatNumber(f.rows)} rows · ${f.columns} columns · ${formatSize(f.size_bytes)}</span>
+      </div>
+      <div class="card-links">
+        <a href="${fpUrl}" target="_blank">FilterPanel</a>
+        <a href="${bdUrl}" target="_blank">Breakdown</a>
+        <a href="${f.file}" class="download" download>CSV</a>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+fetch('files.json')
+  .then(r => r.json())
+  .then(files => {
+    files.sort((a, b) => b.rows - a.rows);
+    render(files, '');
+    document.getElementById('search').addEventListener('input', e => {
+      render(files, e.target.value);
+    });
+  })
+  .catch(() => {
+    document.getElementById('catalog').innerHTML = '<div class="empty">Could not load files.json</div>';
+  });
+</script>
+
+</body>
+</html>

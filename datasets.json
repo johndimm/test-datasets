@@ -167,5 +167,19 @@
     "filterpanel_url": "https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjohndimm%2Ftest-datasets%2Fmain%2Fchinook%2Fchinook.csv",
     "breakdown_url": "https://breakdown.johndimm.org/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjohndimm%2Ftest-datasets%2Fmain%2Fchinook%2Fchinook.csv&title=Chinook",
     "date_added": "2026-12-14"
+  },
+  {
+    "name": "Amazon Products",
+    "description": "Amazon product listings across 113 categories — name, category, image, ratings, and prices",
+    "rows": 851498,
+    "columns": 9,
+    "csv_file": "",
+    "source_url": "https://www.kaggle.com/datasets/lokeshparab/amazon-products-dataset",
+    "repo_url": "",
+    "google_sheets_url": "",
+    "filterpanel_url": "",
+    "breakdown_url": "",
+    "browse_url": "./amazon/",
+    "date_added": "2026-12-14"
   }
 ]
