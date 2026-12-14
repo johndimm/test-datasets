@@ -162,10 +162,10 @@
     "columns": 9,
     "csv_file": "./chinook/chinook.csv",
     "source_url": "https://github.com/lerocha/chinook-database",
-    "repo_url": "",
+    "repo_url": "https://raw.githubusercontent.com/johndimm/test-datasets/main/chinook/chinook.db",
     "google_sheets_url": "",
-    "filterpanel_url": "",
-    "breakdown_url": "",
+    "filterpanel_url": "https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjohndimm%2Ftest-datasets%2Fmain%2Fchinook%2Fchinook.csv",
+    "breakdown_url": "https://breakdown.johndimm.org/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjohndimm%2Ftest-datasets%2Fmain%2Fchinook%2Fchinook.csv&title=Chinook",
     "date_added": "2026-12-14"
   }
 ]
