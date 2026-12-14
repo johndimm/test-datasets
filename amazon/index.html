@@ -159,6 +159,7 @@
 <script>
 const FILTERPANEL_BASE = 'https://filterpanel-csv.vercel.app/FetchCSV?url=';
 const BREAKDOWN_BASE = 'https://breakdown.johndimm.org/?url=';
+const RAW_BASE = 'https://raw.githubusercontent.com/johndimm/test-datasets/main/amazon/';
 const RELEASE_BASE = 'https://github.com/johndimm/test-datasets/releases/download/amazon-v1/';
 
 function formatNumber(n) {
@@ -188,8 +189,9 @@ function render(files, query) {
   }
 
   catalog.innerHTML = filtered.map(f => {
+    const rawUrl = RAW_BASE + encodeURIComponent(f.file);
     const releaseFile = f.release_file || f.file.replace(/ /g, '.');
-    const csvUrl = RELEASE_BASE + releaseFile;
+    const csvUrl = rawUrl;
     const encodedCsvUrl = encodeURIComponent(csvUrl);
     const fpUrl = FILTERPANEL_BASE + encodedCsvUrl;
     const bdUrl = BREAKDOWN_BASE + encodedCsvUrl + '&title=' + encodeURIComponent(f.name);
