@@ -181,5 +181,18 @@
     "breakdown_url": "",
     "browse_url": "./amazon/",
     "date_added": "2026-12-14"
+  },
+  {
+    "name": "US Firearm Deaths by State & Intent (CDC)",
+    "description": "CDC firearm mortality data — deaths by intent, demographics, and state-level rates (2001–2024)",
+    "rows": 9101,
+    "columns": 14,
+    "csv_file": "./firearms/firearm_deaths_by_intent.csv",
+    "source_url": "https://www.cdc.gov/nchs/fastats/injury.htm",
+    "repo_url": "https://raw.githubusercontent.com/johndimm/test-datasets/main/firearms/firearm_deaths_by_intent.csv",
+    "google_sheets_url": "",
+    "filterpanel_url": "https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjohndimm%2Ftest-datasets%2Fmain%2Ffirearms%2Ffirearm_deaths_by_intent.csv",
+    "breakdown_url": "https://breakdown.johndimm.org/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjohndimm%2Ftest-datasets%2Fmain%2Ffirearms%2Ffirearm_deaths_by_intent.csv&title=US%20Firearm%20Deaths%20by%20Intent",
+    "date_added": "2026-12-14"
   }
 ]

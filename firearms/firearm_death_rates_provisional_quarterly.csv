@@ -1,0 +1,2361 @@
+year_quarter,year,quarter,period_end,time_period,rate_type,group_type,group,state_abbr,rate,state_rank,is_provisional
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,Overall,United States,US,14.2,,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,Sex,Female,,4.1,,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,Sex,Male,,24.4,,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Alabama,AL,26.4,4,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Alaska,AK,21.4,10,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Arizona,AZ,19.9,12,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Arkansas,AR,22.7,8,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,California,CA,8.6,45,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Colorado,CO,17.1,21,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Connecticut,CT,6.6,46,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Delaware,DE,12.1,39,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,District of Columbia,DC,23.5,6,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Florida,FL,14.2,34,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Georgia,GA,19.4,15,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Hawaii,HI,4.1,49,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Idaho,ID,17.7,19,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Illinois,IL,14.4,31,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Indiana,IN,18.0,18,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Iowa,IA,12.0,40,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Kansas,KS,16.1,23,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Kentucky,KY,18.3,17,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Louisiana,LA,28.0,2,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Maine,ME,11.8,41,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Maryland,MD,13.2,36,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Massachusetts,MA,3.7,50,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Michigan,MI,14.5,29,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Minnesota,MN,9.5,44,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Mississippi,MS,29.3,1,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Missouri,MO,23.7,5,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Montana,MT,23.1,7,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Nebraska,NE,11.1,42,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Nevada,NV,18.6,16,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,New Hampshire,NH,10.6,43,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,New Jersey,NJ,4.9,48,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,New Mexico,NM,26.9,3,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,New York,NY,5.0,47,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,North Carolina,NC,16.5,22,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,North Dakota,ND,14.7,27,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Ohio,OH,15.5,24,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Oklahoma,OK,19.5,14,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Oregon,OR,14.3,33,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Pennsylvania,PA,14.4,31,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Rhode Island,RI,3.3,51,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,South Carolina,SC,21.6,9,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,South Dakota,SD,15.0,25,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Tennessee,TN,21.2,11,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Texas,TX,14.9,26,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Utah,UT,14.7,27,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Vermont,VT,12.3,38,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Virginia,VA,14.5,29,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Washington,WA,12.6,37,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,West Virginia,WV,17.4,20,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Wisconsin,WI,13.9,35,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Age-adjusted,State,Wyoming,WY,19.8,13,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,Overall,United States,US,14.4,,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,Sex,Female,,4.1,,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,Sex,Male,,24.9,,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,Age,1-4,,0.8,,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,Age,15-24,,21.1,,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,Age,25-34,,22.6,,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,Age,35-44,,18.0,,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,Age,45-54,,14.7,,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,Age,5-14,,1.6,,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,Age,55-64,,13.5,,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,Age,65-74,,12.0,,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,Age,75-84,,16.3,,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,Age,85+,,17.7,,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Alabama,AL,26.1,4,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Alaska,AK,21.5,10,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Arizona,AZ,20.6,12,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Arkansas,AR,22.9,8,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,California,CA,8.9,45,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Colorado,CO,17.8,20,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Connecticut,CT,6.6,46,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Delaware,DE,12.6,40,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,District of Columbia,DC,25.0,5,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Florida,FL,14.8,28,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Georgia,GA,19.5,14,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Hawaii,HI,4.4,49,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Idaho,ID,17.8,20,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Illinois,IL,14.4,32,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Indiana,IN,18.2,18,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Iowa,IA,12.3,41,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Kansas,KS,16.0,23,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Kentucky,KY,18.2,18,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Louisiana,LA,27.5,2,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Maine,ME,12.8,38,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Maryland,MD,12.8,38,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Massachusetts,MA,3.8,50,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Michigan,MI,14.5,31,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Minnesota,MN,9.6,44,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Mississippi,MS,28.4,1,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Missouri,MO,23.5,6,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Montana,MT,23.4,7,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Nebraska,NE,11.4,43,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Nevada,NV,19.4,16,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,New Hampshire,NH,11.6,42,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,New Jersey,NJ,5.0,47,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,New Mexico,NM,27.0,3,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,New York,NY,5.0,47,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,North Carolina,NC,16.9,22,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,North Dakota,ND,14.2,33,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Ohio,OH,15.6,24,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Oklahoma,OK,19.5,14,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Oregon,OR,15.3,25,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Pennsylvania,PA,14.6,30,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Rhode Island,RI,3.7,51,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,South Carolina,SC,21.8,9,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,South Dakota,SD,14.7,29,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Tennessee,TN,21.5,10,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Texas,TX,15.1,26,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Utah,UT,14.2,33,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Vermont,VT,13.1,37,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Virginia,VA,14.9,27,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Washington,WA,13.2,36,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,West Virginia,WV,18.8,17,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Wisconsin,WI,14.0,35,True
+2023 Q1,2023,1,2023-03-31,12 months ending,Crude,State,Wyoming,WY,20.4,13,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,Overall,United States,US,13.6,,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,Sex,Female,,4.0,,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,Sex,Male,,23.4,,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Alabama,AL,27.9,2,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Alaska,AK,18.7,14,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Arizona,AZ,18.0,16,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Arkansas,AR,22.7,7,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,California,CA,8.2,45,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Colorado,CO,15.1,23,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Connecticut,CT,6.9,46,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Delaware,DE,14.4,27,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,District of Columbia,DC,26.0,4,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Florida,FL,14.2,30,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Georgia,GA,18.6,15,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Hawaii,HI,4.3,49,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Idaho,ID,19.1,13,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Illinois,IL,11.9,38,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Indiana,IN,17.6,19,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Iowa,IA,12.1,36,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Kansas,KS,16.2,21,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Kentucky,KY,17.3,20,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Louisiana,LA,29.0,1,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Maine,ME,10.6,41,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Maryland,MD,11.7,39,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Massachusetts,MA,3.6,51,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Michigan,MI,12.4,35,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Minnesota,MN,8.3,44,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Mississippi,MS,27.5,3,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Missouri,MO,21.3,10,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Montana,MT,21.5,8,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Nebraska,NE,8.5,43,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Nevada,NV,18.0,16,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,New Hampshire,NH,9.9,42,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,New Jersey,NJ,4.7,47,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,New Mexico,NM,24.8,5,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,New York,NY,4.1,50,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,North Carolina,NC,15.3,22,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,North Dakota,ND,11.2,40,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Ohio,OH,14.9,25,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Oklahoma,OK,18.0,16,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Oregon,OR,14.6,26,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Pennsylvania,PA,13.6,32,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Rhode Island,RI,4.6,48,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,South Carolina,SC,21.5,8,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,South Dakota,SD,15.1,23,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Tennessee,TN,22.9,6,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Texas,TX,14.3,29,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Utah,UT,14.4,27,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Vermont,VT,12.1,36,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Virginia,VA,13.6,32,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Washington,WA,13.2,34,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,West Virginia,WV,19.4,12,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Wisconsin,WI,13.8,31,True
+2023 Q1,2023,1,2023-03-31,3-month period,Age-adjusted,State,Wyoming,WY,20.4,11,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,Overall,United States,US,13.8,,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,Sex,Female,,4.0,,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,Sex,Male,,23.7,,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,Age,1-4,,0.6,,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,Age,15-24,,20.4,,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,Age,25-34,,20.5,,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,Age,35-44,,17.4,,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,Age,45-54,,14.3,,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,Age,5-14,,1.8,,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,Age,55-64,,12.8,,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,Age,65-74,,12.1,,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,Age,75-84,,15.5,,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,Age,85+,,18.1,,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Alabama,AL,27.4,2,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Alaska,AK,19.6,13,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Arizona,AZ,18.5,16,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Arkansas,AR,22.9,6,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,California,CA,8.5,44,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Colorado,CO,15.8,22,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Connecticut,CT,6.8,46,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Delaware,DE,14.8,27,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,District of Columbia,DC,26.6,3,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Florida,FL,15.0,25,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Georgia,GA,18.7,15,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Hawaii,HI,5.0,48,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Idaho,ID,18.2,17,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Illinois,IL,11.9,38,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Indiana,IN,17.4,19,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Iowa,IA,12.2,37,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Kansas,KS,16.1,21,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Kentucky,KY,17.3,20,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Louisiana,LA,28.1,1,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Maine,ME,10.9,41,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Maryland,MD,11.3,39,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Massachusetts,MA,3.8,51,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Michigan,MI,12.6,36,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Minnesota,MN,8.2,45,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Mississippi,MS,26.3,4,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Missouri,MO,20.8,10,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Montana,MT,21.6,9,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Nebraska,NE,8.7,43,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Nevada,NV,18.8,14,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,New Hampshire,NH,10.3,42,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,New Jersey,NJ,4.7,49,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,New Mexico,NM,25.2,5,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,New York,NY,4.2,50,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,North Carolina,NC,15.6,24,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,North Dakota,ND,11.3,39,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Ohio,OH,15.0,25,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Oklahoma,OK,17.9,18,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Oregon,OR,15.8,22,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Pennsylvania,PA,13.9,33,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Rhode Island,RI,5.1,47,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,South Carolina,SC,22.0,8,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,South Dakota,SD,14.0,31,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Tennessee,TN,22.9,6,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Texas,TX,14.4,28,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Utah,UT,14.1,29,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Vermont,VT,13.0,35,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Virginia,VA,14.1,29,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Washington,WA,13.7,34,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,West Virginia,WV,20.5,12,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Wisconsin,WI,14.0,31,True
+2023 Q1,2023,1,2023-03-31,3-month period,Crude,State,Wyoming,WY,20.6,11,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,Overall,United States,US,14.0,,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,Sex,Female,,4.1,,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,Sex,Male,,24.2,,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Alabama,AL,26.2,4,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Alaska,AK,22.5,8,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Arizona,AZ,18.9,15,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Arkansas,AR,22.4,9,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,California,CA,8.3,45,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Colorado,CO,17.3,19,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Connecticut,CT,6.3,46,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Delaware,DE,12.2,38,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,District of Columbia,DC,24.5,5,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Florida,FL,13.8,34,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Georgia,GA,19.3,14,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Hawaii,HI,4.0,49,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Idaho,ID,16.9,21,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Illinois,IL,14.4,30,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Indiana,IN,18.1,18,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Iowa,IA,11.9,39,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Kansas,KS,15.9,23,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Kentucky,KY,18.2,17,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Louisiana,LA,28.1,2,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Maine,ME,11.1,41,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Maryland,MD,12.9,36,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Massachusetts,MA,3.7,50,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Michigan,MI,14.4,30,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Minnesota,MN,8.8,44,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Mississippi,MS,30.0,1,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Missouri,MO,23.6,7,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Montana,MT,23.7,6,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Nebraska,NE,11.1,41,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Nevada,NV,18.5,16,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,New Hampshire,NH,10.4,43,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,New Jersey,NJ,5.0,47,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,New Mexico,NM,27.2,3,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,New York,NY,4.9,48,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,North Carolina,NC,16.5,22,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,North Dakota,ND,15.9,23,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Ohio,OH,15.2,25,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Oklahoma,OK,19.9,13,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Oregon,OR,14.3,32,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Pennsylvania,PA,14.1,33,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Rhode Island,RI,3.6,51,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,South Carolina,SC,20.6,12,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,South Dakota,SD,14.5,29,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Tennessee,TN,21.1,11,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Texas,TX,14.7,27,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Utah,UT,15.2,25,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Vermont,VT,11.4,40,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Virginia,VA,14.6,28,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Washington,WA,12.9,36,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,West Virginia,WV,17.0,20,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Wisconsin,WI,13.6,35,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Age-adjusted,State,Wyoming,WY,22.0,10,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,Overall,United States,US,14.2,,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,Sex,Female,,4.1,,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,Sex,Male,,24.6,,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,Age,1-4,,0.8,,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,Age,15-24,,21.2,,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,Age,25-34,,21.8,,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,Age,35-44,,17.9,,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,Age,45-54,,14.6,,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,Age,5-14,,1.6,,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,Age,55-64,,13.4,,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,Age,65-74,,11.8,,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,Age,75-84,,15.9,,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,Age,85+,,18.9,,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Alabama,AL,25.9,5,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Alaska,AK,22.6,9,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Arizona,AZ,19.6,14,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Arkansas,AR,22.5,10,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,California,CA,8.6,45,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Colorado,CO,17.9,20,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Connecticut,CT,6.3,46,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Delaware,DE,12.5,37,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,District of Columbia,DC,26.1,4,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Florida,FL,14.3,31,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Georgia,GA,19.4,15,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Hawaii,HI,4.2,49,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Idaho,ID,17.0,21,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Illinois,IL,14.2,33,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Indiana,IN,18.3,17,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Iowa,IA,12.1,40,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Kansas,KS,15.8,23,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Kentucky,KY,18.2,18,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Louisiana,LA,27.5,2,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Maine,ME,11.9,41,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Maryland,MD,12.5,37,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Massachusetts,MA,3.9,50,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Michigan,MI,14.4,30,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Minnesota,MN,9.1,44,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Mississippi,MS,29.0,1,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Missouri,MO,23.4,7,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Montana,MT,24.3,6,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Nebraska,NE,11.2,42,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Nevada,NV,19.3,16,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,New Hampshire,NH,11.1,43,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,New Jersey,NJ,5.0,47,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,New Mexico,NM,27.3,3,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,New York,NY,5.0,47,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,North Carolina,NC,16.8,22,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,North Dakota,ND,15.6,24,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Ohio,OH,15.2,26,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Oklahoma,OK,19.9,13,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Oregon,OR,15.4,25,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Pennsylvania,PA,14.3,31,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Rhode Island,RI,3.9,50,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,South Carolina,SC,20.8,12,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,South Dakota,SD,14.2,33,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Tennessee,TN,21.4,11,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Texas,TX,14.8,28,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Utah,UT,14.7,29,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Vermont,VT,12.2,39,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Virginia,VA,14.9,27,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Washington,WA,13.5,36,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,West Virginia,WV,18.1,19,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Wisconsin,WI,13.7,35,True
+2023 Q2,2023,2,2023-06-30,12 months ending,Crude,State,Wyoming,WY,22.8,8,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,Overall,United States,US,14.0,,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,Sex,Female,,4.0,,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,Sex,Male,,24.2,,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Alabama,AL,25.7,6,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Alaska,AK,24.4,7,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Arizona,AZ,18.3,17,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Arkansas,AR,23.3,10,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,California,CA,7.7,45,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Colorado,CO,17.4,19,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Connecticut,CT,5.7,46,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Delaware,DE,10.0,40,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,District of Columbia,DC,30.4,3,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Florida,FL,13.1,33,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Georgia,GA,19.4,13,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Hawaii,HI,4.2,50,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Idaho,ID,16.8,21,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Illinois,IL,14.8,28,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Indiana,IN,19.2,14,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Iowa,IA,10.2,39,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Kansas,KS,16.2,22,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Kentucky,KY,18.7,15,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Louisiana,LA,31.1,2,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Maine,ME,9.7,42,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Maryland,MD,12.8,35,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Massachusetts,MA,3.5,51,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Michigan,MI,15.2,27,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Minnesota,MN,8.8,43,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Mississippi,MS,32.0,1,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Missouri,MO,24.3,8,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Montana,MT,23.5,9,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Nebraska,NE,12.0,37,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Nevada,NV,17.9,18,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,New Hampshire,NH,8.6,44,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,New Jersey,NJ,5.1,48,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,New Mexico,NM,28.3,5,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,New York,NY,5.1,48,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,North Carolina,NC,16.9,20,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,North Dakota,ND,16.2,22,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Ohio,OH,14.7,29,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Oklahoma,OK,20.8,11,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Oregon,OR,13.7,31,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Pennsylvania,PA,13.6,32,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Rhode Island,RI,5.3,47,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,South Carolina,SC,18.7,15,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,South Dakota,SD,10.5,38,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Tennessee,TN,20.7,12,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Texas,TX,15.3,26,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Utah,UT,16.0,25,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Vermont,VT,9.8,41,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Virginia,VA,14.7,29,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Washington,WA,13.0,34,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,West Virginia,WV,16.2,22,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Wisconsin,WI,12.6,36,True
+2023 Q2,2023,2,2023-06-30,3-month period,Age-adjusted,State,Wyoming,WY,28.7,4,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,Overall,United States,US,14.2,,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,Sex,Female,,4.0,,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,Sex,Male,,24.6,,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,Age,1-4,,1.0,,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,Age,15-24,,22.0,,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,Age,25-34,,21.0,,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,Age,35-44,,17.9,,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,Age,45-54,,14.8,,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,Age,5-14,,1.6,,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,Age,55-64,,13.6,,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,Age,65-74,,11.9,,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,Age,75-84,,15.6,,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,Age,85+,,16.7,,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Alabama,AL,25.5,6,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Alaska,AK,25.1,7,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Arizona,AZ,19.2,15,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Arkansas,AR,23.4,10,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,California,CA,8.0,45,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Colorado,CO,18.0,19,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Connecticut,CT,5.8,46,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Delaware,DE,10.5,39,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,District of Columbia,DC,33.6,1,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Florida,FL,13.6,33,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Georgia,GA,19.5,13,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Hawaii,HI,3.9,50,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Idaho,ID,17.3,21,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Illinois,IL,14.5,30,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Indiana,IN,19.5,13,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Iowa,IA,10.5,39,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Kansas,KS,16.1,24,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Kentucky,KY,18.8,17,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Louisiana,LA,30.2,3,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Maine,ME,10.0,42,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Maryland,MD,12.6,36,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Massachusetts,MA,3.7,51,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Michigan,MI,15.0,27,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Minnesota,MN,9.2,43,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Mississippi,MS,31.6,2,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Missouri,MO,24.4,8,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Montana,MT,24.0,9,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Nebraska,NE,11.9,37,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Nevada,NV,19.2,15,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,New Hampshire,NH,8.8,44,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,New Jersey,NJ,5.0,49,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,New Mexico,NM,28.4,5,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,New York,NY,5.2,48,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,North Carolina,NC,17.0,22,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,North Dakota,ND,16.9,23,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Ohio,OH,14.6,29,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Oklahoma,OK,21.1,12,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Oregon,OR,14.5,30,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Pennsylvania,PA,13.9,32,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Rhode Island,RI,5.5,47,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,South Carolina,SC,18.5,18,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,South Dakota,SD,10.9,38,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Tennessee,TN,21.2,11,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Texas,TX,15.4,26,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Utah,UT,15.6,25,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Vermont,VT,10.5,39,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Virginia,VA,15.0,27,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Washington,WA,13.3,34,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,West Virginia,WV,17.4,20,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Wisconsin,WI,12.9,35,True
+2023 Q2,2023,2,2023-06-30,3-month period,Crude,State,Wyoming,WY,30.2,3,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,Overall,United States,US,13.9,,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,Sex,Female,,4.0,,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,Sex,Male,,24.0,,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Alabama,AL,25.6,4,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Alaska,AK,22.2,7,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Arizona,AZ,18.5,17,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Arkansas,AR,22.0,9,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,California,CA,8.1,45,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Colorado,CO,17.1,20,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Connecticut,CT,6.2,46,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Delaware,DE,12.1,39,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,District of Columbia,DC,27.1,3,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Florida,FL,14.0,30,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Georgia,GA,19.4,14,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Hawaii,HI,4.6,48,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Idaho,ID,18.7,16,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Illinois,IL,13.9,32,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Indiana,IN,17.9,19,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Iowa,IA,11.3,41,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Kansas,KS,16.1,23,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Kentucky,KY,18.8,15,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Louisiana,LA,28.1,2,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Maine,ME,12.6,38,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Maryland,MD,12.8,36,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Massachusetts,MA,3.8,51,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Michigan,MI,14.3,29,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Minnesota,MN,8.7,44,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Mississippi,MS,30.1,1,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Missouri,MO,22.1,8,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Montana,MT,22.3,6,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Nebraska,NE,10.4,42,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Nevada,NV,18.5,17,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,New Hampshire,NH,9.9,43,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,New Jersey,NJ,4.6,48,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,New Mexico,NM,24.9,5,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,New York,NY,4.8,47,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,North Carolina,NC,16.5,22,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,North Dakota,ND,14.8,26,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Ohio,OH,15.0,24,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Oklahoma,OK,20.3,12,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Oregon,OR,14.0,30,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Pennsylvania,PA,13.8,33,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Rhode Island,RI,4.6,48,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,South Carolina,SC,19.6,13,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,South Dakota,SD,12.7,37,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Tennessee,TN,21.5,11,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Texas,TX,14.7,27,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Utah,UT,14.9,25,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Vermont,VT,11.6,40,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Virginia,VA,14.7,27,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Washington,WA,13.1,34,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,West Virginia,WV,16.8,21,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Wisconsin,WI,13.0,35,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Age-adjusted,State,Wyoming,WY,21.6,10,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,Overall,United States,US,14.1,,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,Sex,Female,,4.0,,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,Sex,Male,,24.4,,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,Age,1-4,,0.9,,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,Age,15-24,,20.7,,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,Age,25-34,,21.4,,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,Age,35-44,,17.8,,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,Age,45-54,,14.6,,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,Age,5-14,,1.6,,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,Age,55-64,,13.5,,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,Age,65-74,,11.9,,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,Age,75-84,,15.8,,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,Age,85+,,18.5,,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Alabama,AL,25.2,4,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Alaska,AK,22.8,7,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Arizona,AZ,19.2,16,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Arkansas,AR,22.0,9,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,California,CA,8.3,45,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Colorado,CO,17.7,21,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Connecticut,CT,6.2,46,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Delaware,DE,12.3,40,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,District of Columbia,DC,29.5,1,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Florida,FL,14.7,27,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Georgia,GA,19.4,15,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Hawaii,HI,4.8,49,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Idaho,ID,18.8,18,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Illinois,IL,13.8,33,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Indiana,IN,18.1,19,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Iowa,IA,11.5,41,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Kansas,KS,15.9,23,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Kentucky,KY,19.0,17,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Louisiana,LA,27.4,3,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Maine,ME,13.6,34,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Maryland,MD,12.5,37,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Massachusetts,MA,3.9,51,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Michigan,MI,14.2,31,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Minnesota,MN,9.0,44,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Mississippi,MS,29.3,2,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Missouri,MO,22.0,9,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Montana,MT,23.1,6,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Nebraska,NE,10.4,43,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Nevada,NV,19.5,14,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,New Hampshire,NH,10.9,42,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,New Jersey,NJ,4.6,50,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,New Mexico,NM,24.9,5,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,New York,NY,4.9,47,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,North Carolina,NC,16.8,22,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,North Dakota,ND,14.7,27,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Ohio,OH,15.1,24,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Oklahoma,OK,20.5,12,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Oregon,OR,15.0,26,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Pennsylvania,PA,14.0,32,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Rhode Island,RI,4.9,47,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,South Carolina,SC,19.8,13,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,South Dakota,SD,12.4,39,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Tennessee,TN,21.7,11,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Texas,TX,14.7,27,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Utah,UT,14.3,30,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Vermont,VT,12.5,37,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Virginia,VA,15.1,24,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Washington,WA,13.6,34,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,West Virginia,WV,17.9,20,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Wisconsin,WI,13.2,36,True
+2023 Q3,2023,3,2023-09-30,12 months ending,Crude,State,Wyoming,WY,22.6,8,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,Overall,United States,US,14.3,,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,Sex,Female,,4.2,,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,Sex,Male,,24.6,,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Alabama,AL,25.1,4,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Alaska,AK,23.3,6,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Arizona,AZ,18.9,14,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Arkansas,AR,21.9,9,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,California,CA,8.5,45,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Colorado,CO,16.7,22,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Connecticut,CT,6.2,46,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Delaware,DE,11.7,40,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,District of Columbia,DC,34.1,1,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Florida,FL,14.8,29,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Georgia,GA,18.4,16,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Hawaii,HI,6.1,47,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Idaho,ID,21.4,10,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Illinois,IL,14.6,30,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Indiana,IN,17.2,21,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Iowa,IA,9.7,42,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Kansas,KS,18.1,18,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Kentucky,KY,21.3,11,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Louisiana,LA,25.6,3,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Maine,ME,15.5,24,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Maryland,MD,13.7,34,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Massachusetts,MA,4.2,50,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Michigan,MI,15.1,27,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Minnesota,MN,9.6,44,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Mississippi,MS,30.1,2,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Missouri,MO,19.9,12,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Montana,MT,17.9,20,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Nebraska,NE,10.4,41,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Nevada,NV,19.7,13,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,New Hampshire,NH,9.7,42,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,New Jersey,NJ,4.2,50,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,New Mexico,NM,23.6,5,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,New York,NY,5.6,48,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,North Carolina,NC,18.0,19,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,North Dakota,ND,12.4,39,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Ohio,OH,15.7,23,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Oklahoma,OK,23.1,7,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Oregon,OR,13.6,35,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Pennsylvania,PA,14.3,32,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Rhode Island,RI,5.5,49,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,South Carolina,SC,18.5,15,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,South Dakota,SD,12.8,36,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Tennessee,TN,22.1,8,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Texas,TX,15.5,24,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Utah,UT,14.6,30,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Vermont,VT,12.8,36,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Virginia,VA,15.0,28,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Washington,WA,13.9,33,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,West Virginia,WV,15.2,26,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Wisconsin,WI,12.7,38,True
+2023 Q3,2023,3,2023-09-30,3-month period,Age-adjusted,State,Wyoming,WY,18.4,16,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,Overall,United States,US,14.5,,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,Sex,Female,,4.2,,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,Sex,Male,,25.0,,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,Age,1-4,,0.9,,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,Age,15-24,,20.2,,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,Age,25-34,,22.4,,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,Age,35-44,,18.7,,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,Age,45-54,,15.0,,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,Age,5-14,,1.5,,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,Age,55-64,,14.0,,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,Age,65-74,,12.4,,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,Age,75-84,,16.3,,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,Age,85+,,19.7,,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Alabama,AL,24.8,4,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Alaska,AK,23.4,6,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Arizona,AZ,19.5,14,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Arkansas,AR,21.6,10,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,California,CA,8.7,45,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Colorado,CO,17.3,22,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Connecticut,CT,6.1,47,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Delaware,DE,10.8,41,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,District of Columbia,DC,38.8,1,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Florida,FL,15.8,25,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Georgia,GA,18.6,16,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Hawaii,HI,6.4,46,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Idaho,ID,22.0,9,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Illinois,IL,14.7,30,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Indiana,IN,17.4,21,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Iowa,IA,9.9,43,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Kansas,KS,18.0,20,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Kentucky,KY,21.6,10,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Louisiana,LA,25.2,3,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Maine,ME,16.9,23,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Maryland,MD,13.2,36,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Massachusetts,MA,4.3,50,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Michigan,MI,14.9,29,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Minnesota,MN,9.9,43,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Mississippi,MS,29.3,2,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Missouri,MO,20.1,13,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Montana,MT,19.1,15,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Nebraska,NE,10.3,42,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Nevada,NV,20.7,12,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,New Hampshire,NH,11.4,40,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,New Jersey,NJ,4.3,50,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,New Mexico,NM,23.1,7,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,New York,NY,5.7,49,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,North Carolina,NC,18.2,19,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,North Dakota,ND,12.7,38,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Ohio,OH,15.7,26,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Oklahoma,OK,23.5,5,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Oregon,OR,14.6,32,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Pennsylvania,PA,14.7,30,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Rhode Island,RI,5.8,48,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,South Carolina,SC,18.4,18,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,South Dakota,SD,12.6,39,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Tennessee,TN,22.3,8,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Texas,TX,15.6,27,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Utah,UT,13.9,34,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Vermont,VT,13.6,35,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Virginia,VA,15.4,28,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Washington,WA,14.4,33,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,West Virginia,WV,16.0,24,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Wisconsin,WI,12.9,37,True
+2023 Q3,2023,3,2023-09-30,3-month period,Crude,State,Wyoming,WY,18.5,17,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,Overall,United States,US,13.7,,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,Sex,Female,,4.0,,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,Sex,Male,,23.7,,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Alabama,AL,25.6,4,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Alaska,AK,23.5,6,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Arizona,AZ,18.5,15,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Arkansas,AR,21.9,8,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,California,CA,8.0,45,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Colorado,CO,16.6,21,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Connecticut,CT,6.2,46,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Delaware,DE,12.0,39,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,District of Columbia,DC,30.6,1,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Florida,FL,13.7,31,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Georgia,GA,18.6,14,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Hawaii,HI,4.9,47,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Idaho,ID,17.9,19,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Illinois,IL,13.5,33,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Indiana,IN,18.3,18,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Iowa,IA,10.5,42,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Kansas,KS,16.3,23,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Kentucky,KY,18.4,16,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Louisiana,LA,28.3,3,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Maine,ME,14.0,28,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Maryland,MD,12.3,37,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Massachusetts,MA,3.7,51,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Michigan,MI,13.9,29,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Minnesota,MN,8.9,44,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Mississippi,MS,29.4,2,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Missouri,MO,21.4,11,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Montana,MT,21.5,9,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Nebraska,NE,10.6,41,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Nevada,NV,18.4,16,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,New Hampshire,NH,9.6,43,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,New Jersey,NJ,4.6,50,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,New Mexico,NM,25.3,5,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,New York,NY,4.7,49,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,North Carolina,NC,16.4,22,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,North Dakota,ND,12.8,35,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Ohio,OH,15.0,24,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Oklahoma,OK,19.9,12,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Oregon,OR,14.2,27,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Pennsylvania,PA,13.6,32,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Rhode Island,RI,4.8,48,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,South Carolina,SC,19.1,13,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,South Dakota,SD,12.3,37,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Tennessee,TN,22.0,7,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Texas,TX,14.9,25,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Utah,UT,14.8,26,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Vermont,VT,12.0,39,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Virginia,VA,13.8,30,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Washington,WA,13.0,34,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,West Virginia,WV,16.8,20,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Wisconsin,WI,12.7,36,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Age-adjusted,State,Wyoming,WY,21.5,9,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,Overall,United States,US,14.0,,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,Sex,Female,,4.0,,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,Sex,Male,,24.1,,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,Age,1-4,,0.8,,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,Age,15-24,,20.3,,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,Age,25-34,,21.1,,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,Age,35-44,,17.8,,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,Age,45-54,,14.5,,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,Age,5-14,,1.6,,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,Age,55-64,,13.2,,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,Age,65-74,,11.8,,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,Age,75-84,,15.9,,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,Age,85+,,17.7,,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Alabama,AL,25.3,4,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Alaska,AK,24.0,6,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Arizona,AZ,19.1,14,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Arkansas,AR,21.9,9,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,California,CA,8.2,45,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Colorado,CO,17.3,21,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Connecticut,CT,6.2,46,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Delaware,DE,12.0,39,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,District of Columbia,DC,33.1,1,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Florida,FL,14.4,27,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Georgia,GA,18.8,16,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Hawaii,HI,5.1,48,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Idaho,ID,18.1,19,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Illinois,IL,13.5,33,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Indiana,IN,18.3,18,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Iowa,IA,10.6,42,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Kansas,KS,16.2,23,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Kentucky,KY,18.6,17,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Louisiana,LA,27.6,3,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Maine,ME,14.3,28,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Maryland,MD,11.9,40,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Massachusetts,MA,3.9,51,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Michigan,MI,13.8,32,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Minnesota,MN,9.1,44,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Mississippi,MS,28.7,2,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Missouri,MO,21.4,11,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Montana,MT,21.8,10,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Nebraska,NE,10.8,41,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Nevada,NV,19.3,13,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,New Hampshire,NH,10.2,43,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,New Jersey,NJ,4.6,50,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,New Mexico,NM,25.1,5,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,New York,NY,4.8,49,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,North Carolina,NC,16.6,22,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,North Dakota,ND,13.1,35,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Ohio,OH,15.0,25,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Oklahoma,OK,20.1,12,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Oregon,OR,15.2,24,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Pennsylvania,PA,13.9,31,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Rhode Island,RI,5.3,47,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,South Carolina,SC,19.0,15,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,South Dakota,SD,12.2,38,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Tennessee,TN,22.3,7,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Texas,TX,15.0,25,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Utah,UT,14.3,28,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Vermont,VT,12.8,37,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Virginia,VA,14.2,30,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Washington,WA,13.5,33,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,West Virginia,WV,17.8,20,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Wisconsin,WI,12.9,36,True
+2023 Q4,2023,4,2023-12-31,12 months ending,Crude,State,Wyoming,WY,22.3,7,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,Overall,United States,US,13.1,,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,Sex,Female,,3.9,,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,Sex,Male,,22.6,,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Alabama,AL,23.7,6,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Alaska,AK,27.6,3,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Arizona,AZ,18.8,13,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Arkansas,AR,19.6,11,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,California,CA,7.5,45,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Colorado,CO,17.4,19,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Connecticut,CT,6.1,46,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Delaware,DE,11.7,36,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,District of Columbia,DC,32.0,1,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Florida,FL,12.7,32,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Georgia,GA,17.9,16,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Hawaii,HI,4.9,47,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Idaho,ID,14.6,24,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Illinois,IL,12.9,30,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Indiana,IN,19.1,12,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Iowa,IA,10.2,42,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Kansas,KS,14.6,24,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Kentucky,KY,16.4,20,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Louisiana,LA,27.5,4,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Maine,ME,20.2,9,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Maryland,MD,11.0,40,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Massachusetts,MA,3.4,51,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Michigan,MI,12.7,32,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Minnesota,MN,9.1,44,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Mississippi,MS,27.9,2,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Missouri,MO,20.1,10,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Montana,MT,23.0,7,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Nebraska,NE,11.6,37,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Nevada,NV,18.0,15,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,New Hampshire,NH,10.2,42,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,New Jersey,NJ,4.5,48,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,New Mexico,NM,24.7,5,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,New York,NY,4.0,49,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,North Carolina,NC,15.6,22,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,North Dakota,ND,11.5,39,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Ohio,OH,14.6,24,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Oklahoma,OK,17.7,17,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Oregon,OR,15.0,23,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Pennsylvania,PA,12.8,31,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Rhode Island,RI,3.8,50,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,South Carolina,SC,17.7,17,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,South Dakota,SD,10.9,41,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Tennessee,TN,22.4,8,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Texas,TX,14.4,27,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Utah,UT,14.2,28,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Vermont,VT,13.4,29,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Virginia,VA,11.9,34,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Washington,WA,11.9,34,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,West Virginia,WV,16.4,20,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Wisconsin,WI,11.6,37,True
+2023 Q4,2023,4,2023-12-31,3-month period,Age-adjusted,State,Wyoming,WY,18.4,14,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,Overall,United States,US,13.3,,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,Sex,Female,,3.9,,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,Sex,Male,,23.0,,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,Age,1-4,,0.8,,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,Age,15-24,,18.6,,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,Age,25-34,,20.6,,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,Age,35-44,,17.2,,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,Age,45-54,,14.0,,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,Age,5-14,,1.4,,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,Age,55-64,,12.5,,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,Age,65-74,,11.0,,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,Age,75-84,,16.2,,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,Age,85+,,16.2,,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Alabama,AL,23.5,6,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Alaska,AK,27.8,2,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Arizona,AZ,19.2,13,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Arkansas,AR,19.6,11,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,California,CA,7.8,45,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Colorado,CO,18.2,17,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Connecticut,CT,6.3,46,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Delaware,DE,12.0,37,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,District of Columbia,DC,33.5,1,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Florida,FL,13.2,31,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Georgia,GA,18.3,16,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Hawaii,HI,5.0,47,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Idaho,ID,15.0,24,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Illinois,IL,12.9,32,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Indiana,IN,19.0,14,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Iowa,IA,10.0,43,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Kansas,KS,14.5,26,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Kentucky,KY,16.6,21,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Louisiana,LA,26.7,4,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Maine,ME,19.4,12,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Maryland,MD,10.7,41,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Massachusetts,MA,3.7,51,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Michigan,MI,12.7,33,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Minnesota,MN,9.3,44,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Mississippi,MS,27.7,3,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Missouri,MO,20.2,9,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Montana,MT,22.5,8,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Nebraska,NE,12.1,36,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Nevada,NV,18.5,15,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,New Hampshire,NH,10.3,42,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,New Jersey,NJ,4.5,49,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,New Mexico,NM,23.6,5,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,New York,NY,4.2,50,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,North Carolina,NC,15.8,23,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,North Dakota,ND,11.7,39,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Ohio,OH,14.7,25,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Oklahoma,OK,17.8,18,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Oregon,OR,15.9,22,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Pennsylvania,PA,13.3,30,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Rhode Island,RI,4.7,48,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,South Carolina,SC,17.1,20,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,South Dakota,SD,11.3,40,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Tennessee,TN,22.7,7,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Texas,TX,14.5,26,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Utah,UT,13.6,29,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Vermont,VT,14.2,28,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Virginia,VA,12.3,35,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Washington,WA,12.5,34,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,West Virginia,WV,17.2,19,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Wisconsin,WI,11.8,38,True
+2023 Q4,2023,4,2023-12-31,3-month period,Crude,State,Wyoming,WY,19.8,10,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,Overall,United States,US,13.5,,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,Sex,Female,,3.9,,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,Sex,Male,,23.3,,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Alabama,AL,24.3,6,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Alaska,AK,24.7,4,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Arizona,AZ,17.9,17,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Arkansas,AR,21.7,8,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,California,CA,7.7,45,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Colorado,CO,16.8,21,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Connecticut,CT,5.9,46,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Delaware,DE,10.0,42,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,District of Columbia,DC,28.2,2,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Florida,FL,13.5,32,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Georgia,GA,18.2,15,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Hawaii,HI,4.9,47,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Idaho,ID,17.3,19,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Illinois,IL,13.3,33,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Indiana,IN,17.9,17,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Iowa,IA,10.6,41,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Kansas,KS,16.8,21,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Kentucky,KY,18.6,13,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Louisiana,LA,27.0,3,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Maine,ME,14.6,26,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Maryland,MD,12.4,37,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Massachusetts,MA,3.7,51,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Michigan,MI,13.6,31,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Minnesota,MN,9.3,44,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Mississippi,MS,29.7,1,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Missouri,MO,20.6,11,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Montana,MT,21.6,9,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Nebraska,NE,11.5,39,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Nevada,NV,18.5,14,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,New Hampshire,NH,9.8,43,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,New Jersey,NJ,4.4,50,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,New Mexico,NM,24.5,5,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,New York,NY,4.8,48,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,North Carolina,NC,16.9,20,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,North Dakota,ND,13.8,29,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Ohio,OH,14.7,24,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Oklahoma,OK,19.7,12,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Oregon,OR,14.2,28,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Pennsylvania,PA,13.2,34,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Rhode Island,RI,4.8,48,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,South Carolina,SC,18.2,15,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,South Dakota,SD,13.0,35,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Tennessee,TN,21.3,10,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Texas,TX,14.7,24,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Utah,UT,14.3,27,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Vermont,VT,11.4,40,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Virginia,VA,13.7,30,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Washington,WA,12.6,36,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,West Virginia,WV,16.0,23,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Wisconsin,WI,12.3,38,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Age-adjusted,State,Wyoming,WY,22.9,7,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,Overall,United States,US,13.7,,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,Sex,Female,,3.9,,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,Sex,Male,,23.8,,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,Age,1-4,,0.9,,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,Age,15-24,,19.6,,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,Age,25-34,,20.6,,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,Age,35-44,,17.6,,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,Age,45-54,,14.6,,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,Age,5-14,,1.5,,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,Age,55-64,,13.3,,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,Age,65-74,,11.6,,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,Age,75-84,,15.7,,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,Age,85+,,17.3,,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Alabama,AL,23.9,6,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Alaska,AK,24.8,4,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Arizona,AZ,18.6,15,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Arkansas,AR,21.6,9,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,California,CA,7.9,45,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Colorado,CO,17.6,20,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Connecticut,CT,5.9,46,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Delaware,DE,10.1,43,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,District of Columbia,DC,31.0,1,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Florida,FL,14.2,28,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Georgia,GA,18.4,16,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Hawaii,HI,5.0,48,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Idaho,ID,17.9,18,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Illinois,IL,13.2,34,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Indiana,IN,18.0,17,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Iowa,IA,10.7,41,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Kansas,KS,16.6,23,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Kentucky,KY,19.0,14,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Louisiana,LA,26.4,3,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Maine,ME,15.0,25,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Maryland,MD,12.2,38,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Massachusetts,MA,3.9,51,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Michigan,MI,13.5,33,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Minnesota,MN,9.5,44,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Mississippi,MS,29.2,2,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Missouri,MO,20.8,11,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Montana,MT,22.3,8,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Nebraska,NE,11.5,40,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Nevada,NV,19.3,13,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,New Hampshire,NH,10.5,42,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,New Jersey,NJ,4.4,50,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,New Mexico,NM,24.2,5,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,New York,NY,4.9,49,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,North Carolina,NC,17.1,21,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,North Dakota,ND,14.1,29,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Ohio,OH,14.7,27,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Oklahoma,OK,19.9,12,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Oregon,OR,15.2,24,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Pennsylvania,PA,13.6,32,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Rhode Island,RI,5.3,47,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,South Carolina,SC,17.9,18,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,South Dakota,SD,13.1,35,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Tennessee,TN,21.5,10,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Texas,TX,14.8,26,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Utah,UT,13.9,31,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Vermont,VT,12.0,39,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Virginia,VA,14.0,30,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Washington,WA,13.1,35,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,West Virginia,WV,16.9,22,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Wisconsin,WI,12.6,37,True
+2024 Q1,2024,1,2024-03-31,12 months ending,Crude,State,Wyoming,WY,23.8,7,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,Overall,United States,US,12.6,,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,Sex,Female,,3.7,,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,Sex,Male,,21.8,,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Alabama,AL,22.4,5,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Alaska,AK,23.3,4,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Arizona,AZ,15.6,24,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Arkansas,AR,22.0,7,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,California,CA,7.0,44,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Colorado,CO,15.9,23,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Connecticut,CT,5.5,46,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Delaware,DE,6.6,45,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,District of Columbia,DC,16.1,21,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Florida,FL,13.0,31,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Georgia,GA,17.0,18,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Hawaii,HI,4.4,47,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Idaho,ID,16.4,19,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Illinois,IL,10.8,40,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Indiana,IN,16.0,22,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Iowa,IA,12.5,32,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Kansas,KS,18.1,11,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Kentucky,KY,18.0,13,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Louisiana,LA,23.6,3,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Maine,ME,13.1,29,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Maryland,MD,12.0,35,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Massachusetts,MA,3.6,51,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Michigan,MI,11.2,39,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Minnesota,MN,9.5,43,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Mississippi,MS,28.7,1,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Missouri,MO,18.3,10,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Montana,MT,22.3,6,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Nebraska,NE,11.8,37,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Nevada,NV,18.1,11,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,New Hampshire,NH,10.7,41,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,New Jersey,NJ,3.9,50,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,New Mexico,NM,21.3,8,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,New York,NY,4.4,47,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,North Carolina,NC,17.1,16,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,North Dakota,ND,14.9,25,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Ohio,OH,13.6,28,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Oklahoma,OK,17.1,16,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Oregon,OR,14.6,26,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Pennsylvania,PA,11.9,36,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Rhode Island,RI,4.4,47,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,South Carolina,SC,17.8,14,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,South Dakota,SD,17.7,15,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Tennessee,TN,20.0,9,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Texas,TX,13.7,27,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Utah,UT,12.5,32,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Vermont,VT,9.6,42,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Virginia,VA,13.1,29,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Washington,WA,11.4,38,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,West Virginia,WV,16.2,20,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Wisconsin,WI,12.3,34,True
+2024 Q1,2024,1,2024-03-31,3-month period,Age-adjusted,State,Wyoming,WY,26.0,2,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,Overall,United States,US,12.9,,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,Sex,Female,,3.7,,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,Sex,Male,,22.2,,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,Age,1-4,,0.9,,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,Age,15-24,,17.5,,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,Age,25-34,,18.2,,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,Age,35-44,,16.6,,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,Age,45-54,,14.4,,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,Age,5-14,,1.4,,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,Age,55-64,,13.0,,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,Age,65-74,,11.2,,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,Age,75-84,,15.0,,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,Age,85+,,16.6,,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Alabama,AL,21.9,6,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Alaska,AK,22.7,5,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Arizona,AZ,16.2,23,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Arkansas,AR,21.7,7,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,California,CA,7.2,45,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Colorado,CO,16.6,22,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Connecticut,CT,5.6,46,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Delaware,DE,7.3,44,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,District of Columbia,DC,17.8,13,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Florida,FL,13.9,27,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Georgia,GA,17.1,20,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Hawaii,HI,4.7,48,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Idaho,ID,17.3,17,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Illinois,IL,10.8,41,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Indiana,IN,15.9,24,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Iowa,IA,12.6,33,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Kansas,KS,17.8,13,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Kentucky,KY,18.8,10,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Louisiana,LA,23.3,4,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Maine,ME,13.7,29,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Maryland,MD,12.1,36,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Massachusetts,MA,3.8,51,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Michigan,MI,11.4,39,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Minnesota,MN,9.7,43,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Mississippi,MS,28.4,1,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Missouri,MO,18.5,12,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Montana,MT,23.6,3,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Nebraska,NE,11.6,38,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Nevada,NV,18.7,11,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,New Hampshire,NH,11.4,39,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,New Jersey,NJ,3.9,50,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,New Mexico,NM,21.4,8,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,New York,NY,4.4,49,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,North Carolina,NC,17.3,17,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,North Dakota,ND,15.1,26,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Ohio,OH,13.8,28,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Oklahoma,OK,17.3,17,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Oregon,OR,15.9,24,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Pennsylvania,PA,12.3,34,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Rhode Island,RI,5.1,47,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,South Carolina,SC,17.6,16,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,South Dakota,SD,17.8,13,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Tennessee,TN,20.0,9,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Texas,TX,13.7,29,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Utah,UT,12.3,34,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Vermont,VT,9.9,42,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Virginia,VA,13.3,31,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Washington,WA,12.1,36,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,West Virginia,WV,16.9,21,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Wisconsin,WI,12.8,32,True
+2024 Q1,2024,1,2024-03-31,3-month period,Crude,State,Wyoming,WY,26.6,2,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,Overall,United States,US,13.2,,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,Sex,Female,,3.9,,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,Sex,Male,,22.8,,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Alabama,AL,24.5,5,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Alaska,AK,25.1,4,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Arizona,AZ,17.8,17,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Arkansas,AR,21.3,8,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,California,CA,7.5,45,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Colorado,CO,16.1,22,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Connecticut,CT,5.9,46,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Delaware,DE,12.1,36,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,District of Columbia,DC,25.8,2,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Florida,FL,13.3,30,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Georgia,GA,17.9,16,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Hawaii,HI,4.6,47,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Idaho,ID,16.9,19,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Illinois,IL,12.9,33,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Indiana,IN,17.6,18,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Iowa,IA,11.6,39,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Kansas,KS,15.8,23,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Kentucky,KY,18.7,13,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Louisiana,LA,25.2,3,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Maine,ME,15.1,25,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Maryland,MD,11.8,38,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Massachusetts,MA,3.9,51,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Michigan,MI,13.0,32,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Minnesota,MN,9.7,44,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Mississippi,MS,28.8,1,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Missouri,MO,19.6,11,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Montana,MT,21.7,7,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Nebraska,NE,10.9,41,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Nevada,NV,18.5,14,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,New Hampshire,NH,10.2,43,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,New Jersey,NJ,4.2,49,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,New Mexico,NM,24.4,6,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,New York,NY,4.5,48,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,North Carolina,NC,16.8,20,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,North Dakota,ND,10.9,41,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Ohio,OH,14.8,26,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Oklahoma,OK,19.5,12,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Oregon,OR,14.1,28,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Pennsylvania,PA,12.7,34,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Rhode Island,RI,4.2,49,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,South Carolina,SC,18.2,15,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,South Dakota,SD,15.3,24,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Tennessee,TN,21.3,8,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Texas,TX,14.4,27,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Utah,UT,13.5,29,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Vermont,VT,11.4,40,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Virginia,VA,13.2,31,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Washington,WA,12.1,36,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,West Virginia,WV,16.3,21,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Wisconsin,WI,12.4,35,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Age-adjusted,State,Wyoming,WY,21.1,10,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,Overall,United States,US,13.5,,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,Sex,Female,,3.9,,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,Sex,Male,,23.3,,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,Age,1-4,,0.8,,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,Age,15-24,,18.6,,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,Age,25-34,,19.9,,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,Age,35-44,,17.4,,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,Age,45-54,,14.6,,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,Age,5-14,,1.4,,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,Age,55-64,,13.3,,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,Age,65-74,,11.6,,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,Age,75-84,,16.0,,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,Age,85+,,17.5,,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Alabama,AL,24.1,5,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Alaska,AK,25.2,3,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Arizona,AZ,18.4,15,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Arkansas,AR,21.2,10,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,California,CA,7.8,45,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Colorado,CO,16.9,21,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Connecticut,CT,6.0,46,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Delaware,DE,12.0,38,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,District of Columbia,DC,27.6,2,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Florida,FL,14.2,29,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Georgia,GA,18.2,16,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Hawaii,HI,4.7,48,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Idaho,ID,17.6,18,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Illinois,IL,12.8,34,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Indiana,IN,17.5,19,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Iowa,IA,11.5,40,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Kansas,KS,15.7,23,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Kentucky,KY,19.2,13,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Louisiana,LA,24.8,4,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Maine,ME,15.7,23,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Maryland,MD,11.6,39,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Massachusetts,MA,4.1,51,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Michigan,MI,13.0,32,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Minnesota,MN,10.0,44,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Mississippi,MS,28.4,1,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Missouri,MO,19.8,11,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Montana,MT,22.7,7,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Nebraska,NE,11.0,42,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Nevada,NV,19.1,14,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,New Hampshire,NH,11.0,42,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,New Jersey,NJ,4.3,50,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,New Mexico,NM,24.0,6,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,New York,NY,4.6,49,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,North Carolina,NC,17.0,20,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,North Dakota,ND,11.1,41,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Ohio,OH,14.9,27,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Oklahoma,OK,19.8,11,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Oregon,OR,15.2,25,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Pennsylvania,PA,13.2,31,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Rhode Island,RI,4.8,47,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,South Carolina,SC,18.0,17,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,South Dakota,SD,15.1,26,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Tennessee,TN,21.5,9,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Texas,TX,14.5,28,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Utah,UT,13.0,32,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Vermont,VT,12.3,37,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Virginia,VA,13.5,30,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Washington,WA,12.6,36,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,West Virginia,WV,16.9,21,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Wisconsin,WI,12.8,34,True
+2024 Q2,2024,2,2024-06-30,12 months ending,Crude,State,Wyoming,WY,21.7,8,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,Overall,United States,US,13.3,,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,Sex,Female,,3.9,,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,Sex,Male,,22.9,,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Alabama,AL,26.8,3,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Alaska,AK,26.4,4,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Arizona,AZ,18.4,19,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Arkansas,AR,21.8,8,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,California,CA,7.3,44,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Colorado,CO,14.6,25,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Connecticut,CT,5.9,45,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Delaware,DE,18.6,16,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,District of Columbia,DC,22.3,7,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Florida,FL,13.3,30,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Georgia,GA,18.6,16,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Hawaii,HI,2.9,51,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Idaho,ID,15.6,23,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Illinois,IL,13.4,28,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Indiana,IN,18.1,20,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Iowa,IA,14.0,27,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Kansas,KS,12.6,35,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Kentucky,KY,19.6,14,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Louisiana,LA,24.6,5,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Maine,ME,11.7,37,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Maryland,MD,10.8,39,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Massachusetts,MA,4.4,47,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Michigan,MI,13.3,30,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Minnesota,MN,10.7,40,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Mississippi,MS,28.8,1,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Missouri,MO,20.4,11,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Montana,MT,23.6,6,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Nebraska,NE,9.9,42,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Nevada,NV,18.5,18,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,New Hampshire,NH,10.3,41,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,New Jersey,NJ,4.3,48,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,New Mexico,NM,28.2,2,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,New York,NY,4.3,48,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,North Carolina,NC,16.7,22,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,North Dakota,ND,4.9,46,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Ohio,OH,15.5,24,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Oklahoma,OK,20.4,11,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Oregon,OR,13.4,28,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Pennsylvania,PA,11.8,36,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Rhode Island,RI,3.4,50,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,South Carolina,SC,19.0,15,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,South Dakota,SD,19.7,13,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Tennessee,TN,21.0,10,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Texas,TX,14.4,26,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Utah,UT,12.8,34,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Vermont,VT,9.7,43,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Virginia,VA,12.9,33,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Washington,WA,11.2,38,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,West Virginia,WV,17.4,21,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Wisconsin,WI,13.3,30,True
+2024 Q2,2024,2,2024-06-30,3-month period,Age-adjusted,State,Wyoming,WY,21.7,9,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,Overall,United States,US,13.6,,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,Sex,Female,,3.9,,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,Sex,Male,,23.5,,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,Age,1-4,,0.7,,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,Age,15-24,,18.5,,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,Age,25-34,,19.1,,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,Age,35-44,,17.5,,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,Age,45-54,,15.1,,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,Age,5-14,,1.3,,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,Age,55-64,,13.9,,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,Age,65-74,,11.9,,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,Age,75-84,,16.8,,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,Age,85+,,18.0,,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Alabama,AL,26.4,4,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Alaska,AK,27.0,3,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Arizona,AZ,19.1,15,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Arkansas,AR,21.8,7,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,California,CA,7.6,44,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Colorado,CO,15.5,24,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Connecticut,CT,6.2,45,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Delaware,DE,17.9,20,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,District of Columbia,DC,21.7,9,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Florida,FL,14.4,28,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Georgia,GA,18.9,16,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Hawaii,HI,2.8,51,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Idaho,ID,16.2,23,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Illinois,IL,13.3,31,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Indiana,IN,18.0,19,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Iowa,IA,13.7,29,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Kansas,KS,12.5,36,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Kentucky,KY,19.9,13,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Louisiana,LA,24.0,6,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Maine,ME,12.8,34,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Maryland,MD,10.6,42,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Massachusetts,MA,4.8,47,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Michigan,MI,13.3,31,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Minnesota,MN,11.3,40,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Mississippi,MS,28.1,2,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Missouri,MO,20.5,12,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Montana,MT,25.3,5,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Nebraska,NE,10.0,43,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Nevada,NV,18.9,16,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,New Hampshire,NH,11.1,41,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,New Jersey,NJ,4.6,48,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,New Mexico,NM,28.2,1,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,New York,NY,4.4,49,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,North Carolina,NC,16.9,22,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,North Dakota,ND,5.0,46,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Ohio,OH,15.5,24,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Oklahoma,OK,20.8,11,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Oregon,OR,14.5,26,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Pennsylvania,PA,12.6,35,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Rhode Island,RI,3.6,50,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,South Carolina,SC,19.2,14,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,South Dakota,SD,18.6,18,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Tennessee,TN,21.2,10,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Texas,TX,14.5,26,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Utah,UT,12.3,37,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Vermont,VT,11.7,38,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Virginia,VA,13.2,33,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Washington,WA,11.7,38,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,West Virginia,WV,17.6,21,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Wisconsin,WI,13.7,29,True
+2024 Q2,2024,2,2024-06-30,3-month period,Crude,State,Wyoming,WY,21.8,7,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,Overall,United States,US,13.0,,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,Sex,Female,,3.8,,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,Sex,Male,,22.4,,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Alabama,AL,24.3,5,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Alaska,AK,25.5,3,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Arizona,AZ,17.3,18,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Arkansas,AR,21.2,9,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,California,CA,7.2,45,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Colorado,CO,16.2,21,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Connecticut,CT,5.7,46,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Delaware,DE,11.7,37,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,District of Columbia,DC,23.1,6,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Florida,FL,12.8,30,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Georgia,GA,17.9,15,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Hawaii,HI,4.1,50,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Idaho,ID,16.4,19,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Illinois,IL,12.6,32,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Indiana,IN,17.6,17,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Iowa,IA,12.2,33,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Kansas,KS,14.8,24,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Kentucky,KY,18.1,14,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Louisiana,LA,24.6,4,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Maine,ME,14.3,26,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Maryland,MD,11.4,39,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Massachusetts,MA,3.8,51,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Michigan,MI,12.2,33,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Minnesota,MN,9.5,44,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Mississippi,MS,28.6,1,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Missouri,MO,20.0,11,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Montana,MT,21.6,8,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Nebraska,NE,11.2,41,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Nevada,NV,17.9,15,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,New Hampshire,NH,10.1,43,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,New Jersey,NJ,4.2,49,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,New Mexico,NM,26.6,2,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,New York,NY,4.4,48,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,North Carolina,NC,16.3,20,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,North Dakota,ND,11.4,39,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Ohio,OH,14.5,25,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Oklahoma,OK,18.9,12,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Oregon,OR,14.3,26,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Pennsylvania,PA,12.0,36,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Rhode Island,RI,4.5,47,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,South Carolina,SC,18.9,12,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,South Dakota,SD,16.0,23,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Tennessee,TN,20.4,10,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Texas,TX,14.2,28,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Utah,UT,13.7,29,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Vermont,VT,11.1,42,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Virginia,VA,12.8,30,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Washington,WA,11.5,38,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,West Virginia,WV,16.2,21,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Wisconsin,WI,12.2,33,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Age-adjusted,State,Wyoming,WY,22.5,7,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,Overall,United States,US,13.3,,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,Sex,Female,,3.8,,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,Sex,Male,,22.9,,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,Age,1-4,,0.8,,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,Age,15-24,,18.0,,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,Age,25-34,,19.2,,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,Age,35-44,,17.1,,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,Age,45-54,,14.6,,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,Age,5-14,,1.4,,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,Age,55-64,,13.2,,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,Age,65-74,,11.4,,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,Age,75-84,,16.0,,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,Age,85+,,17.2,,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Alabama,AL,24.0,6,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Alaska,AK,25.7,3,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Arizona,AZ,18.0,17,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Arkansas,AR,21.1,9,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,California,CA,7.5,45,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Colorado,CO,17.0,19,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Connecticut,CT,5.9,46,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Delaware,DE,11.8,39,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,District of Columbia,DC,24.3,4,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Florida,FL,13.7,29,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Georgia,GA,18.2,16,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Hawaii,HI,4.3,49,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Idaho,ID,17.0,19,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Illinois,IL,12.5,33,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Indiana,IN,17.5,18,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Iowa,IA,12.1,37,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Kansas,KS,14.6,26,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Kentucky,KY,18.5,14,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Louisiana,LA,24.1,5,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Maine,ME,14.8,25,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Maryland,MD,11.2,40,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Massachusetts,MA,4.0,51,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Michigan,MI,12.3,35,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Minnesota,MN,9.7,44,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Mississippi,MS,28.2,1,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Missouri,MO,20.2,11,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Montana,MT,22.6,8,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Nebraska,NE,11.2,40,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Nevada,NV,18.5,14,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,New Hampshire,NH,10.4,43,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,New Jersey,NJ,4.3,49,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,New Mexico,NM,26.2,2,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,New York,NY,4.5,48,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,North Carolina,NC,16.6,22,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,North Dakota,ND,11.2,40,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Ohio,OH,14.6,26,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Oklahoma,OK,19.2,12,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Oregon,OR,15.4,24,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Pennsylvania,PA,12.6,32,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Rhode Island,RI,5.0,47,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,South Carolina,SC,18.7,13,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,South Dakota,SD,15.9,23,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Tennessee,TN,20.6,10,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Texas,TX,14.3,28,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Utah,UT,13.4,30,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Vermont,VT,12.2,36,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Virginia,VA,13.1,31,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Washington,WA,12.0,38,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,West Virginia,WV,16.8,21,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Wisconsin,WI,12.5,33,True
+2024 Q3,2024,3,2024-09-30,12 months ending,Crude,State,Wyoming,WY,23.0,7,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,Overall,United States,US,13.1,,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,Sex,Female,,3.8,,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,Sex,Male,,22.6,,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Alabama,AL,24.5,4,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Alaska,AK,24.9,3,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Arizona,AZ,16.9,19,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Arkansas,AR,21.5,8,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,California,CA,7.1,45,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Colorado,CO,16.9,19,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Connecticut,CT,5.3,47,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Delaware,DE,10.2,42,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,District of Columbia,DC,22.6,7,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Florida,FL,12.4,32,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Georgia,GA,18.2,15,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Hawaii,HI,4.3,49,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Idaho,ID,19.1,12,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Illinois,IL,13.4,30,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Indiana,IN,17.3,18,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Iowa,IA,12.0,34,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Kansas,KS,13.8,29,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Kentucky,KY,18.8,13,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Louisiana,LA,23.0,6,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Maine,ME,12.3,33,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Maryland,MD,11.8,35,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Massachusetts,MA,3.8,51,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Michigan,MI,11.8,35,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Minnesota,MN,8.6,44,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Mississippi,MS,28.9,2,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Missouri,MO,21.4,9,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Montana,MT,17.5,16,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Nebraska,NE,11.5,40,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Nevada,NV,17.4,17,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,New Hampshire,NH,9.3,43,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,New Jersey,NJ,4.1,50,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,New Mexico,NM,32.2,1,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,New York,NY,4.9,48,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,North Carolina,NC,16.0,21,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,North Dakota,ND,14.1,27,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Ohio,OH,14.4,26,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Oklahoma,OK,20.6,11,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Oregon,OR,14.1,27,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Pennsylvania,PA,11.7,38,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Rhode Island,RI,6.4,46,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,South Carolina,SC,20.9,10,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,South Dakota,SD,15.5,23,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Tennessee,TN,18.5,14,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Texas,TX,14.6,25,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Utah,UT,15.6,22,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Vermont,VT,11.8,35,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Virginia,VA,13.2,31,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Washington,WA,11.4,41,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,West Virginia,WV,14.8,24,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Wisconsin,WI,11.6,39,True
+2024 Q3,2024,3,2024-09-30,3-month period,Age-adjusted,State,Wyoming,WY,24.0,5,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,Overall,United States,US,13.4,,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,Sex,Female,,3.8,,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,Sex,Male,,23.2,,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,Age,1-4,,0.8,,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,Age,15-24,,17.7,,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,Age,25-34,,19.2,,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,Age,35-44,,17.3,,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,Age,45-54,,14.9,,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,Age,5-14,,1.4,,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,Age,55-64,,13.3,,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,Age,65-74,,11.7,,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,Age,75-84,,16.2,,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,Age,85+,,18.2,,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Alabama,AL,24.2,5,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Alaska,AK,25.4,3,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Arizona,AZ,17.6,19,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Arkansas,AR,21.2,9,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,California,CA,7.5,45,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Colorado,CO,17.7,18,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Connecticut,CT,5.5,47,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Delaware,DE,10.3,42,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,District of Columbia,DC,25.0,4,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Florida,FL,13.5,29,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Georgia,GA,18.6,16,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Hawaii,HI,4.7,49,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Idaho,ID,19.4,12,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Illinois,IL,13.2,32,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Indiana,IN,17.3,20,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Iowa,IA,12.3,35,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Kansas,KS,13.5,29,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Kentucky,KY,19.0,13,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Louisiana,LA,22.4,7,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Maine,ME,13.4,31,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Maryland,MD,11.4,40,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Massachusetts,MA,4.0,51,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Michigan,MI,11.9,37,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Minnesota,MN,8.8,43,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Mississippi,MS,28.4,2,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Missouri,MO,21.4,8,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Montana,MT,19.0,13,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Nebraska,NE,11.2,41,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Nevada,NV,18.1,17,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,New Hampshire,NH,8.8,43,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,New Jersey,NJ,4.1,50,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,New Mexico,NM,31.5,1,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,New York,NY,5.1,48,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,North Carolina,NC,16.5,21,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,North Dakota,ND,13.0,33,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Ohio,OH,14.7,26,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Oklahoma,OK,20.7,11,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Oregon,OR,15.5,24,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Pennsylvania,PA,12.2,36,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Rhode Island,RI,6.8,46,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,South Carolina,SC,20.9,10,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,South Dakota,SD,16.0,22,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Tennessee,TN,18.8,15,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Texas,TX,14.7,26,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Utah,UT,15.4,25,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Vermont,VT,13.0,33,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Virginia,VA,13.6,28,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Washington,WA,11.9,37,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,West Virginia,WV,15.6,23,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Wisconsin,WI,11.5,39,True
+2024 Q3,2024,3,2024-09-30,3-month period,Crude,State,Wyoming,WY,23.8,6,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,Overall,United States,US,12.8,,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,Sex,Female,,3.7,,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,Sex,Male,,22.1,,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Alabama,AL,23.7,4,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Alaska,AK,24.4,3,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Arizona,AZ,16.9,19,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Arkansas,AR,20.6,7,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,California,CA,7.0,45,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Colorado,CO,15.3,22,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Connecticut,CT,5.8,46,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Delaware,DE,11.8,37,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,District of Columbia,DC,19.7,10,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Florida,FL,12.7,30,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Georgia,GA,17.6,15,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Hawaii,HI,3.7,51,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Idaho,ID,15.9,21,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Illinois,IL,12.4,31,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Indiana,IN,17.2,17,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Iowa,IA,11.8,37,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Kansas,KS,15.2,24,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Kentucky,KY,18.5,14,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Louisiana,LA,22.9,6,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Maine,ME,11.9,34,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Maryland,MD,11.6,39,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Massachusetts,MA,3.8,50,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Michigan,MI,11.9,34,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Minnesota,MN,9.8,44,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Mississippi,MS,28.0,1,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Missouri,MO,19.6,11,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Montana,MT,20.2,8,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Nebraska,NE,10.9,41,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Nevada,NV,17.2,17,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,New Hampshire,NH,10.2,43,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,New Jersey,NJ,4.0,49,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,New Mexico,NM,26.6,2,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,New York,NY,4.4,48,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,North Carolina,NC,16.3,20,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,North Dakota,ND,12.2,32,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Ohio,OH,14.6,25,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Oklahoma,OK,19.1,13,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Oregon,OR,14.2,26,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Pennsylvania,PA,11.9,34,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Rhode Island,RI,4.6,47,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,South Carolina,SC,19.5,12,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,South Dakota,SD,17.3,16,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Tennessee,TN,19.8,9,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Texas,TX,13.9,27,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Utah,UT,13.3,28,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Vermont,VT,10.6,42,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Virginia,VA,12.8,29,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Washington,WA,11.0,40,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,West Virginia,WV,15.3,22,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Wisconsin,WI,12.1,33,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Age-adjusted,State,Wyoming,WY,23.4,5,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,Overall,United States,US,13.1,,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,Sex,Female,,3.7,,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,Sex,Male,,22.6,,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,Age,1-4,,0.8,,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,Age,15-24,,17.7,,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,Age,25-34,,18.5,,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,Age,35-44,,16.7,,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,Age,45-54,,14.5,,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,Age,5-14,,1.3,,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,Age,55-64,,13.2,,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,Age,65-74,,11.4,,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,Age,75-84,,15.8,,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,Age,85+,,17.4,,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Alabama,AL,23.5,5,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Alaska,AK,24.6,3,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Arizona,AZ,17.6,17,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Arkansas,AR,20.7,9,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,California,CA,7.2,45,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Colorado,CO,16.1,22,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Connecticut,CT,6.1,46,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Delaware,DE,11.7,38,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,District of Columbia,DC,21.1,8,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Florida,FL,13.7,28,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Georgia,GA,17.8,15,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Hawaii,HI,3.9,51,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Idaho,ID,16.5,21,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Illinois,IL,12.3,33,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Indiana,IN,17.3,18,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Iowa,IA,12.0,36,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Kansas,KS,15.0,25,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Kentucky,KY,19.0,14,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Louisiana,LA,22.4,6,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Maine,ME,12.9,31,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Maryland,MD,11.4,41,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Massachusetts,MA,4.0,50,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Michigan,MI,12.1,35,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Minnesota,MN,10.0,44,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Mississippi,MS,27.5,1,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Missouri,MO,19.8,11,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Montana,MT,21.7,7,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Nebraska,NE,10.9,42,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Nevada,NV,17.8,15,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,New Hampshire,NH,10.8,43,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,New Jersey,NJ,4.1,49,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,New Mexico,NM,26.4,2,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,New York,NY,4.5,48,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,North Carolina,NC,16.6,20,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,North Dakota,ND,11.9,37,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Ohio,OH,14.7,26,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Oklahoma,OK,19.4,12,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Oregon,OR,15.5,24,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Pennsylvania,PA,12.4,32,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Rhode Island,RI,4.9,47,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,South Carolina,SC,19.4,12,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,South Dakota,SD,17.2,19,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Tennessee,TN,20.0,10,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Texas,TX,14.0,27,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Utah,UT,13.0,30,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Vermont,VT,11.7,38,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Virginia,VA,13.1,29,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Washington,WA,11.5,40,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,West Virginia,WV,15.9,23,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Wisconsin,WI,12.3,33,True
+2024 Q4,2024,4,2024-12-31,12 months ending,Crude,State,Wyoming,WY,24.3,4,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,Overall,United States,US,12.2,,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,Sex,Female,,3.4,,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,Sex,Male,,21.1,,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Alabama,AL,21.2,5,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Alaska,AK,22.9,3,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Arizona,AZ,16.7,16,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Arkansas,AR,17.3,14,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,California,CA,6.4,46,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Colorado,CO,14.0,25,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Connecticut,CT,6.5,45,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Delaware,DE,11.9,33,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,District of Columbia,DC,17.8,11,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Florida,FL,12.0,31,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Georgia,GA,16.5,17,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Hawaii,HI,3.2,51,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Idaho,ID,12.7,28,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Illinois,IL,11.9,33,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Indiana,IN,17.7,12,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Iowa,IA,8.8,44,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Kansas,KS,16.4,18,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Kentucky,KY,17.5,13,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Louisiana,LA,20.6,6,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Maine,ME,10.6,39,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Maryland,MD,11.8,35,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Massachusetts,MA,3.4,50,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Michigan,MI,11.5,36,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Minnesota,MN,10.4,42,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Mississippi,MS,25.8,1,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Missouri,MO,18.2,9,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Montana,MT,17.3,14,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Nebraska,NE,10.5,41,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Nevada,NV,15.1,21,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,New Hampshire,NH,10.6,39,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,New Jersey,NJ,3.8,49,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,New Mexico,NM,24.8,2,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,New York,NY,3.9,48,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,North Carolina,NC,15.6,20,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,North Dakota,ND,15.0,22,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Ohio,OH,15.0,22,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Oklahoma,OK,18.2,9,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Oregon,OR,14.8,24,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Pennsylvania,PA,12.2,30,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Rhode Island,RI,4.3,47,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,South Carolina,SC,20.2,7,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,South Dakota,SD,16.3,19,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Tennessee,TN,19.9,8,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Texas,TX,13.1,26,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Utah,UT,12.4,29,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Vermont,VT,11.2,37,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Virginia,VA,12.0,31,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Washington,WA,10.0,43,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,West Virginia,WV,12.8,27,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Wisconsin,WI,11.1,38,True
+2024 Q4,2024,4,2024-12-31,3-month period,Age-adjusted,State,Wyoming,WY,21.8,4,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,Overall,United States,US,12.5,,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,Sex,Female,,3.5,,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,Sex,Male,,21.7,,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,Age,1-4,,0.8,,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,Age,15-24,,17.2,,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,Age,25-34,,17.7,,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,Age,35-44,,15.6,,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,Age,45-54,,13.5,,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,Age,5-14,,1.3,,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,Age,55-64,,12.5,,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,Age,65-74,,11.0,,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,Age,75-84,,15.5,,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,Age,85+,,16.6,,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Alabama,AL,21.5,5,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Alaska,AK,23.2,4,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Arizona,AZ,17.4,16,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Arkansas,AR,18.0,14,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,California,CA,6.6,46,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Colorado,CO,14.7,24,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Connecticut,CT,7.1,45,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Delaware,DE,11.4,39,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,District of Columbia,DC,19.9,8,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Florida,FL,12.9,29,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Georgia,GA,16.6,17,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Hawaii,HI,3.3,51,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Idaho,ID,13.3,26,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Illinois,IL,11.9,33,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Indiana,IN,17.9,15,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Iowa,IA,9.4,44,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Kansas,KS,16.3,19,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Kentucky,KY,18.2,13,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Louisiana,LA,19.9,8,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Maine,ME,11.7,37,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Maryland,MD,11.7,37,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Massachusetts,MA,3.5,50,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Michigan,MI,11.9,33,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Minnesota,MN,10.5,42,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Mississippi,MS,25.1,2,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Missouri,MO,18.6,12,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Montana,MT,19.0,10,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Nebraska,NE,10.7,41,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Nevada,NV,15.6,22,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,New Hampshire,NH,11.9,33,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,New Jersey,NJ,3.9,49,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,New Mexico,NM,24.6,3,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,New York,NY,4.1,48,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,North Carolina,NC,15.8,21,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,North Dakota,ND,14.5,25,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Ohio,OH,14.8,23,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Oklahoma,OK,18.7,11,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Oregon,OR,16.2,20,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Pennsylvania,PA,12.6,30,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Rhode Island,RI,4.3,47,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,South Carolina,SC,20.0,7,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,South Dakota,SD,16.4,18,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Tennessee,TN,20.2,6,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Texas,TX,13.3,26,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Utah,UT,11.9,33,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Vermont,VT,12.3,31,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Virginia,VA,12.2,32,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Washington,WA,10.3,43,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,West Virginia,WV,13.3,26,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Wisconsin,WI,11.3,40,True
+2024 Q4,2024,4,2024-12-31,3-month period,Crude,State,Wyoming,WY,25.2,1,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,Overall,United States,US,12.6,,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,Sex,Female,,3.6,,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,Sex,Male,,21.8,,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Alabama,AL,23.2,5,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Alaska,AK,24.3,3,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Arizona,AZ,17.2,18,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Arkansas,AR,20.0,7,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,California,CA,6.9,45,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Colorado,CO,14.9,21,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Connecticut,CT,5.7,46,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Delaware,DE,13.0,29,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,District of Columbia,DC,19.6,10,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Florida,FL,12.3,31,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Georgia,GA,17.3,16,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Hawaii,HI,4.2,48,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Idaho,ID,14.9,21,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Illinois,IL,12.2,32,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Indiana,IN,17.4,15,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Iowa,IA,11.3,38,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Kansas,KS,14.3,25,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Kentucky,KY,18.7,13,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Louisiana,LA,22.1,6,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Maine,ME,11.0,40,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Maryland,MD,11.2,39,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Massachusetts,MA,3.8,50,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Michigan,MI,11.9,33,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Minnesota,MN,9.8,44,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Mississippi,MS,27.1,1,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Missouri,MO,20.0,7,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Montana,MT,18.3,14,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Nebraska,NE,10.7,41,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Nevada,NV,16.5,19,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,New Hampshire,NH,10.0,43,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,New Jersey,NJ,3.8,50,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,New Mexico,NM,27.1,1,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,New York,NY,4.2,48,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,North Carolina,NC,16.1,20,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,North Dakota,ND,11.8,34,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Ohio,OH,14.4,24,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Oklahoma,OK,19.1,12,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Oregon,OR,14.0,26,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Pennsylvania,PA,11.6,36,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Rhode Island,RI,5.1,47,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,South Carolina,SC,19.2,11,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,South Dakota,SD,17.3,16,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Tennessee,TN,20.0,7,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Texas,TX,13.7,27,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Utah,UT,13.4,28,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Vermont,VT,11.4,37,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Virginia,VA,12.4,30,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Washington,WA,10.7,41,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,West Virginia,WV,14.7,23,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Wisconsin,WI,11.8,34,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Age-adjusted,State,Wyoming,WY,23.9,4,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,Overall,United States,US,12.9,,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,Sex,Female,,3.7,,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,Sex,Male,,22.4,,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,Age,1-4,,0.8,,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,Age,15-24,,17.5,,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,Age,25-34,,18.1,,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,Age,35-44,,16.2,,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,Age,45-54,,14.3,,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,Age,5-14,,1.3,,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,Age,55-64,,13.3,,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,Age,65-74,,11.4,,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,Age,75-84,,16.0,,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,Age,85+,,17.4,,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Alabama,AL,23.2,5,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Alaska,AK,24.6,4,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Arizona,AZ,18.0,15,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Arkansas,AR,20.1,10,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,California,CA,7.2,45,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Colorado,CO,15.7,21,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Connecticut,CT,6.1,46,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Delaware,DE,12.6,32,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,District of Columbia,DC,20.7,7,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Florida,FL,13.3,28,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Georgia,GA,17.5,16,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Hawaii,HI,4.4,48,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Idaho,ID,15.5,22,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Illinois,IL,12.2,33,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Indiana,IN,17.5,16,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Iowa,IA,11.5,39,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Kansas,KS,14.3,26,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Kentucky,KY,19.1,14,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Louisiana,LA,21.7,6,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Maine,ME,12.0,36,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Maryland,MD,11.0,41,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Massachusetts,MA,4.0,50,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Michigan,MI,12.2,33,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Minnesota,MN,10.0,44,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Mississippi,MS,26.5,2,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Missouri,MO,20.3,8,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Montana,MT,19.8,11,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Nebraska,NE,10.9,42,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Nevada,NV,17.2,18,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,New Hampshire,NH,10.8,43,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,New Jersey,NJ,3.9,51,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,New Mexico,NM,26.9,1,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,New York,NY,4.4,48,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,North Carolina,NC,16.4,20,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,North Dakota,ND,11.7,38,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Ohio,OH,14.4,25,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Oklahoma,OK,19.5,12,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Oregon,OR,15.3,23,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Pennsylvania,PA,12.2,33,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Rhode Island,RI,5.1,47,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,South Carolina,SC,19.3,13,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,South Dakota,SD,17.2,18,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Tennessee,TN,20.3,8,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Texas,TX,13.9,27,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Utah,UT,13.1,29,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Vermont,VT,12.8,30,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Virginia,VA,12.8,30,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Washington,WA,11.2,40,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,West Virginia,WV,15.3,23,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Wisconsin,WI,11.9,37,True
+2025 Q1,2025,1,2025-03-31,12 months ending,Crude,State,Wyoming,WY,24.7,3,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,Overall,United States,US,11.8,,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,Sex,Female,,3.5,,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,Sex,Male,,20.5,,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Alabama,AL,20.3,7,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Alaska,AK,23.0,4,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Arizona,AZ,17.0,13,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Arkansas,AR,19.4,9,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,California,CA,6.6,45,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Colorado,CO,14.2,22,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Connecticut,CT,5.3,48,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Delaware,DE,11.5,33,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,District of Columbia,DC,15.9,17,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Florida,FL,11.7,31,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Georgia,GA,15.8,18,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Hawaii,HI,6.3,46,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Idaho,ID,12.4,30,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Illinois,IL,10.3,41,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Indiana,IN,16.6,14,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Iowa,IA,10.5,38,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Kansas,KS,14.6,21,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Kentucky,KY,19.0,10,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Louisiana,LA,20.5,6,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Maine,ME,9.7,43,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Maryland,MD,10.4,39,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Massachusetts,MA,3.4,50,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Michigan,MI,11.0,35,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Minnesota,MN,9.5,44,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Mississippi,MS,25.0,2,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Missouri,MO,20.1,8,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Montana,MT,14.8,20,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Nebraska,NE,10.9,36,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Nevada,NV,15.2,19,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,New Hampshire,NH,10.0,42,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,New Jersey,NJ,3.0,51,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,New Mexico,NM,23.4,3,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,New York,NY,3.8,49,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,North Carolina,NC,16.0,16,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,North Dakota,ND,13.3,25,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Ohio,OH,12.7,28,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Oklahoma,OK,17.4,12,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Oregon,OR,13.9,24,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Pennsylvania,PA,10.8,37,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Rhode Island,RI,6.1,47,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,South Carolina,SC,16.6,14,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,South Dakota,SD,17.8,11,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Tennessee,TN,20.7,5,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Texas,TX,13.0,26,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Utah,UT,12.7,28,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Vermont,VT,12.9,27,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Virginia,VA,11.7,31,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Washington,WA,10.4,39,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,West Virginia,WV,14.1,23,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Wisconsin,WI,11.1,34,True
+2025 Q1,2025,1,2025-03-31,3-month period,Age-adjusted,State,Wyoming,WY,28.0,1,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,Overall,United States,US,12.3,,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,Sex,Female,,3.5,,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,Sex,Male,,21.2,,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,Age,1-4,,0.7,,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,Age,15-24,,16.6,,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,Age,25-34,,16.4,,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,Age,35-44,,14.4,,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,Age,45-54,,13.7,,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,Age,5-14,,1.3,,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,Age,55-64,,13.5,,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,Age,65-74,,11.2,,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,Age,75-84,,15.7,,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,Age,85+,,17.0,,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Alabama,AL,20.7,6,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Alaska,AK,22.7,4,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Arizona,AZ,17.8,12,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Arkansas,AR,19.4,9,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,California,CA,7.0,45,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Colorado,CO,14.8,22,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Connecticut,CT,5.7,47,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Delaware,DE,11.0,38,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,District of Columbia,DC,16.4,17,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Florida,FL,12.4,31,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Georgia,GA,16.0,19,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Hawaii,HI,6.7,46,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Idaho,ID,13.3,27,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Illinois,IL,10.4,42,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Indiana,IN,16.9,15,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Iowa,IA,10.6,40,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Kansas,KS,14.8,22,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Kentucky,KY,19.2,10,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Louisiana,LA,20.3,8,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Maine,ME,10.2,43,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Maryland,MD,10.5,41,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Massachusetts,MA,3.6,50,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Michigan,MI,11.7,33,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Minnesota,MN,9.7,44,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Mississippi,MS,24.5,2,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Missouri,MO,20.5,7,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Montana,MT,15.8,20,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Nebraska,NE,11.5,35,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Nevada,NV,16.1,18,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,New Hampshire,NH,11.3,36,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,New Jersey,NJ,3.1,51,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,New Mexico,NM,23.5,3,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,New York,NY,4.0,49,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,North Carolina,NC,16.5,16,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,North Dakota,ND,14.0,26,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Ohio,OH,12.8,29,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Oklahoma,OK,17.9,11,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Oregon,OR,14.9,21,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Pennsylvania,PA,11.6,34,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Rhode Island,RI,5.7,47,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,South Carolina,SC,17.1,14,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,South Dakota,SD,17.7,13,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Tennessee,TN,21.1,5,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Texas,TX,13.2,28,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Utah,UT,12.8,29,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Vermont,VT,14.2,25,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Virginia,VA,12.2,32,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Washington,WA,11.0,38,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,West Virginia,WV,14.7,24,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Wisconsin,WI,11.3,36,True
+2025 Q1,2025,1,2025-03-31,3-month period,Crude,State,Wyoming,WY,27.9,1,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,Overall,United States,US,12.4,,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,Sex,Female,,3.6,,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,Sex,Male,,21.4,,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Alabama,AL,22.1,5,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Alaska,AK,25.0,3,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Arizona,AZ,17.1,15,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Arkansas,AR,19.6,10,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,California,CA,6.7,45,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Colorado,CO,15.1,22,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Connecticut,CT,5.2,47,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Delaware,DE,11.5,34,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,District of Columbia,DC,19.1,11,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Florida,FL,11.9,32,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Georgia,GA,16.8,16,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Hawaii,HI,4.2,49,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Idaho,ID,14.4,23,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Illinois,IL,11.4,36,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Indiana,IN,16.4,17,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Iowa,IA,10.4,42,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Kansas,KS,15.4,21,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Kentucky,KY,17.9,14,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Louisiana,LA,21.2,6,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Maine,ME,11.1,39,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Maryland,MD,11.2,38,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Massachusetts,MA,3.6,51,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Michigan,MI,11.5,34,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Minnesota,MN,9.5,44,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Mississippi,MS,26.8,1,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Missouri,MO,20.3,7,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Montana,MT,18.6,12,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Nebraska,NE,11.0,40,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Nevada,NV,16.0,20,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,New Hampshire,NH,10.2,43,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,New Jersey,NJ,3.7,50,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,New Mexico,NM,26.3,2,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,New York,NY,4.4,48,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,North Carolina,NC,16.1,18,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,North Dakota,ND,13.2,30,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Ohio,OH,14.1,24,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Oklahoma,OK,18.2,13,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Oregon,OR,13.7,28,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Pennsylvania,PA,11.3,37,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Rhode Island,RI,5.3,46,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,South Carolina,SC,19.9,8,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,South Dakota,SD,16.1,18,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Tennessee,TN,19.8,9,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Texas,TX,13.6,29,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Utah,UT,13.8,27,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Vermont,VT,14.1,24,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Virginia,VA,12.3,31,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Washington,WA,11.0,40,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,West Virginia,WV,13.9,26,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Wisconsin,WI,11.6,33,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Age-adjusted,State,Wyoming,WY,23.9,4,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,Overall,United States,US,12.7,,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,Sex,Female,,3.6,,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,Sex,Male,,22.0,,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,Age,1-4,,0.8,,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,Age,15-24,,17.3,,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,Age,25-34,,17.5,,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,Age,35-44,,15.7,,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,Age,45-54,,14.1,,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,Age,5-14,,1.3,,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,Age,55-64,,13.2,,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,Age,65-74,,11.5,,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,Age,75-84,,15.8,,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,Age,85+,,17.5,,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Alabama,AL,22.2,5,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Alaska,AK,25.5,3,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Arizona,AZ,18.0,15,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Arkansas,AR,19.8,12,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,California,CA,7.1,45,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Colorado,CO,15.8,21,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Connecticut,CT,5.5,46,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Delaware,DE,11.2,39,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,District of Columbia,DC,20.9,6,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Florida,FL,12.9,30,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Georgia,GA,17.0,16,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Hawaii,HI,4.5,48,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Idaho,ID,15.0,23,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Illinois,IL,11.4,38,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Indiana,IN,16.7,18,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Iowa,IA,10.8,42,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Kansas,KS,15.3,22,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Kentucky,KY,18.2,14,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Louisiana,LA,20.8,7,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Maine,ME,12.2,33,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Maryland,MD,11.1,40,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Massachusetts,MA,3.8,50,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Michigan,MI,11.8,34,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Minnesota,MN,9.7,44,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Mississippi,MS,26.1,2,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Missouri,MO,20.7,8,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Montana,MT,20.3,9,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Nebraska,NE,11.1,40,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Nevada,NV,16.8,17,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,New Hampshire,NH,10.8,42,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,New Jersey,NJ,3.8,50,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,New Mexico,NM,26.2,1,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,New York,NY,4.5,48,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,North Carolina,NC,16.5,19,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,North Dakota,ND,12.9,30,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Ohio,OH,14.2,27,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Oklahoma,OK,18.6,13,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Oregon,OR,15.0,23,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Pennsylvania,PA,11.8,34,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Rhode Island,RI,5.4,47,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,South Carolina,SC,19.9,11,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,South Dakota,SD,16.3,20,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Tennessee,TN,20.1,10,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Texas,TX,13.8,28,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Utah,UT,13.6,29,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Vermont,VT,15.0,23,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Virginia,VA,12.6,32,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Washington,WA,11.6,37,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,West Virginia,WV,14.7,26,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Wisconsin,WI,11.7,36,True
+2025 Q2,2025,2,2025-06-30,12 months ending,Crude,State,Wyoming,WY,25.2,4,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,Overall,United States,US,12.4,,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,Sex,Female,,3.6,,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,Sex,Male,,21.5,,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Alabama,AL,22.4,5,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Alaska,AK,29.4,1,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Arizona,AZ,17.9,14,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Arkansas,AR,20.1,12,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,California,CA,6.7,45,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Colorado,CO,15.5,21,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Connecticut,CT,3.7,49,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Delaware,DE,12.2,31,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,District of Columbia,DC,20.5,10,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Florida,FL,11.6,36,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Georgia,GA,16.8,15,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Hawaii,HI,3.1,51,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Idaho,ID,13.7,27,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Illinois,IL,9.9,43,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Indiana,IN,14.1,25,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Iowa,IA,10.3,41,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Kansas,KS,16.8,15,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Kentucky,KY,16.2,20,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Louisiana,LA,20.7,9,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Maine,ME,12.0,34,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Maryland,MD,11.0,37,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Massachusetts,MA,3.7,49,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Michigan,MI,11.7,35,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Minnesota,MN,9.5,44,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Mississippi,MS,27.5,2,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Missouri,MO,21.6,7,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Montana,MT,24.9,3,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Nebraska,NE,11.0,37,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Nevada,NV,16.5,18,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,New Hampshire,NH,10.9,39,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,New Jersey,NJ,4.0,48,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,New Mexico,NM,24.7,4,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,New York,NY,4.8,46,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,North Carolina,NC,16.7,17,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,North Dakota,ND,10.1,42,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Ohio,OH,14.3,24,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Oklahoma,OK,16.5,18,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Oregon,OR,12.1,33,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Pennsylvania,PA,10.6,40,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Rhode Island,RI,4.6,47,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,South Carolina,SC,21.8,6,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,South Dakota,SD,14.8,22,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Tennessee,TN,19.9,13,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Texas,TX,13.9,26,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Utah,UT,14.7,23,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Vermont,VT,20.3,11,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Virginia,VA,12.2,31,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Washington,WA,12.4,30,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,West Virginia,WV,13.7,27,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Wisconsin,WI,12.7,29,True
+2025 Q2,2025,2,2025-06-30,3-month period,Age-adjusted,State,Wyoming,WY,21.6,7,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,Overall,United States,US,12.8,,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,Sex,Female,,3.6,,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,Sex,Male,,22.2,,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,Age,1-4,,0.8,,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,Age,15-24,,17.8,,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,Age,25-34,,16.7,,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,Age,35-44,,15.7,,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,Age,45-54,,14.3,,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,Age,5-14,,1.3,,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,Age,55-64,,13.3,,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,Age,65-74,,12.1,,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,Age,75-84,,16.0,,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,Age,85+,,18.3,,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Alabama,AL,22.3,7,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Alaska,AK,30.9,1,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Arizona,AZ,19.1,14,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Arkansas,AR,20.5,10,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,California,CA,7.1,45,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Colorado,CO,15.9,21,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Connecticut,CT,3.9,50,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Delaware,DE,12.1,35,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,District of Columbia,DC,22.6,6,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Florida,FL,12.7,33,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Georgia,GA,16.9,17,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Hawaii,HI,3.3,51,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Idaho,ID,14.3,27,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Illinois,IL,10.1,42,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Indiana,IN,14.6,24,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Iowa,IA,10.9,38,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Kansas,KS,16.8,19,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Kentucky,KY,16.3,20,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Louisiana,LA,20.5,10,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Maine,ME,13.4,30,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Maryland,MD,10.9,38,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Massachusetts,MA,4.0,49,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Michigan,MI,11.8,36,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Minnesota,MN,9.9,44,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Mississippi,MS,26.2,3,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Missouri,MO,22.1,8,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Montana,MT,27.4,2,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Nebraska,NE,10.9,38,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Nevada,NV,17.6,15,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,New Hampshire,NH,11.0,37,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,New Jersey,NJ,4.2,48,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,New Mexico,NM,25.4,4,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,New York,NY,5.0,46,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,North Carolina,NC,17.3,16,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,North Dakota,ND,10.0,43,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Ohio,OH,14.6,24,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Oklahoma,OK,16.9,17,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Oregon,OR,13.5,29,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Pennsylvania,PA,10.9,38,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Rhode Island,RI,4.7,47,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,South Carolina,SC,21.7,9,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,South Dakota,SD,15.1,23,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Tennessee,TN,20.3,13,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Texas,TX,14.0,28,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Utah,UT,14.5,26,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Vermont,VT,20.4,12,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Virginia,VA,12.6,34,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Washington,WA,13.1,31,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,West Virginia,WV,15.2,22,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Wisconsin,WI,12.9,32,True
+2025 Q2,2025,2,2025-06-30,3-month period,Crude,State,Wyoming,WY,23.8,5,True
