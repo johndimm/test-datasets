@@ -1,0 +1,14 @@
+{
+  "name": "dataset-reader",
+  "version": "1.0.0",
+  "description": "Read CSV, TSV, and SQLite datasets into uniform JSON rows",
+  "main": "reader/index.js",
+  "type": "module",
+  "files": [
+    "reader/index.js"
+  ],
+  "dependencies": {
+    "papaparse": "^5.4.1",
+    "sql.js": "^1.11.0"
+  }
+}
