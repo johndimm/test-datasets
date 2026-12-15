@@ -27,11 +27,60 @@
   }
 
   .catalog {
-    max-width: 900px;
+    max-width: 1150px;
     margin: 0 auto;
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
+  }
+
+  .card-row {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+
+  .card-row .card {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .margin-note {
+    width: 220px;
+    flex-shrink: 0;
+    padding-top: 0.25rem;
+  }
+
+  .margin-note-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    color: #aaa;
+    letter-spacing: 0.04em;
+    margin-bottom: 0.25rem;
+  }
+
+  .margin-note textarea {
+    width: 100%;
+    min-height: 80px;
+    padding: 0.5rem;
+    border: 1px solid #e8e0c8;
+    border-radius: 6px;
+    background: #fef9e7;
+    font-size: 0.8rem;
+    font-family: inherit;
+    color: #555;
+    resize: vertical;
+    line-height: 1.4;
+  }
+
+  .margin-note textarea:focus {
+    outline: none;
+    border-color: #d4c47a;
+    box-shadow: 0 0 0 2px rgba(212, 196, 122, 0.25);
+  }
+
+  .margin-note textarea::placeholder {
+    color: #c8c0a0;
   }
 
   .card {
@@ -163,7 +212,7 @@
   }
 
   #add-form {
-    max-width: 900px;
+    max-width: 1150px;
     margin: 2rem auto 0;
   }
 
@@ -292,6 +341,10 @@
         <label>Columns</label>
         <input id="f-cols" type="number" placeholder="0">
       </div>
+      <div class="full">
+        <label>Notes</label>
+        <textarea id="f-notes" placeholder="Issues, TODO..."></textarea>
+      </div>
     </div>
     <div class="form-actions">
       <button class="btn-primary btn-save" id="btn-save" onclick="saveEntry()" style="display:none">Save Changes</button>
@@ -314,6 +367,7 @@
     } catch (e) {
       datasets = EMBEDDED_DATA;
     }
+    loadNotes();
     render();
   }
 
@@ -334,33 +388,62 @@
   function render() {
     const el = document.getElementById('catalog');
     el.innerHTML = datasets.map((d, i) => `
-      <div class="card${editingIndex === i ? ' selected' : ''}" onclick="editDataset(${i}, event)">
-        <div class="card-header">
-          <h2>${d.name}</h2>
-          <span class="date">Added ${d.date_added}</span>
-        </div>
-        <p class="description">${d.description}</p>
-        <div class="stats">
-          <div class="stat">
-            <span class="stat-label">Rows</span>
-            <span class="stat-value">${formatNumber(d.rows)}</span>
+      <div class="card-row">
+        <div class="card${editingIndex === i ? ' selected' : ''}" onclick="editDataset(${i}, event)">
+          <div class="card-header">
+            <h2>${d.name}</h2>
+            <span class="date">Added ${d.date_added}</span>
           </div>
-          <div class="stat">
-            <span class="stat-label">Columns</span>
-            <span class="stat-value">${formatNumber(d.columns)}</span>
+          <p class="description">${d.description}</p>
+          <div class="stats">
+            <div class="stat">
+              <span class="stat-label">Rows</span>
+              <span class="stat-value">${formatNumber(d.rows)}</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Columns</span>
+              <span class="stat-value">${formatNumber(d.columns)}</span>
+            </div>
           </div>
+          <div class="links">
+            ${linkBtn(d.browse_url, 'Browse Categories')}
+            ${linkBtn(d.source_url, 'Source')}
+            ${linkBtn(d.repo_url, 'Repo')}
+            ${linkBtn(d.google_sheets_url, 'Google Sheets')}
+            ${linkBtn(d.filterpanel_url, 'FilterPanel')}
+            ${linkBtn(d.breakdown_url, 'Breakdown')}
+          </div>
+          <div class="csv-path">${d.csv_file}</div>
         </div>
-        <div class="links">
-          ${linkBtn(d.browse_url, 'Browse Categories')}
-          ${linkBtn(d.source_url, 'Source')}
-          ${linkBtn(d.repo_url, 'Repo')}
-          ${linkBtn(d.google_sheets_url, 'Google Sheets')}
-          ${linkBtn(d.filterpanel_url, 'FilterPanel')}
-          ${linkBtn(d.breakdown_url, 'Breakdown')}
+        <div class="margin-note">
+          <div class="margin-note-label">Notes</div>
+          <textarea placeholder="Issues, TODO..." data-index="${i}" oninput="updateNote(this)">${d.notes || ''}</textarea>
         </div>
-        <div class="csv-path">${d.csv_file}</div>
       </div>
     `).join('');
+  }
+
+  function updateNote(el) {
+    const i = parseInt(el.dataset.index);
+    datasets[i].notes = el.value;
+    saveNotes();
+  }
+
+  function saveNotes() {
+    const notes = {};
+    datasets.forEach(d => {
+      if (d.notes) notes[d.name] = d.notes;
+    });
+    localStorage.setItem('dataset-notes', JSON.stringify(notes));
+  }
+
+  function loadNotes() {
+    try {
+      const notes = JSON.parse(localStorage.getItem('dataset-notes') || '{}');
+      datasets.forEach(d => {
+        if (notes[d.name] && !d.notes) d.notes = notes[d.name];
+      });
+    } catch (e) {}
   }
 
   function readForm() {
@@ -375,6 +458,7 @@
       google_sheets_url: document.getElementById('f-sheets').value,
       filterpanel_url: document.getElementById('f-filter').value,
       breakdown_url: document.getElementById('f-breakdown').value,
+      notes: document.getElementById('f-notes').value,
       date_added: new Date().toISOString().slice(0, 10)
     };
   }
@@ -390,6 +474,7 @@
     document.getElementById('f-sheets').value = d.google_sheets_url || '';
     document.getElementById('f-filter').value = d.filterpanel_url || '';
     document.getElementById('f-breakdown').value = d.breakdown_url || '';
+    document.getElementById('f-notes').value = d.notes || '';
   }
 
   function setFormMode(mode) {
@@ -428,6 +513,7 @@
     if (editingIndex < 0) return;
     const entry = readForm();
     entry.date_added = datasets[editingIndex].date_added;
+    if (datasets[editingIndex].browse_url) entry.browse_url = datasets[editingIndex].browse_url;
     datasets[editingIndex] = entry;
     editingIndex = -1;
     setFormMode('add');
