@@ -45,9 +45,15 @@
     min-width: 0;
   }
 
-  .margin-note {
+  .margin-notes {
     flex: 1;
     min-width: 0;
+    display: flex;
+    gap: 0.75rem;
+  }
+
+  .margin-note {
+    flex: 1;
     display: flex;
     flex-direction: column;
   }
@@ -404,9 +410,13 @@
         <label>Columns</label>
         <input id="f-cols" type="number" placeholder="0">
       </div>
-      <div class="full">
-        <label>Notes</label>
-        <textarea id="f-notes" placeholder="Issues, TODO..."></textarea>
+      <div>
+        <label>FilterPanel Notes</label>
+        <textarea id="f-notes-fp" placeholder="FilterPanel issues..."></textarea>
+      </div>
+      <div>
+        <label>Breakdown Notes</label>
+        <textarea id="f-notes-bd" placeholder="Breakdown issues..."></textarea>
       </div>
     </div>
     <div class="form-actions">
@@ -479,9 +489,15 @@
           </div>
           <div class="csv-path">${d.csv_file}</div>
         </div>
-        <div class="margin-note">
-          <div class="margin-note-label">Notes</div>
-          <textarea placeholder="Issues, TODO..." data-index="${i}" oninput="updateNote(this)">${d.notes || ''}</textarea>
+        <div class="margin-notes">
+          <div class="margin-note">
+            <div class="margin-note-label">FilterPanel</div>
+            <textarea placeholder="FilterPanel issues..." data-index="${i}" data-field="notes_fp" oninput="updateNote(this)">${d.notes_fp || ''}</textarea>
+          </div>
+          <div class="margin-note">
+            <div class="margin-note-label">Breakdown</div>
+            <textarea placeholder="Breakdown issues..." data-index="${i}" data-field="notes_bd" oninput="updateNote(this)">${d.notes_bd || ''}</textarea>
+          </div>
         </div>
       </div>
     `).join('');
@@ -489,23 +505,36 @@
 
   function updateNote(el) {
     const i = parseInt(el.dataset.index);
-    datasets[i].notes = el.value;
+    const field = el.dataset.field;
+    datasets[i][field] = el.value;
     saveNotes();
   }
 
   function saveNotes() {
     const notes = {};
     datasets.forEach(d => {
-      if (d.notes) notes[d.name] = d.notes;
+      const entry = {};
+      if (d.notes_fp) entry.notes_fp = d.notes_fp;
+      if (d.notes_bd) entry.notes_bd = d.notes_bd;
+      if (d.notes) entry.notes = d.notes;
+      if (Object.keys(entry).length) notes[d.name] = entry;
     });
     localStorage.setItem('dataset-notes', JSON.stringify(notes));
   }
 
   function loadNotes() {
     try {
-      const notes = JSON.parse(localStorage.getItem('dataset-notes') || '{}');
+      const saved = JSON.parse(localStorage.getItem('dataset-notes') || '{}');
       datasets.forEach(d => {
-        if (notes[d.name] && !d.notes) d.notes = notes[d.name];
+        const entry = saved[d.name];
+        if (!entry) return;
+        if (typeof entry === 'string') {
+          if (!d.notes_fp) d.notes_fp = entry;
+        } else {
+          if (entry.notes_fp && !d.notes_fp) d.notes_fp = entry.notes_fp;
+          if (entry.notes_bd && !d.notes_bd) d.notes_bd = entry.notes_bd;
+          if (entry.notes && !d.notes_fp) d.notes_fp = entry.notes;
+        }
       });
     } catch (e) {}
   }
@@ -522,7 +551,8 @@
       google_sheets_url: document.getElementById('f-sheets').value,
       filterpanel_url: document.getElementById('f-filter').value,
       breakdown_url: document.getElementById('f-breakdown').value,
-      notes: document.getElementById('f-notes').value,
+      notes_fp: document.getElementById('f-notes-fp').value,
+      notes_bd: document.getElementById('f-notes-bd').value,
       date_added: new Date().toISOString().slice(0, 10)
     };
   }
@@ -538,7 +568,8 @@
     document.getElementById('f-sheets').value = d.google_sheets_url || '';
     document.getElementById('f-filter').value = d.filterpanel_url || '';
     document.getElementById('f-breakdown').value = d.breakdown_url || '';
-    document.getElementById('f-notes').value = d.notes || '';
+    document.getElementById('f-notes-fp').value = d.notes_fp || '';
+    document.getElementById('f-notes-bd').value = d.notes_bd || '';
   }
 
   function setFormMode(mode) {
@@ -629,7 +660,7 @@
   }
 
   function exportNotes() {
-    const withNotes = datasets.filter(d => d.notes);
+    const withNotes = datasets.filter(d => d.notes_fp || d.notes_bd);
     if (withNotes.length === 0) { window.alert('No notes to export.'); return; }
     const lines = ['# Dataset Notes\n'];
     withNotes.forEach(d => {
@@ -638,7 +669,9 @@
       if (d.csv_file) lines.push(`File: ${d.csv_file}`);
       if (d.filterpanel_url) lines.push(`FilterPanel: ${d.filterpanel_url}`);
       if (d.breakdown_url) lines.push(`Breakdown: ${d.breakdown_url}`);
-      lines.push(`\n**Notes:**\n${d.notes}\n`);
+      if (d.notes_fp) lines.push(`\n**FilterPanel Notes:**\n${d.notes_fp}`);
+      if (d.notes_bd) lines.push(`\n**Breakdown Notes:**\n${d.notes_bd}`);
+      lines.push('');
     });
     const text = lines.join('\n');
     const blob = new Blob([text], { type: 'text/markdown' });
