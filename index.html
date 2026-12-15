@@ -27,7 +27,7 @@
   }
 
   .catalog {
-    max-width: 1150px;
+    max-width: 1800px;
     margin: 0 auto;
     display: flex;
     flex-direction: column;
@@ -37,7 +37,7 @@
   .card-row {
     display: flex;
     gap: 1rem;
-    align-items: flex-start;
+    align-items: stretch;
   }
 
   .card-row .card {
@@ -46,9 +46,10 @@
   }
 
   .margin-note {
-    width: 220px;
-    flex-shrink: 0;
-    padding-top: 0.25rem;
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
   }
 
   .margin-note-label {
@@ -61,7 +62,7 @@
 
   .margin-note textarea {
     width: 100%;
-    min-height: 80px;
+    flex: 1;
     padding: 0.5rem;
     border: 1px solid #e8e0c8;
     border-radius: 6px;
@@ -212,7 +213,7 @@
   }
 
   #add-form {
-    max-width: 1150px;
+    max-width: 1800px;
     margin: 2rem auto 0;
   }
 
@@ -352,6 +353,7 @@
       <button class="btn-primary" id="btn-add" onclick="addEntry()">Add Dataset</button>
       <button class="btn-secondary" onclick="cancelForm()">Cancel</button>
       <button class="btn-download" onclick="downloadJSON()">Download datasets.json</button>
+      <button class="btn-secondary" onclick="exportNotes()">Export Notes</button>
     </div>
   </div>
 </div>
@@ -562,6 +564,27 @@
     URL.revokeObjectURL(a.href);
     dirty = false;
     document.getElementById('dirty-notice').style.display = 'none';
+  }
+
+  function exportNotes() {
+    const withNotes = datasets.filter(d => d.notes);
+    if (withNotes.length === 0) { window.alert('No notes to export.'); return; }
+    const lines = ['# Dataset Notes\n'];
+    withNotes.forEach(d => {
+      lines.push(`## ${d.name}`);
+      lines.push(d.description);
+      if (d.csv_file) lines.push(`File: ${d.csv_file}`);
+      if (d.filterpanel_url) lines.push(`FilterPanel: ${d.filterpanel_url}`);
+      if (d.breakdown_url) lines.push(`Breakdown: ${d.breakdown_url}`);
+      lines.push(`\n**Notes:**\n${d.notes}\n`);
+    });
+    const text = lines.join('\n');
+    const blob = new Blob([text], { type: 'text/markdown' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'dataset-notes.md';
+    a.click();
+    URL.revokeObjectURL(a.href);
   }
 
   loadDatasets();
