@@ -195,6 +195,14 @@
 
   <p>The <code>language_etc</code> overflow column becomes a <strong>conditional dimension</strong>: it is displayed whenever there is a language selection. The user can select English, then from the overflow column choose French, Spanish.</p>
 
+  <h3>Dates</h3>
+  <p>Exact dates are usually too granular to function as dimensions. But if they are truncated to month or year, the result can be used as a dimension. We keep the exact date for detail, but add a column for the truncated date.</p>
+
+  <div class="example">
+    <strong>Example</strong>
+    A column <code>order_date</code> with value <code>2024-03-15</code> produces an additional column <code>order_year</code> with value <code>2024</code> or <code>order_month</code> with value <code>2024-03</code>.
+  </div>
+
   <h3>Units of measure</h3>
   <p>Strings like <code>$1000</code> are converted to the number <code>1000</code> so they can be summed or averaged.</p>
 </div>
