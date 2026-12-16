@@ -1,3 +1,4 @@
 amazon/Amazon-Products.csv
 amazon.zip
 node_modules/
+.DS*
