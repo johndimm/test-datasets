@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guide — Breakdown &amp; FilterPanel</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: #f5f5f5;
+    color: #333;
+    padding: 2rem;
+    line-height: 1.7;
+  }
+
+  .container {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .subtitle {
+    color: #666;
+    margin-bottom: 2rem;
+  }
+
+  .back-link {
+    display: inline-block;
+    margin-bottom: 1.5rem;
+    color: #1a73e8;
+    text-decoration: none;
+    font-size: 0.9rem;
+  }
+
+  .back-link:hover { text-decoration: underline; }
+
+  h2 {
+    font-size: 1.4rem;
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+    color: #1a73e8;
+  }
+
+  h3 {
+    font-size: 1.1rem;
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    margin-bottom: 1rem;
+  }
+
+  .section {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+    padding: 1.5rem 2rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .section h2 {
+    margin-top: 0;
+  }
+
+  code {
+    background: #f0f0f0;
+    padding: 0.15rem 0.4rem;
+    border-radius: 3px;
+    font-size: 0.9em;
+  }
+
+  .example {
+    background: #f8f8f8;
+    border-left: 3px solid #1a73e8;
+    padding: 0.75rem 1rem;
+    margin: 0.75rem 0 1rem;
+    border-radius: 0 4px 4px 0;
+    font-size: 0.9rem;
+  }
+
+  .example strong {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: #888;
+    letter-spacing: 0.03em;
+  }
+
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin: 0.75rem 0 1rem;
+  }
+
+  .two-col > div {
+    background: #f8f8f8;
+    border-radius: 6px;
+    padding: 0.75rem 1rem;
+  }
+
+  .two-col h4 {
+    font-size: 0.85rem;
+    color: #1a73e8;
+    margin-bottom: 0.4rem;
+  }
+
+  .two-col p {
+    font-size: 0.9rem;
+    margin-bottom: 0;
+  }
+
+  ul {
+    margin: 0.5rem 0 1rem 1.5rem;
+  }
+
+  li {
+    margin-bottom: 0.4rem;
+  }
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<a href="index.html" class="back-link">&larr; Back to Catalog</a>
+
+<h1>Guide</h1>
+<p class="subtitle">How data maps to Breakdown and FilterPanel</p>
+
+<div class="section">
+  <h2>What tables work well?</h2>
+
+  <h3>Each row represents an object of interest</h3>
+  <p>For the Olympics, each row is a medal. For Movies, each row is a movie. The table is a flat collection of things you want to explore.</p>
+
+  <h3>Categorical columns</h3>
+  <p>These are usually text, but not any text. The number of distinct values (cardinality) must be much less than the total number of records.</p>
+
+  <div class="example">
+    <strong>Example</strong>
+    In the Olympics dataset, every column is categorical: country, sport, city, etc.
+  </div>
+
+  <div class="two-col">
+    <div>
+      <h4>FilterPanel</h4>
+      <p>Categorical columns are presented with checkboxes for selection.</p>
+    </div>
+    <div>
+      <h4>Breakdown</h4>
+      <p>They appear as dimensions on the left. Clicking one breaks down the current selection by that dimension.</p>
+    </div>
+  </div>
+
+  <p>Columns with cardinality equal or close to the total number of records are not useful for selection. Examples: <code>id</code>, <code>plot</code>, exact <code>runtime</code>, <code>title</code>.</p>
+
+  <h3>Numeric columns</h3>
+
+  <div class="two-col">
+    <div>
+      <h4>FilterPanel</h4>
+      <p>Numeric columns can be used for range slider controls. Price is handled this way on Amazon.</p>
+    </div>
+    <div>
+      <h4>Breakdown</h4>
+      <p>Numeric columns can be used as measures &mdash; summed or averaged over the current selection. They appear on the right side of the page.</p>
+    </div>
+  </div>
+
+  <h3>Image links</h3>
+  <p>Image links are usually unique to a row, so they are not used as dimensions. FilterPanel uses them to present cards instead of a text grid. Clicking on the image pops up the full detail.</p>
+</div>
+
+<div class="section">
+  <h2>How can the data be improved?</h2>
+  <p>The input spreadsheet is loaded into a SQLite database hosted by the local browser. It can also be transformed in this step.</p>
+
+  <h3>Lists</h3>
+  <p>Some columns contain comma-separated lists. The full combination is too granular to use as a dimension, so we split them.</p>
+
+  <div class="example">
+    <strong>Example</strong>
+    The <code>language</code> column in Movies has values like <code>English, French, Spanish</code>. We create two columns: <code>language</code> gets the first value, and <code>language_etc</code> gets the rest. This makes <code>language</code> usable as a dimension.
+  </div>
+
+  <p>The <code>language_etc</code> overflow column becomes a <strong>conditional dimension</strong>: it is displayed whenever there is a language selection. The user can select English, then from the overflow column choose French, Spanish.</p>
+
+  <h3>Units of measure</h3>
+  <p>Strings like <code>$1000</code> are converted to the number <code>1000</code> so they can be summed or averaged.</p>
+</div>
+
+</div>
+
+</body>
+</html>
