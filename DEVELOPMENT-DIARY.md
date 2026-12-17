@@ -1,0 +1,166 @@
+# Development Diary
+
+Notes on how FilterPanel, Breakdown, and this catalog evolved: what was decided, why, and what is still open. Newest entries first.
+
+Related documents:
+- [user-guide.html](user-guide.html): every rule and threshold the apps use.
+- [guide.html](guide.html): the short introduction.
+- [dataset-notes.md](dataset-notes.md): per-dataset review notes.
+
+---
+
+## 2026-12-16: Shared column analysis
+
+### Goal
+
+Make every dataset in the catalog explorable in both apps, so that every sequence of clicks shows an interesting slice of data. Most of the work went into the analysis that decides whether each column is a dimension, a measure, or neither. Some went into how data is loaded and how the apps choose which dimensions to show.
+
+Repos: `test-datasets`, `breakdown`, `filterpanel-csv`. Branch `shared-column-analysis` in all three, with PR #1 in each.
+
+### Open issues at the start
+
+This list was shown at the top of the catalog page. It moved here when the page was cleaned up.
+
+**User Control**
+> Breakdown has the Schema page that shows how the original fields were processed and lets the user change the decisions (guesses) made by the app. We need that for FilterPanel as well.
+
+Status: **still open.** FilterPanel has no Schema page yet. The shared analysis now returns a `transforms` list and a `reason` for every hidden column, so a FilterPanel Schema page could reuse them.
+
+**Comma-Separated Lists**
+> Fields like `genre: 'horror, crime, drama'` get split so the first value becomes the dimension and the rest go to an overflow field (e.g. `genre_etc`). The main field works well as a dimension, but the overflow does not — until the user selects a value in the main field, at which point `genre_etc` should appear as a secondary breakdown option. Same pattern applies to language and country in Movies.
+>
+> To fully represent the data, the original field should be a vector, but that is tricky in SQLite. A second problem is names: we should not split `'Smith, John'`. Distinguishing lists from commas in names may require splitting all fields by comma and checking the cardinality of each part.
+
+Status: **done**, with a change of approach. Lists now behave like vectors: a row matches every item in its list. In Breakdown this uses side tables in SQLite. `_etc` appears after a selection in both apps. Names like `HAJOS, Alfred` are not split. See [Lists](#lists-first-item-split--membership) below.
+
+**Numbers**
+> Fields where every value is numeric can function as measures. As a measure, the average often makes more sense than the sum. In FilterPanel these could show up as range sliders for selection. Showing each numeric value with a count rarely makes sense since the cardinality is typically close to the full dataset size.
+
+Status: **done.** Numbers with units and currency are parsed. AVG is the default and SUM is used for amounts. FilterPanel has range sliders, and Breakdown has `_range` dimensions.
+
+**Images**
+> The code looks for a column of image URLs and uses that to display cards rather than a grid. Movies is the best example — posters show the title and other info. For other datasets like Cocktails, the image alone is not enough; we need text below the image (e.g. the title). There should be a button to switch between card view and grid view.
+
+Status: **partly done.** Cards show the title under the image. The **card/grid toggle button is still open.**
+
+### Starting point
+
+- **Two separate analyses.** FilterPanel (`filterpanel-csv/src/components/Analyze.js`) scanned values in memory. Breakdown (`breakdown/lib/database.ts`) guessed types from the *first non-empty row* and split lists into `col` (first item) and `col_etc` (the rest).
+- **The checkbox UI** lived in the separate `filterpanel` npm package, which had no sliders.
+- **Problems found in the catalog:**
+  - Olympics is tab-separated, and its `Athlete` column ("HAJOS, Alfred") was split as a list.
+  - Zara is semicolon-separated.
+  - Many dates contain commas ("August 14, 2020") and looked like lists.
+  - Sakila is a 16-table SQLite file. FilterPanel read only the alphabetically first table (`actor`), and Breakdown tried to parse the binary file as CSV.
+  - The Breakdown link for Video Game Sales pointed to a 404 (`video_game_sales` vs `video_games_sales`).
+  - Spotify's "empty columns after danceability" came from FilterPanel's `Rows.js`, which rendered 12 cells per row under a header of up to 50 columns.
+  - Breakdown opened Movies grouped by `production` (891 values), the dimension with the most values.
+  - `N/A` showed up as a value. Missing metascores averaged in as 0. Runtime ("142 min") was text. imdbvotes ("1,825,626") and boxoffice ("$533,316,061") never became measures.
+  - Breakdown's Totals row averaged the group averages instead of the rows.
+
+### What was built
+
+**Shared reader (`test-datasets/reader`)**, used by both apps through the `dataset-reader` package:
+- **`analyze.js` (new).** Classifies each column with a role (dimension / measure / detail / hidden) and a kind (category, list, boolean, year, ordinal, number, date, text, image, link, id). It cleans values, derives new columns, removes duplicates, detects rollups, and ranks dimensions. The full rules are in the user guide.
+- **`index.js`.** `flattenSQLite()` turns a normalized database into one fact table using foreign keys. It also fixes the sql.js default import.
+
+**Breakdown**
+- `BreakdownDatabase.loadRows()` loads analyzed rows into SQLite, replacing `loadCSV` and `loadSqliteFile`.
+- **Lists:** each list column gets a side table `list__<col>(rid, v)`. Selections become `rowid IN (SELECT rid ...)`, and grouping joins on the side table. `_etc` is a virtual dimension that excludes the values already selected.
+- **Ranges:** the first 6 measures with at least 15 distinct values get a `<col>_range` text column plus a `__sort` bin-index column for ordering.
+- **Queries:** WHERE clauses are built in one place (`where()`), which also applies the rollup rule. The components pass `filters` objects instead of SQL strings.
+- **Navigation:**
+  - Visibility: dimensions with one value, or more than 500, are hidden unless selected.
+  - groupBy moves to the next best-ranked dimension (or the list's `_etc`) after you select a value of the grouped dimension.
+  - Ordinal dimensions sort by value; blanks sort last.
+  - The Totals row comes from SQL, and AVG skips missing values.
+- **Loading:** `.db` URLs are fetched as binary, and the `/api/fetch-csv` proxy now passes bytes through.
+
+**FilterPanel**
+- **Vendored package.** The `filterpanel` package source is copied into `src/filterpanel/`, so all changes live in this repo with no npm republish.
+- **Range sliders (`RangeFilter.js`):**
+  - Slider positions are percentiles of the values, so skewed columns like box office are usable.
+  - The list updates on release, not during the drag.
+  - Values sit under the rail so the handles can't cover them.
+- **List facets:** OR within the facet. A conditional `<list> etc` facet appears after a selection and narrows with AND. Large lists show their top 11 values.
+- **Facets** with a single value are hidden.
+- **Results:** cards have title captions. The table shows the title, the top dimensions, and the measures. The detail popup lists all non-hidden fields.
+- **sql.js wasm.** `sql-wasm.wasm` is served from `public/`. The reader's default CDN wasm was 1.11, but npm installed sql.js 1.17, and the mismatch broke SQLite loading ("oa is not a function").
+- **Header link.** "home" is renamed "Open". The 🏠 button stays as the site-wide link.
+
+**Catalog**
+- Fixed the Video Game Sales Breakdown link. Horror Movies' Breakdown link now passes `imageBaseUrl`. Sakila's description and row count are updated.
+- Added `user-guide.html` and this diary. The Open Issues section was removed from `index.html`.
+
+### Design decisions and why
+
+#### Lists: first-item split → membership
+The old split counted a movie under its *first* genre only. IMDB lists genres alphabetically, so Drama was undercounted whenever Action, Comedy, or Crime came first. With membership, selecting Drama matches every movie containing it (2,738), and `genre_etc` shows co-occurring genres (Comedy 707) and narrows with AND. A list becomes a set of tags, which is the "vector" the issue asked for. The SQLite difficulty is solved with one side table per list.
+
+A column only counts as a list if its items recur across rows, its cells don't nearly always split into exactly two parts, and its items are short. This keeps "SURNAME, Given", "August 14, 2020", "Korea, South", addresses, and prose from being split.
+
+#### AVG by default
+Most numeric columns in the catalog are ratings, scores, prices, durations, or audio features, where a sum is meaningless. A name list picks out the amounts that should be summed (sales, revenue, deaths, votes, amount, ...). Averaging an extensive amount is still readable, but summing an intensive one is nonsense, so AVG is the safer default.
+
+#### Rollup values
+US Firearm Deaths is a full cube with `All` members on intent, sex, age group, and race, so summing every row counts each death several times. For each rollup dimension, Breakdown uses the `All` row unless the dimension is selected (use that value) or grouped (exclude `All`). FilterPanel shows raw rows and does not apply this rule.
+
+#### Ranking dimensions
+Ranking uses cardinality, with a sweet spot of 5–60 values. Lists get a bonus. Yes/no columns, ordered numbers, derived months, ranges, and id-like names are penalized. The score is weighted by fill rate, with a small bonus for earlier columns. This fixed openings like Movies starting on `production` and Northwind starting on `employee_id`.
+
+#### Normalized databases
+The fact table is the one that reaches the most other tables via foreign keys; for Sakila that is `payment`, with 16,049 rows. Joins go breadth-first up to 4 hops. Each path gets its own column names (`city` vs `staff_city`). Bridge tables become list columns (`actor`, `category`). Tables the fact table references directly are not joined again further out. This generalizes Breakdown's earlier `_buildAutoJoin` and moves it into the shared reader, so FilterPanel gets the same table.
+
+#### Vendoring filterpanel
+Sliders and the `etc` facet both needed changes inside the package's mask logic. Vendoring keeps the changes in one repo and avoids publishing a new npm version. The original package and `filterpanel-example` are untouched. The `filterpanel` dependency is still listed in `filterpanel-csv/package.json` but is no longer imported.
+
+#### Hidden until narrowed
+Breakdown hides dimensions with more than 500 values. FilterPanel hides facets with more than 150 values unless the facet is a list or has at most 1,000 values; those show their top 11. Large dimensions such as director, actors, and Athlete appear naturally as you drill in.
+
+### Testing approach
+
+- **Downloads.** All datasets were downloaded locally and profiled with a script that prints the analysis of every column.
+- **Playwright scripts** drove each app through a click sequence: initial state, select the first value, select again, then the second value. They printed the dimension panel, report headers, and rows as text, so all 19 datasets could be reviewed without reading screenshots. Screenshots were used for visual checks such as cards and sliders.
+- **Local setup:**
+  - Breakdown runs with `npx next dev -p 3000` on the system Node.
+  - FilterPanel's Next 12 crashes on Node 25, so it runs on Node 22 (`npm i node@22` in a scratch folder) with `NODE_OPTIONS=--openssl-legacy-provider`, on port 3001.
+  - During development, `reader/*.js` was copied into each app's `node_modules/dataset-reader/reader/`. The dev servers then had to be restarted with `.next` deleted, because Next caches `node_modules`.
+  - A local catalog server on port 8766 served this repo and rewrote links as it sent each page: production app URLs became `localhost:3000/3001`, and `raw.githubusercontent.com/johndimm/test-datasets/main/` became the local repo.
+- **Builds:** both apps pass production builds, and Breakdown passes `tsc --noEmit`.
+
+### Results by dataset
+
+See the table in [dataset-notes.md](dataset-notes.md). Summary:
+- **Good:** Olympics, Movies, Spotify, Horror, Video Game Sales, Netflix, DC Comics, FIFA, Northwind, Cocktails, Bob Ross, Sakila.
+- **OK:** Chinook, Coffee (cluttered), Scooby Doo (cluttered), Zara (small), MovieLens (thin).
+- **FilterPanel only:** Amazon. Each category file has no categorical columns, and the combined 188 MB file is too big for a browser.
+- **Needs human review:** Firearms totals (rollup handling) and Sakila (payment fact table vs a 1,000-film catalog).
+
+### Feedback during review
+
+- **Sliders were sluggish** because they filtered on every drag event. They now filter on release. The handles sometimes covered the min/max labels; the labels now sit under the rail ends, and the slider has a highlighted selected segment.
+- **FilterPanel's "home" link** went to FilterPanel's own start page, but "home" suggests the catalog. It's renamed "Open". No link back to the catalog, since the apps open in their own tab.
+- **The guide** didn't describe how normalized databases are flattened. That's now covered in `guide.html` and in the user guide.
+
+### Deployment
+
+- **Branches.** Each repo has a `shared-column-analysis` branch with PR #1.
+- **Lockfile pins.** The apps install `dataset-reader` from `github:johndimm/test-datasets`. Each app's lockfile pins the test-datasets branch commit (`0ddb2c8`), so the Vercel previews run the new reader before anything is merged.
+- **Merge order:** merge test-datasets first, preferably with a merge commit so the pinned commit stays on `main`, then the two app PRs. If test-datasets is squash-merged, run `npm update dataset-reader` in both apps afterwards and commit the lockfiles.
+- **Previews:**
+  - FilterPanel: https://filterpanel-csv-git-shared-column-analysis-john-dimms-projects.vercel.app (public)
+  - Breakdown: https://breakdown-git-shared-column-analysis-john-dimms-projects.vercel.app (needs Vercel login)
+  - Catalog: https://test-datasets-git-shared-column-analysis-john-dimms-projects.vercel.app (needs Vercel login)
+- **Future reader changes.** After pushing a reader change to test-datasets, update `dataset-reader` in both apps; the lockfiles pin a commit.
+
+### Still open / ideas
+
+- **Schema page for FilterPanel**, to override column roles. This was an original open issue.
+- **Card/grid toggle** in FilterPanel. This was an original open issue.
+- **Firearms in FilterPanel.** FilterPanel doesn't apply the rollup rule, so `All` rows appear among the results. Rows that are rollups could be hidden by default.
+- **Clutter.** Coffee and Scooby Doo have many dimensions. Low-ranked dimensions could be collapsed under a "more" heading in both apps.
+- **Range dimensions** in Breakdown are noise for some datasets, such as Firearms population ranges. They could be limited further or computed on demand.
+- **Netflix `duration`** mixes minutes and seasons. It could be split by unit.
+- **Chinook `Total`** is repeated on every invoice line, so its sum overcounts. A dataset-specific issue.
+- **Sakila.** A film-centric view could be offered as an alternative fact table.
+- **Amazon images** didn't load in headless Chrome, probably because of hotlink protection. Check in a real browser.
