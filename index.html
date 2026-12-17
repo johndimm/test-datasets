@@ -292,74 +292,12 @@
 
   .btn-secondary:hover { background: #d0d0d0; }
 
-  .issues-section {
-    max-width: 1800px;
-    margin: 0 auto 2rem;
-  }
-
-  .issues-section h2 {
-    font-size: 1.3rem;
-    margin-bottom: 1rem;
-  }
-
-  .issues-section .issue-card {
-    background: #fff;
-    border-radius: 8px;
-    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
-    padding: 1.25rem 1.5rem;
-    margin-bottom: 1rem;
-  }
-
-  .issues-section .issue-card h3 {
-    font-size: 1.05rem;
-    margin-bottom: 0.5rem;
-    color: #1a73e8;
-  }
-
-  .issues-section .issue-card p {
-    color: #555;
-    line-height: 1.6;
-    margin-bottom: 0.5rem;
-  }
-
-  .issues-section .issue-card code {
-    background: #f0f0f0;
-    padding: 0.15rem 0.4rem;
-    border-radius: 3px;
-    font-size: 0.85em;
-  }
-
 </style>
 </head>
 <body>
 
 <h1>Test Datasets Catalog</h1>
-<p class="subtitle">Datasets for testing Breakdown and FilterPanel &mdash; <a href="guide.html" style="color:#1a73e8; text-decoration:none;">Guide</a></p>
-
-<div class="issues-section">
-  <h2>Open Issues</h2>
-
-  <div class="issue-card">
-    <h3>User Control</h3>
-    <p>Breakdown has the Schema page that shows how the original fields were processed and lets the user change the decisions (guesses) made by the app. We need that for FilterPanel as well.</p>
-  </div>
-
-  <div class="issue-card">
-    <h3>Comma-Separated Lists</h3>
-    <p>Fields like <code>genre: 'horror, crime, drama'</code> get split so the first value becomes the dimension and the rest go to an overflow field (e.g. <code>genre_etc</code>). The main field works well as a dimension, but the overflow does not &mdash; until the user selects a value in the main field, at which point <code>genre_etc</code> should appear as a secondary breakdown option. Same pattern applies to language and country in Movies.</p>
-    <p>To fully represent the data, the original field should be a vector, but that is tricky in SQLite. A second problem is names: we should not split <code>'Smith, John'</code>. Distinguishing lists from commas in names may require splitting all fields by comma and checking the cardinality of each part.</p>
-  </div>
-
-  <div class="issue-card">
-    <h3>Numbers</h3>
-    <p>Fields where every value is numeric can function as measures. As a measure, the average often makes more sense than the sum. In FilterPanel these could show up as range sliders for selection. Showing each numeric value with a count rarely makes sense since the cardinality is typically close to the full dataset size.</p>
-  </div>
-
-  <div class="issue-card">
-    <h3>Images</h3>
-    <p>The code looks for a column of image URLs and uses that to display cards rather than a grid. Movies is the best example &mdash; posters show the title and other info. For other datasets like Cocktails, the image alone is not enough; we need text below the image (e.g. the title). There should be a button to switch between card view and grid view.</p>
-  </div>
-</div>
+<p class="subtitle">Datasets for testing Breakdown and FilterPanel &mdash; <a href="user-guide.html" style="color:#1a73e8; text-decoration:none;">User Guide</a> &middot; <a href="guide.html" style="color:#1a73e8; text-decoration:none;">Guide</a> &middot; <a href="https://github.com/johndimm/test-datasets/blob/main/DEVELOPMENT-DIARY.md" target="_blank" style="color:#1a73e8; text-decoration:none;">Development Diary</a></p>
 
 <div class="catalog" id="catalog"></div>
 
