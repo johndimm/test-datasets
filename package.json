@@ -5,7 +5,8 @@
   "main": "reader/index.js",
   "type": "module",
   "files": [
-    "reader/index.js"
+    "reader/index.js",
+    "reader/analyze.js"
   ],
   "dependencies": {
     "papaparse": "^5.4.1",

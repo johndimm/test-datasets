@@ -9,6 +9,7 @@
     "sql.js": "^1.11.0"
   },
   "files": [
-    "index.js"
+    "index.js",
+    "analyze.js"
   ]
 }

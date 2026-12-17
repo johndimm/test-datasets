@@ -135,7 +135,7 @@
 <a href="index.html" class="back-link">&larr; Back to Catalog</a>
 
 <h1>Guide</h1>
-<p class="subtitle">How data maps to Breakdown and FilterPanel</p>
+<p class="subtitle">How data maps to Breakdown and FilterPanel. For every rule and threshold, see the <a href="user-guide.html" style="color:#1a73e8;">User Guide</a>.</p>
 
 <div class="section">
   <h2>What tables work well?</h2>
@@ -186,14 +186,16 @@
   <p>The input spreadsheet is loaded into a SQLite database hosted by the local browser. It can also be transformed in this step.</p>
 
   <h3>Lists</h3>
-  <p>Some columns contain comma-separated lists. The full combination is too granular to use as a dimension, so we split them.</p>
+  <p>Some columns contain lists: <code>Drama, Comedy</code>, <code>Adventure|Children</code>, or <code>['Titanium White', 'Black Gesso']</code>. The full combination is too granular to use as a dimension, so each value in the list counts on its own: a movie with genre <code>Crime, Drama</code> is counted under Crime and under Drama.</p>
 
   <div class="example">
     <strong>Example</strong>
-    The <code>language</code> column in Movies has values like <code>English, French, Spanish</code>. We create two columns: <code>language</code> gets the first value, and <code>language_etc</code> gets the rest. This makes <code>language</code> usable as a dimension.
+    The <code>language</code> column in Movies has values like <code>English, French, Spanish</code>. Selecting <code>English</code> in <code>language</code> matches every movie whose list contains English, not just the ones where it comes first.
   </div>
 
-  <p>The <code>language_etc</code> overflow column becomes a <strong>conditional dimension</strong>: it is displayed whenever there is a language selection. The user can select English, then from the overflow column choose French, Spanish.</p>
+  <p>Each list gets a <strong>conditional dimension</strong>, <code>language_etc</code>. It is displayed whenever there is a language selection and shows the other languages that occur together with it. Selecting English, then French from <code>language_etc</code>, narrows to movies that have both.</p>
+
+  <p>Commas inside a value do not always mean a list. Two-part values like <code>HAJOS, Alfred</code> (Olympic athletes) or <code>August 14, 2020</code> are names and dates, and occasional commas like <code>Korea, South</code> are labels. A column is a list only when its items recur across rows.</p>
 
   <h3>Dates</h3>
   <p>Exact dates are usually too granular to function as dimensions. But if they are truncated to month or year, the result can be used as a dimension. We keep the exact date for detail, but add a column for the truncated date.</p>
@@ -204,7 +206,46 @@
   </div>
 
   <h3>Units of measure</h3>
-  <p>Strings like <code>$1000</code> are converted to the number <code>1000</code> so they can be summed or averaged.</p>
+  <p>Strings like <code>$1000</code>, <code>1,825,626</code>, <code>142 min</code>, or <code>9.3/10</code> are converted to numbers so they can be summed or averaged. A few stray labels in a numeric column (Amazon's <code>Get</code> or <code>FREE Delivery</code>) are treated as missing. Missing values stay missing: they are left out of averages instead of counting as zero.</p>
+
+  <h3>Sum or average</h3>
+  <p>Amounts that add up (sales, revenue, deaths, votes, payment amount) are summed. Everything else (ratings, scores, prices, runtimes, audio features) is averaged. The column name decides; the Schema page can override it.</p>
+
+  <h3>Numbers as dimensions</h3>
+  <p>Some numeric columns are really categories: years, seasons, episodes, a musical key, 0/1 flags. These become dimensions shown in their natural order. Other numbers become measures, and in Breakdown each measure also gets a <code>_range</code> dimension (for example <code>runtime range</code>: <code>90–120 min</code>) so it can be broken down.</p>
+
+  <h3>Pre-aggregated tables</h3>
+  <p>Some tables already contain totals, with a value like <code>All</code> or <code>All ages</code> alongside the real categories (US Firearm Deaths). Summing every row would count each death several times. Breakdown uses the <code>All</code> row for a dimension unless that dimension is selected or being broken down; then it uses the individual values.</p>
+</div>
+
+<div class="section">
+  <h2>Normalized databases</h2>
+  <p>A SQLite file with several tables (Sakila, Chinook) is flattened into a single fact table before loading, using its foreign key relations.</p>
+  <ul>
+    <li>The <strong>fact table</strong> is the one that reaches the most other tables by following foreign keys. In Sakila that is <code>payment</code> (payment &rarr; rental &rarr; inventory &rarr; film, payment &rarr; customer &rarr; address &rarr; city &rarr; country).</li>
+    <li>Each foreign key path is joined with a LEFT JOIN, up to four steps from the fact table. When a table is reached by two different paths (a customer's address and a staff member's address), each gets its own columns, named after the path: <code>city</code>, <code>staff_city</code>.</li>
+    <li><strong>Bridge tables</strong> that only link two other tables (<code>film_actor</code>, <code>film_category</code>) become list columns, so <code>actor</code> holds <code>PENELOPE GUINESS, NICK WAHLBERG, ...</code> and works like any other list.</li>
+    <li>Key columns, passwords, and blobs are left out. If there are no foreign keys, the largest table is used.</li>
+  </ul>
+  <p>Both apps use the same flattening, so a database explores the same way in FilterPanel and Breakdown. The join is shown on Breakdown's Schema page.</p>
+</div>
+
+<div class="section">
+  <h2>What is left out</h2>
+  <p>Some columns are kept for the detail view but not offered for selection:</p>
+  <ul>
+    <li>Identifiers: unique numbers, codes like <code>tt0111161</code> or <code>6f807x0ima9a1j3VPbc7VN</code>, and hashes.</li>
+    <li>Text that is unique per row or long (titles, plots, descriptions). The title becomes the card caption in FilterPanel.</li>
+    <li>Columns with a single value (<code>brand = Zara</code>).</li>
+    <li>Duplicates: a column that maps one-to-one onto another (<code>Country_code</code> / <code>Country</code>, <code>tournament_id</code> / <code>tournament_name</code>) keeps only the more readable one. Yes/no columns that repeat the items of a list (Bob Ross colors) are dropped in favor of the list.</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>Choosing what to show</h2>
+  <p>Dimensions are ranked by how useful they are for breaking down the data: a few dozen distinct values is ideal, two values (yes/no) or thousands are less useful, and lists rank highest. Breakdown starts with the best-ranked dimension. After each click it moves to the next best dimension that still has more than one value.</p>
+  <p>A dimension with only one value in the current selection is hidden, since breaking it down shows one row. A dimension with more than 500 values (directors, actors, track names) is hidden until other selections narrow it down. FilterPanel works the same way, but shows the most frequent values of a large list (ingredients, actors) from the start.</p>
+  <p>The column analysis lives in <code>reader/analyze.js</code> in this repo and is shared by both apps.</p>
 </div>
 
 </div>

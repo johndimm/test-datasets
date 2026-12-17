@@ -62,7 +62,7 @@
     "repo_url": "https://raw.githubusercontent.com/rfordatascience/tidytuesday/master/data/2022/2022-11-01/horror_movies.csv",
     "google_sheets_url": "",
     "filterpanel_url": "https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fraw.githubusercontent.com%2Frfordatascience%2Ftidytuesday%2Fmaster%2Fdata%2F2022%2F2022-11-01%2Fhorror_movies.csv&imageBaseUrl=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw500",
-    "breakdown_url": "https://breakdown.johndimm.org/?url=https%3A%2F%2Fraw.githubusercontent.com%2Frfordatascience%2Ftidytuesday%2Fmaster%2Fdata%2F2022%2F2022-11-01%2Fhorror_movies.csv&title=Horror%20Movies",
+    "breakdown_url": "https://breakdown.johndimm.org/?url=https%3A%2F%2Fraw.githubusercontent.com%2Frfordatascience%2Ftidytuesday%2Fmaster%2Fdata%2F2022%2F2022-11-01%2Fhorror_movies.csv&title=Horror%20Movies&imageBaseUrl=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw500",
     "date_added": "2026-12-14"
   },
   {
@@ -75,7 +75,7 @@
     "repo_url": "https://raw.githubusercontent.com/Aranaur/aranaur.rbind.io/main/datasets/video_games_sales/vgsales.csv",
     "google_sheets_url": "",
     "filterpanel_url": "https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fraw.githubusercontent.com%2FAranaur%2Faranaur.rbind.io%2Fmain%2Fdatasets%2Fvideo_games_sales%2Fvgsales.csv",
-    "breakdown_url": "https://breakdown.johndimm.org/?url=https%3A%2F%2Fraw.githubusercontent.com%2FAranaur%2Faranaur.rbind.io%2Fmain%2Fdatasets%2Fvideo_game_sales%2Fvgsales.csv&title=Video%20Game%20Sales",
+    "breakdown_url": "https://breakdown.johndimm.org/?url=https%3A%2F%2Fraw.githubusercontent.com%2FAranaur%2Faranaur.rbind.io%2Fmain%2Fdatasets%2Fvideo_games_sales%2Fvgsales.csv&title=Video%20Game%20Sales",
     "date_added": "2026-12-14"
   },
   {
@@ -171,8 +171,8 @@
   },
   {
     "name": "Sakila",
-    "description": "Sakila sample database \u2014 DVD rental store with 1,000 films, 599 customers, and 16,044 rentals",
-    "rows": 1000,
+    "description": "Sakila sample database (DVD rentals): a normalized SQLite file, flattened to one row per payment with film, category, actors, customer, and country",
+    "rows": 16049,
     "columns": 13,
     "csv_file": "./sakila/sakila.db",
     "source_url": "https://dev.mysql.com/doc/sakila/en/",

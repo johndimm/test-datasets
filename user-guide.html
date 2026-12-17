@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>User Guide — FilterPanel &amp; Breakdown</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: #f5f5f5;
+    color: #333;
+    padding: 2rem 1rem;
+    line-height: 1.65;
+  }
+  .container { max-width: 860px; margin: 0 auto; }
+  h1 { font-size: 1.9rem; margin-bottom: 0.25rem; }
+  .subtitle { color: #666; margin-bottom: 1.5rem; }
+  .back-link { display: inline-block; margin-bottom: 1.5rem; color: #1a73e8; text-decoration: none; font-size: 0.9rem; }
+  .back-link:hover { text-decoration: underline; }
+  h2 { font-size: 1.35rem; margin-bottom: 0.9rem; color: #1a73e8; }
+  h3 { font-size: 1.05rem; margin-top: 1.4rem; margin-bottom: 0.45rem; }
+  p { margin-bottom: 0.9rem; }
+  ul, ol { margin: 0.4rem 0 1rem 1.4rem; }
+  li { margin-bottom: 0.35rem; }
+  a { color: #1a73e8; }
+  .section {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+    padding: 1.4rem 1.8rem;
+    margin-bottom: 1.4rem;
+  }
+  code { background: #f0f0f0; padding: 0.1rem 0.35rem; border-radius: 3px; font-size: 0.88em; }
+  .example {
+    background: #f8f8f8;
+    border-left: 3px solid #1a73e8;
+    padding: 0.7rem 1rem;
+    margin: 0.7rem 0 1rem;
+    border-radius: 0 4px 4px 0;
+    font-size: 0.92rem;
+  }
+  .example strong {
+    display: block; margin-bottom: 0.2rem; font-size: 0.75rem; text-transform: uppercase;
+    color: #888; letter-spacing: 0.04em;
+  }
+  table { border-collapse: collapse; width: 100%; margin: 0.6rem 0 1.1rem; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 0.45rem 0.6rem; border-bottom: 1px solid #e6e6e6; vertical-align: top; }
+  th { background: #f6f8fb; font-weight: 600; }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 0.6rem 0 1rem; }
+  .two-col > div { background: #f8f8f8; border-radius: 6px; padding: 0.75rem 1rem; }
+  .two-col h4 { font-size: 0.85rem; color: #1a73e8; margin-bottom: 0.35rem; }
+  .two-col p { font-size: 0.9rem; margin-bottom: 0; }
+  .toc { columns: 2; column-gap: 2rem; font-size: 0.95rem; margin: 0.3rem 0 0 1.2rem; }
+  .toc li { break-inside: avoid; }
+  .pipeline { display: flex; flex-wrap: wrap; align-items: stretch; gap: 0.5rem; margin: 0.8rem 0 1rem; }
+  .pipeline .step { flex: 1 1 140px; background: #eef3fc; border-radius: 6px; padding: 0.6rem 0.75rem; font-size: 0.85rem; }
+  .pipeline .step b { display: block; color: #1a73e8; font-size: 0.9rem; margin-bottom: 0.15rem; }
+  .pipeline .arrow { align-self: center; color: #999; }
+  .role { display: inline-block; padding: 0 0.4rem; border-radius: 3px; font-size: 0.8rem; font-weight: 600; }
+  .r-dim { background: #e3f1e5; color: #1f6d2c; }
+  .r-mea { background: #e6eefc; color: #1a4fa3; }
+  .r-det { background: #f3ede0; color: #7a5a14; }
+  .r-hid { background: #eee; color: #666; }
+  @media (max-width: 640px) {
+    body { padding: 1.2rem 16px; }
+    .section { padding: 1.1rem 1rem; }
+    .two-col { grid-template-columns: 1fr; }
+    .toc { columns: 1; }
+    .pipeline .arrow { display: none; }
+    table { display: block; overflow-x: auto; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<a href="index.html" class="back-link">&larr; Back to Catalog</a>
+
+<h1>User Guide</h1>
+<p class="subtitle">How FilterPanel and Breakdown read a table, decide what each column is, and turn it into something you can explore.</p>
+
+<div class="section">
+  <h2>Contents</h2>
+  <ol class="toc">
+    <li><a href="#overview">Overview</a></li>
+    <li><a href="#loading">Loading data</a></li>
+    <li><a href="#databases">Normalized databases</a></li>
+    <li><a href="#roles">Column roles</a></li>
+    <li><a href="#numbers">Numbers</a></li>
+    <li><a href="#dates">Dates</a></li>
+    <li><a href="#lists">Lists</a></li>
+    <li><a href="#text">Text, links, and identifiers</a></li>
+    <li><a href="#cleanup">Cleanup across columns</a></li>
+    <li><a href="#ranking">Ranking dimensions</a></li>
+    <li><a href="#filterpanel">Using FilterPanel</a></li>
+    <li><a href="#breakdown">Using Breakdown</a></li>
+    <li><a href="#tips">Preparing your own data</a></li>
+  </ol>
+</div>
+
+<div class="section" id="overview">
+  <h2>Overview</h2>
+  <p>Both apps explore a single flat table where <strong>each row is one thing</strong>: a medal, a movie, a payment, a cocktail. They differ in how you explore it:</p>
+  <div class="two-col">
+    <div>
+      <h4>FilterPanel</h4>
+      <p>Shows the rows themselves, as image cards or a table. Checkboxes and range sliders on the left narrow the list. Good for browsing a catalog.</p>
+    </div>
+    <div>
+      <h4>Breakdown</h4>
+      <p>Shows totals. Pick a dimension to group by, click a row to select it, and keep drilling down. Good for questions like "which genre earns most?"</p>
+    </div>
+  </div>
+  <p>Both apps prepare the data the same way, with shared code in this repo (<code>reader/index.js</code> and <code>reader/analyze.js</code>):</p>
+  <div class="pipeline">
+    <div class="step"><b>1. Load</b>CSV, TSV, or SQLite from a URL or file</div>
+    <div class="arrow">&rarr;</div>
+    <div class="step"><b>2. Flatten</b>Join a multi-table database into one fact table</div>
+    <div class="arrow">&rarr;</div>
+    <div class="step"><b>3. Analyze</b>Classify every column; clean and derive values</div>
+    <div class="arrow">&rarr;</div>
+    <div class="step"><b>4. Present</b>Checkboxes &amp; sliders, or dimensions &amp; measures</div>
+  </div>
+  <p>Everything runs in your browser. Nothing is uploaded anywhere.</p>
+</div>
+
+<div class="section" id="loading">
+  <h2>Loading data</h2>
+  <h3>Opening a dataset</h3>
+  <table>
+    <tr><th>App</th><th>URL</th></tr>
+    <tr><td>FilterPanel</td><td><code>/FetchCSV?url=&lt;data url&gt;&amp;imageBaseUrl=&lt;optional&gt;</code></td></tr>
+    <tr><td>Breakdown</td><td><code>/?url=&lt;data url&gt;&amp;title=&lt;optional&gt;&amp;imageBaseUrl=&lt;optional&gt;</code></td></tr>
+  </table>
+  <p>The data URL must be URL-encoded. <code>imageBaseUrl</code> is for files that store image paths without a host, such as TMDB's <code>/pHkKbIRoCe7z.jpg</code>; the base is put in front of each path. Breakdown also accepts files from your computer and MySQL queries on its Open page.</p>
+
+  <h3>File formats</h3>
+  <ul>
+    <li><strong>CSV and TSV.</strong> The separator is detected automatically: comma, tab (Olympics), semicolon (Zara), or pipe. The first line must be the header.</li>
+    <li><strong>SQLite</strong> (<code>.db</code>, <code>.sqlite</code>, <code>.sqlite3</code>). A single table is used as is. A database with several tables is flattened; see <a href="#databases">Normalized databases</a>.</li>
+  </ul>
+  <p>FilterPanel fetches the file directly, so the server has to allow cross-origin requests (GitHub raw files do). Breakdown fetches through its own server, so any public URL works.</p>
+
+  <h3>First clean-up</h3>
+  <ul>
+    <li>Column names become safe identifiers: anything other than letters and digits becomes <code>_</code> (<code>FIRST APPEARANCE</code> &rarr; <code>FIRST_APPEARANCE</code>). Both apps show underscores as spaces.</li>
+    <li>These values mean "missing": empty, <code>NA</code>, <code>N/A</code>, <code>NULL</code>, <code>NaN</code>, <code>None</code>, <code>undefined</code>, <code>-</code> (any case).</li>
+    <li>Rows where every value is missing are dropped.</li>
+    <li>To keep big files fast, column types are detected from up to 50,000 evenly spaced rows. The conversions are then applied to every row.</li>
+  </ul>
+</div>
+
+<div class="section" id="databases">
+  <h2>Normalized databases</h2>
+  <p>A database split into several tables (Sakila, Chinook) is joined into one wide <strong>fact table</strong> using its foreign key relations.</p>
+  <ol>
+    <li><strong>Find the fact table.</strong> For each table, follow foreign keys outward and count how many other tables it reaches. The table that reaches the most is the fact table; ties go to the table with more rows. In Sakila that is <code>payment</code>.</li>
+    <li><strong>Join outward.</strong> Starting at the fact table, every foreign key is followed with a LEFT JOIN, nearest tables first, up to four steps out: payment &rarr; customer &rarr; address &rarr; city &rarr; country.</li>
+    <li><strong>Keep paths apart.</strong> A table can be joined twice when it is reached by different routes, such as a customer's address and a staff member's address. Its columns are named after the route, with the shortest name going to the nearest one: <code>city</code> for the customer, <code>staff_city</code> for the staff member. Tables the fact table points to directly are not joined again further out, and no table is joined more than twice.</li>
+    <li><strong>Bridge tables become lists.</strong> A table that only links two others (<code>film_actor</code>, <code>film_category</code>) adds a list column to the row: <code>actor</code> = <code>PENELOPE GUINESS, NICK WAHLBERG, ...</code>. The list uses the linked table's name or title column, or first name + last name.</li>
+    <li><strong>Leave out plumbing.</strong> Primary keys (except the fact table's own) and foreign key columns are dropped, along with <code>last_update</code>, <code>password</code>, <code>username</code>, and binary blobs.</li>
+  </ol>
+  <p>If the database has no foreign keys, its largest table is used. Breakdown's Schema page shows the generated SQL.</p>
+</div>
+
+<div class="section" id="roles">
+  <h2>Column roles</h2>
+  <p>Every column gets one role:</p>
+  <table>
+    <tr><th>Role</th><th>Meaning</th><th>FilterPanel</th><th>Breakdown</th></tr>
+    <tr><td><span class="role r-dim">dimension</span></td><td>A category to select or group by</td><td>Checkbox list</td><td>Dimension on the left</td></tr>
+    <tr><td><span class="role r-mea">measure</span></td><td>A number to filter or total</td><td>Range slider</td><td>Summed or averaged column, plus a range dimension</td></tr>
+    <tr><td><span class="role r-det">detail</span></td><td>Worth reading, not for selection (titles, plots, links, exact dates)</td><td>Card caption and popup</td><td>Detail table</td></tr>
+    <tr><td><span class="role r-hid">hidden</span></td><td>Noise (ids, hashes, constant columns)</td><td>Not shown</td><td>Not loaded</td></tr>
+  </table>
+  <p>Each column is tested against these rules in order, and the first match wins:</p>
+  <ol>
+    <li>Empty, or only one distinct value &rarr; <span class="role r-hid">hidden</span> (<code>brand = Zara</code>).</li>
+    <li>Web links or image paths &rarr; <span class="role r-det">detail</span>. See <a href="#text">Text, links, and identifiers</a>.</li>
+    <li>Hashes &rarr; <span class="role r-hid">hidden</span>.</li>
+    <li>Exactly two values that are true/false, yes/no, y/n, t/f, or 0/1 &rarr; yes/no <span class="role r-dim">dimension</span>.</li>
+    <li>Numbers &rarr; identifier, year, ordered category, or <span class="role r-mea">measure</span>. See <a href="#numbers">Numbers</a>.</li>
+    <li>Dates &rarr; <span class="role r-det">detail</span> plus a year <span class="role r-dim">dimension</span>. See <a href="#dates">Dates</a>.</li>
+    <li>IMDB-style award text &rarr; four count <span class="role r-mea">measures</span>.</li>
+    <li>Lists &rarr; list <span class="role r-dim">dimension</span>. See <a href="#lists">Lists</a>.</li>
+    <li>Codes, long text, or text unique to each row &rarr; <span class="role r-hid">hidden</span> or <span class="role r-det">detail</span>.</li>
+    <li>Anything else &rarr; category <span class="role r-dim">dimension</span>.</li>
+  </ol>
+  <p>After that, several checks look across columns to remove duplicates and copies; see <a href="#cleanup">Cleanup across columns</a>.</p>
+</div>
+
+<div class="section" id="numbers">
+  <h2>Numbers</h2>
+  <h3>What counts as a number</h3>
+  <p>A value is a number after removing a leading currency sign (<code>$ € £ ₹ ¥</code>), thousands separators, a trailing <code>%</code>, a <code>/10</code>-style scale, or a short unit word. Examples: <code>$533,316,061</code>, <code>1,825,626</code>, <code>142 min</code>, <code>60 kg</code>, <code>9.3/10</code>, <code>34%</code>.</p>
+  <p>A value with a leading zero, such as <code>0171</code> or <code>01307</code>, is a code, not a number. That keeps postal codes as text.</p>
+  <p>A column is numeric when:</p>
+  <ul>
+    <li>at least 95% of its values are numbers, <strong>or</strong> at least 80% are and the rest come from no more than 10 distinct labels, which are then treated as missing (Amazon's <code>Get</code>, <code>FREE Delivery</code>); <strong>and</strong></li>
+    <li>at least 90% of the numbers share one unit. A column mixing <code>93 min</code> and <code>4 Seasons</code> (Netflix <code>duration</code>) stays text.</li>
+  </ul>
+  <p>Missing values stay missing. They are left out of averages and sums instead of counting as zero.</p>
+
+  <h3>What kind of number</h3>
+  <p>These rules are checked in order:</p>
+  <table>
+    <tr><th>Rule</th><th>Result</th><th>Examples</th></tr>
+    <tr><td>Name ends in id, key, index, rank, sku, etc. and more than 30% of values are distinct; or all values are distinct whole numbers (more than 50 of them)</td><td><span class="role r-hid">hidden</span> identifier</td><td><code>movieId</code>, <code>Rank</code>, <code>payment_id</code></td></tr>
+    <tr><td>Whole numbers between 1800 and 2100, with a name like year/decade/season or at most 150 distinct values</td><td><span class="role r-dim">dimension</span>, year</td><td><code>Year</code>, <code>release_year</code>, <code>decade</code></td></tr>
+    <tr><td>Whole numbers, name ending in key, mode, season, episode, month, day, week, type, level, round, stage, group, etc., at most 100 values</td><td><span class="role r-dim">dimension</span>, ordered</td><td>Bob Ross <code>season</code>, <code>episode</code></td></tr>
+    <tr><td>Whole numbers with at most 15 distinct values spanning at most 30</td><td><span class="role r-dim">dimension</span>, ordered. With 3 or more values and an ordinary name it is <em>also</em> a measure.</td><td>Spotify <code>key</code>, <code>num_colors</code>, FIFA <code>home_team_score</code></td></tr>
+    <tr><td>Other whole numbers with an id-like name</td><td><span class="role r-dim">dimension</span></td><td>low-count codes</td></tr>
+    <tr><td>Everything else</td><td><span class="role r-mea">measure</span></td><td><code>runtime</code>, <code>boxoffice</code>, <code>danceability</code></td></tr>
+  </table>
+
+  <h3>Sum or average</h3>
+  <p>A measure is <strong>summed</strong> when its name suggests an amount that adds up: sales, revenue, gross, budget, box office, deaths, population, votes, quantity, freight, appearances, number_of, bags, medals, goals, wins, nominations, units, sold, cases, engagement, no_of_ratings, a name ending in <code>count</code>, or exactly <code>amount</code> or <code>total</code>. Names that also say rate, avg, mean, pct, percent, or share are averaged instead.</p>
+  <p>Everything else is <strong>averaged</strong>: ratings, scores, prices, popularity, runtimes, tempo, audio features. Summing those would be meaningless, so average is the default. In Breakdown, the Schema page can change any of these choices.</p>
+
+  <h3>Ranges</h3>
+  <p>To group by a measure, Breakdown cuts it into about eight equal, round-numbered ranges. The ranges span the 2nd to 98th percentile, with an open range at each end so outliers don't squash the rest: <code>&lt; 90 min</code>, <code>90–100 min</code>, &hellip;, <code>&ge; 180 min</code>. See <a href="#breakdown">Using Breakdown</a>.</p>
+</div>
+
+<div class="section" id="dates">
+  <h2>Dates</h2>
+  <p>A column is a date when at least 90% of its values match one of these formats:</p>
+  <table>
+    <tr><th>Format</th><th>Example</th></tr>
+    <tr><td>ISO, optionally with a time</td><td><code>2024-03-15</code>, <code>2005-05-25 11:30:37</code>, <code>1998-05</code></td></tr>
+    <tr><td>US numeric</td><td><code>3/15/2024</code></td></tr>
+    <tr><td>Day month year</td><td><code>14 Oct 1994</code></td></tr>
+    <tr><td>Month day, year</td><td><code>August 14, 2020</code>, <code>April 4th, 2015</code></td></tr>
+    <tr><td>Year, month</td><td><code>1939, May</code></td></tr>
+    <tr><td>Month year</td><td><code>March 2010</code></td></tr>
+  </table>
+  <p>An exact date is too fine-grained to select by, so it is kept as <span class="role r-det">detail</span> and a <strong>year</strong> dimension is added. If the column is called <code>..._date</code>, the year column replaces that ending: <code>order_date</code> &rarr; <code>order_year</code>. Otherwise <code>_year</code> is appended: <code>released</code> &rarr; <code>released_year</code>.</p>
+  <p>If the dates span four years or less, the first date column also gets a <strong>month</strong> dimension (<code>order_month</code> = <code>1997-03</code>), because years alone would be too coarse. A derived year or month with only one value is hidden.</p>
+  <p>Titles ending in a year, like <code>Toy Story (1995)</code>, also produce a <code>year</code> dimension when at least 80% of titles have one.</p>
+</div>
+
+<div class="section" id="lists">
+  <h2>Lists</h2>
+  <p>Many columns hold several values in one cell: genres, languages, countries, cast, ingredients. Treating each combination as its own category would be useless (Movies has 471 genre combinations), so each item in the list counts on its own.</p>
+
+  <h3>How a list is recognized</h3>
+  <p>These separators are tried in order: <code>, </code> (comma space), <code>|</code>, <code>; </code>, <code>,</code>. Python-style lists (<code>['Titanium White', 'Black Gesso']</code>) are recognized when more than 90% of values are bracketed. A separator makes the column a list only if all of these hold:</p>
+  <ul>
+    <li>At least 10% of the distinct values contain it, and at least 8% of rows do. Occasional commas in labels, like <code>Korea, South</code> or <code>Team, Free System</code>, don't count.</li>
+    <li>The values aren't mostly unique labels where only some contain the separator, like titles such as <code>American President, The (1995)</code>.</li>
+    <li>The cells don't nearly always split into exactly two parts. That pattern is a name (<code>HAJOS, Alfred</code>) or a date (<code>August 14, 2020</code>), not a list.</li>
+    <li>The items are short: on average at most 4.5 words and 40 characters. Longer items mean prose.</li>
+    <li>The items recur across rows: no more than 80% of item occurrences can be distinct. Genres and actors repeat; addresses don't.</li>
+  </ul>
+  <p>Items are trimmed, de-duplicated within the cell, and stored as <code>a, b, c</code>. When more than 20% of items end in a parenthetical, it is removed so they group: <code>Mario Puzo (screenplay)</code> &rarr; <code>Mario Puzo</code>. A list whose items are mostly color codes (<code>#4E1500</code>) is kept as detail only.</p>
+
+  <h3>How a list behaves: membership</h3>
+  <p>A row belongs to <strong>every</strong> item in its list, as if the list were a set of tags. Selecting <code>Drama</code> matches every movie whose genre list contains Drama, not just those where Drama comes first. Grouping by genre counts a <code>Crime, Drama</code> movie under both Crime and Drama, so the group counts can add up to more than the number of movies.</p>
+
+  <h3>The <code>_etc</code> companion</h3>
+  <p>Every list gets a conditional companion, such as <code>genre etc</code>. It appears only after something is selected in the list, and it shows the <em>other</em> items that occur together with the selection. Choosing from it narrows with AND.</p>
+  <div class="example">
+    <strong>Example</strong>
+    Movies: select <code>genre = Drama</code> (2,738 movies). <code>genre etc</code> appears, listing Comedy 707, Romance 626, Crime 537&hellip; Select Comedy, and you have the 707 movies that are both Drama and Comedy. Then <code>language = English</code> brings up <code>language etc</code>, showing which other languages those films use.
+  </div>
+  <p>Removing the base selection also removes its <code>_etc</code> selection.</p>
+</div>
+
+<div class="section" id="text">
+  <h2>Text, links, and identifiers</h2>
+  <h3>Links and images</h3>
+  <ul>
+    <li>A column where more than 80% of values start with <code>http://</code> or <code>https://</code> is a link column. It is an <strong>image</strong> if its name mentions poster, image, img, photo, thumb, avatar, logo, icon, picture, or cover, or if more than half the values end in .jpg, .jpeg, .png, .gif, .webp, or .svg.</li>
+    <li>Relative image paths (<code>/abc.jpg</code>) count as images when <code>imageBaseUrl</code> is given or the name looks like an image column.</li>
+    <li>Images and links are <span class="role r-det">detail</span>. FilterPanel shows cards when there is an image column; Breakdown shows thumbnails and "link" in its detail tables.</li>
+  </ul>
+  <h3>Identifiers</h3>
+  <ul>
+    <li><strong>Hashes:</strong> more than 90% of values are 20 or more hex characters (Coffee <code>certification_address</code>).</li>
+    <li><strong>Codes:</strong> more than 95% of values are single tokens of 8 or more letters, digits, and <code>_-:.</code>, containing a digit, and more than 30% are distinct: <code>tt0111161</code>, <code>6f807x0ima9a1j3VPbc7VN</code>.</li>
+  </ul>
+  <p>Both are <span class="role r-hid">hidden</span>.</p>
+  <h3>Free text and titles</h3>
+  <ul>
+    <li>Average length over 80 characters (plots, descriptions, overviews) &rarr; <span class="role r-det">detail</span>.</li>
+    <li>More than 90% distinct (titles, names) &rarr; <span class="role r-det">detail</span>, or <span class="role r-hid">hidden</span> if it looks like an identifier.</li>
+    <li>Everything else is a category <span class="role r-dim">dimension</span>, however many values it has. Large ones such as <code>director</code> appear once other selections narrow them down.</li>
+  </ul>
+  <h3>Card fields</h3>
+  <p>FilterPanel cards and the detail popup use three special fields:</p>
+  <ul>
+    <li><strong>Image:</strong> the first image column.</li>
+    <li><strong>Title:</strong> a text column named exactly <code>title</code> or <code>name</code> if there is one. Otherwise, a column whose name contains title, name, or drink, then the most distinct short text column.</li>
+    <li><strong>Description:</strong> the longest text column averaging 60 or more characters, other than the title. It fills the card when an image fails to load.</li>
+  </ul>
+</div>
+
+<div class="section" id="cleanup">
+  <h2>Cleanup across columns</h2>
+  <h3>Duplicate dimensions</h3>
+  <p>Two dimensions that map one-to-one onto each other say the same thing twice: <code>Country_code</code>/<code>Country</code>, <code>tournament_id</code>/<code>tournament_name</code>, <code>home_team_code</code>/<code>home_team_name</code>. Two columns are duplicates when:</p>
+  <ul>
+    <li>their numbers of distinct values are within 5% of each other,</li>
+    <li>they are filled in about equally often (within 5 percentage points), and</li>
+    <li>pairing them adds at most 2% more combinations than the larger column has values.</li>
+  </ul>
+  <p>The more readable one is kept: names and titles beat ids and codes; emails, phones, faxes, addresses, postal codes, and hex values lose; longer text beats shorter.</p>
+  <h3>Other duplicates and copies</h3>
+  <ul>
+    <li><strong>Number codes:</strong> a whole-number column that maps one-to-one onto a category is that category's code and is hidden (Horror <code>collection</code> next to <code>collection_name</code>).</li>
+    <li><strong>Identical measures:</strong> two measures that agree on more than 99% of rows are duplicates. The one written as a plain number is kept (<code>imdbrating</code> over <code>9.3/10</code>-style <code>ratings_value</code>).</li>
+    <li><strong>One-hot columns:</strong> three or more yes/no columns named after items in a list column are copies of that list and are hidden. Bob Ross's 18 TRUE/FALSE paint columns repeat <code>colors</code>.</li>
+  </ul>
+  <h3>Pre-aggregated tables</h3>
+  <p>Some tables already include totals, with a member like <code>All</code>, <code>All ages</code>, <code>Total</code>, or <code>Overall</code> next to the real categories (US Firearm Deaths). A dimension with at most 30 values is marked as having a <strong>rollup value</strong> when one value starts with "All" or is "Total"/"Overall" and that value has at least half the rows an average value has.</p>
+  <p>Summing every row would count each death several times over. Breakdown handles this automatically. For each rollup dimension:</p>
+  <ul>
+    <li>If you selected a value, that value is used.</li>
+    <li>If the report is grouped by it, every value <em>except</em> the rollup is shown.</li>
+    <li>Otherwise only the rollup row is used.</li>
+  </ul>
+  <p>So grouping by intent shows Suicide, Homicide, and so on, each counted once, with sex, age, and race fixed at "All". FilterPanel shows the raw rows, rollup rows included.</p>
+</div>
+
+<div class="section" id="ranking">
+  <h2>Ranking dimensions</h2>
+  <p>Dimensions are listed best first, and Breakdown opens on the best one. The rank comes from the number of distinct values: a few dozen is ideal.</p>
+  <table>
+    <tr><th>Distinct values</th><th>Base score</th></tr>
+    <tr><td>2</td><td>0.35</td></tr>
+    <tr><td>3–4</td><td>0.7</td></tr>
+    <tr><td>5–60</td><td>1.0</td></tr>
+    <tr><td>61–200</td><td>0.8</td></tr>
+    <tr><td>201–1000</td><td>0.5</td></tr>
+    <tr><td>over 1000</td><td>0.25</td></tr>
+  </table>
+  <p>The base score is then adjusted:</p>
+  <ul>
+    <li>&times;1.25 for a list. Lists are usually the most interesting way into a catalog.</li>
+    <li>&times;0.85 for a year, &times;0.7 for other ordered numbers, &times;0.6 for yes/no, &times;0.6 for a derived month, &times;0.5 for a range, &times;0.6 for an id-like name.</li>
+    <li>&times; the square root of the fill rate, so a column that is mostly empty sinks.</li>
+    <li>A small bonus for coming earlier in the file (0.4% per column, up to 60 columns). Whoever made the file usually put the important columns first.</li>
+  </ul>
+</div>
+
+<div class="section" id="filterpanel">
+  <h2>Using FilterPanel</h2>
+  <h3>Checkbox facets</h3>
+  <ul>
+    <li>One facet per dimension, in rank order. Each value shows how many rows have it, given all the <em>other</em> selections.</li>
+    <li>Check several boxes to match any of them (OR). Click a value's name instead of its box to select only that value.</li>
+    <li>Values are listed by frequency. Years and months are listed newest first, and ordered numbers in numeric order.</li>
+    <li>The first 11 values show, with "more" to expand.</li>
+    <li>A facet with only one value left is hidden; it has nothing to choose between.</li>
+    <li>A facet with more than 150 values shows only its 11 most frequent values ("top 11 of 3398") if it is a list or has at most 1,000 values. Otherwise it stays hidden until other selections bring it under 150. Directors, actors, and ingredients show their top values; Olympic athlete names wait.</li>
+  </ul>
+  <h3>List facets and <code>etc</code></h3>
+  <p>A list facet counts each item, and checking an item matches any row containing it. Once something is checked, the <code>etc</code> facet appears below it. Checking there requires <em>all</em> checked items (AND), so Drama + <code>genre etc</code> Comedy means Drama-and-Comedy. Clearing the base facet hides and clears the <code>etc</code> facet.</p>
+  <h3>Range sliders</h3>
+  <ul>
+    <li>Each measure gets a slider with two handles. The positions follow the data's percentiles, not equal steps, so a skewed column like box office is as easy to use as an even one: the middle of the slider is the median.</li>
+    <li>While you drag, only the numbers under the slider move. The list updates when you let go. With the keyboard, use the arrow keys on a focused handle; the list updates when you release the key.</li>
+    <li>Values that differ from the full range are shown in blue. "reset" restores the full range.</li>
+    <li>At full range, rows without a value are included. Once you narrow the range, they are excluded.</li>
+  </ul>
+  <h3>Search</h3>
+  <p>Search matches case-insensitively against the text, category, and list columns. Clicking a value in the detail popup searches for it.</p>
+  <h3>Results</h3>
+  <ul>
+    <li>A count at the top shows how many rows match out of the total.</li>
+    <li>With an image column, results are <strong>cards</strong> with the title underneath. Without one, they form a <strong>table</strong> of up to 14 columns: the title, then the top dimensions, then the measures.</li>
+    <li>Scroll for more. Click a card or row to see every non-hidden field.</li>
+  </ul>
+</div>
+
+<div class="section" id="breakdown">
+  <h2>Using Breakdown</h2>
+  <h3>The dimension panel</h3>
+  <ul>
+    <li>Dimensions are listed in rank order. The number beside each is how many distinct values it has within the current selection.</li>
+    <li>Click a dimension's name to group the report by it.</li>
+    <li>A dimension is hidden when it has only one value in the current selection, or more than 500 values. Large ones such as <code>director</code>, <code>actors</code>, or <code>Athlete</code> appear once your selections narrow them. A dimension you have selected always stays visible so you can remove it.</li>
+    <li>A list's <code>_etc</code> companion appears right after the list, once the list has a selection.</li>
+  </ul>
+  <h3>Drilling down</h3>
+  <ul>
+    <li>Click a row in the report to select that value. The selection appears under the dimension; click it to remove it.</li>
+    <li>If you selected a value of the dimension you were grouping by, Breakdown moves on automatically. For a list it goes to its <code>_etc</code> companion if that has more than one value; otherwise to the best-ranked dimension that still has between 2 and 500 values.</li>
+    <li>The ◀ ▶ arrows next to your most recent selection step through that dimension's values in report order.</li>
+  </ul>
+  <h3>The report</h3>
+  <ul>
+    <li>One row per value, with a <strong>count</strong> column and one column per measure. Averaged measures are marked "avg"; measures with a unit show it (<code>runtime (min)</code>).</li>
+    <li>Ordered dimensions (years, months, ranges, ordered numbers) are sorted by value. Others are sorted by count, largest first. Click any column heading to sort by it.</li>
+    <li>Blank values are shown as "(blank)" and always sorted last.</li>
+    <li>The bar shows the bar measure (count by default; changeable on the Schema page).</li>
+    <li><strong>Totals</strong> are computed over the whole selection. Averages are true averages over the rows, not an average of the group averages.</li>
+    <li>Click a count to see the rows behind it.</li>
+  </ul>
+  <h3>Range dimensions</h3>
+  <p>Each measure with at least 15 distinct values gets a <code>_range</code> dimension, such as <code>runtime range (min)</code> or <code>boxoffice range</code>. Ranges are made for the first six measures in the file. They rank low, so they sit near the bottom of the panel, but they let you ask "how do long movies rate?"</p>
+  <h3>Show Detail, Search, and Schema</h3>
+  <ul>
+    <li><strong>Show Detail</strong> lists the rows in the selection with all their columns. Sort by any column, load more, or download as a tab-separated file.</li>
+    <li><strong>Search</strong> finds rows where any text column contains your words, and works together with your selections.</li>
+    <li><strong>Schema</strong> lists every column with its role, distinct-value count, and examples. You can change roles and sum/average, reorder dimensions, and choose the bar measure. It also lists every transformation that was applied and shows the join SQL for a database.</li>
+  </ul>
+</div>
+
+<div class="section" id="tips">
+  <h2>Preparing your own data</h2>
+  <ul>
+    <li><strong>One row per thing.</strong> If a row is "movie &times; actor", the movie's box office is repeated per actor and sums overcount. Put the actors in one list cell instead.</li>
+    <li><strong>Use <code>, </code> between list items</strong> and keep items short and consistent (<code>USA</code>, not <code>United States</code> in some rows).</li>
+    <li><strong>Leave numbers numeric.</strong> <code>$1,000</code> and <code>142 min</code> are fine; <code>about 140</code> is not.</li>
+    <li><strong>Avoid pre-computed totals</strong> unless they use an "All"/"Total" value, which Breakdown understands.</li>
+    <li><strong>Name amounts clearly</strong> (<code>sales</code>, <code>revenue</code>, <code>votes</code>) so they are summed; anything else is averaged.</li>
+    <li><strong>Give images full URLs</strong>, or pass <code>imageBaseUrl</code>.</li>
+    <li><strong>For databases, declare foreign keys.</strong> They are how the fact table is found and joined.</li>
+  </ul>
+</div>
+
+</div>
+</body>
+</html>
