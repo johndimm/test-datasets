@@ -9,6 +9,39 @@ Related documents:
 
 ---
 
+## 2026-12-17: Summary tables and server-side SQL
+
+Repos: `test-datasets` and `breakdown`, branch `summary-tables`. `filterpanel-csv`, branch `fix-stale-build-cache`.
+
+### Goal
+
+When the fact table is large, a summary table (GROUP BY all dimensions, all measures) drives Breakdown, and the fact table is used only for detail. It is only for large tables, and it is built with SQL alone. For MySQL and Postgres nothing is copied into SQLite, and the user gets the SQL to run the build. This returns to the design of `db/stored_procedures.sql`.
+
+### Decisions
+
+- **All dimensions rarely compress.** Babynames: 1,924,665 rows make 1,924,644 groups. Without `name`, at most 3,536. So dimensions are left out to fit 50,000 rows.
+- **Which to leave out.** Rank order alone dropped 21 of 30 Hotels dimensions. Fewest values first dropped `carrier` and `dest` from Flights. The rule is the top three, then fewest values first.
+- **Store SUM and COUNT, not AVG.** The row count is `SUM(__rows)`. The old procedures ran `count(*)` on the summary, which undercounts whenever rows collapse.
+- **SQLite search** summarizes the matching fact rows once per search, because it covers columns that are not in the summary. Server search covers only dimensions, to avoid scanning the fact table.
+- **Rounding.** Aggregates from a SQLite summary keep 15 significant digits. Adding partial sums otherwise changes rounding and breaks ties.
+- **Local runs only.** `/api/sql` connects to any host it is given, so it is off unless started by `npm run dev`, which listens on 127.0.0.1 only. `/api/mysql-query`, which it replaces, was open on the public site.
+- **The user runs the build.** Breakdown's queries run in read-only transactions. These block writes to tables but not functions like `lo_export` called as a superuser, so a SELECT-only user is recommended.
+
+### Fixed along the way
+
+- **FilterPanel production: "loadOverrides is not a function".** Webpack's cache, which Vercel restores, trusts `node_modules` by package version, and `dataset-reader` is always 1.0.0. A reader change was built against the old module. Both apps' build scripts now clear `.next/cache/webpack`.
+- **Layout.** `8fb13f3` accidentally deleted the `@media (max-width: 700px)` line, putting dimensions on top at every width. That is now the intended default, with a left-panel setting on the Open page.
+- **Catalog.** Each app has one button, with its grade in it.
+
+### Still open
+
+- Server suggestions come from the first 100,000 rows, which misleads on sorted tables.
+- No TLS option for database connections, which many hosted databases require.
+- A column named `g` breaks blanks-last sorting in SQLite, because it collides with the query's alias.
+- Building the SQLite summary adds 5 to 8 seconds to loading the large test files.
+
+---
+
 ## 2026-12-17: One Open page for both apps
 
 ### Goal
