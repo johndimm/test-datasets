@@ -9,6 +9,15 @@ Related documents:
 
 ---
 
+## 2026-12-18: One Open link, with the way back to the catalog
+
+- **One link.** FilterPanel had two Open links. The one in the left panel reloaded `/` and lost the dataset and schema. It is now the only one and opens the Open page in place, like Breakdown's.
+- **Back to the catalog.** The link is at the top of the Open page, so the explore views don't need a second link. It replaces "About these datasets" and uses the same tab. This reverses the earlier "No link back to the catalog" decision. The Datasette plugin hides the sources, and this link with them.
+- **Same dataset again.** Picking the dataset already loaded in FilterPanel reloads it. Before, it stayed on the Open page.
+- **Still open.** FilterPanel clears filters on Open → Explore. Breakdown ignores an Open click made just after a dataset appears. Breakdown's Open page is 1049px wide on a 390px screen. The catalog link and app buttons point at production when run locally.
+
+---
+
 ## 2026-12-17: Summary tables and server-side SQL
 
 Repos: `test-datasets` and `breakdown`, branch `summary-tables`. `filterpanel-csv`, branch `fix-stale-build-cache`.
