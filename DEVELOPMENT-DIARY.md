@@ -9,6 +9,37 @@ Related documents:
 
 ---
 
+## 2026-12-17: One Open page for both apps
+
+### Goal
+
+FilterPanel and Breakdown each had their own open dialog, and only Breakdown had a Schema page. The data loading and analysis underneath were already shared, so the page in front of them should be too. The page should show the analysis and the schema, and let you edit the schema.
+
+Repos: `test-datasets`, `breakdown`, `filterpanel-csv`. Branch `unified-open-page` in all three.
+
+### One schema for two apps
+
+The question was how to edit one schema when the apps use columns differently. The answer is that they already share one: every column has a role from the shared analysis. FilterPanel's "filters" (the left panel) are the dimensions (checkboxes) plus the measures (range sliders). Breakdown groups by the dimensions and totals or averages the measures. So the Open page edits roles. Two read-only columns show what each role means in each app, and the column for the current app is highlighted. The "dimension + measure" role (small integer scales) was already in the analysis as `alsoMeasure`. It is now a role you can choose.
+
+### What was built
+
+- **`analyzeDataset(rows, { overrides })`** in `reader/analyze.js`. Overrides are `{ columns: { name: { role, agg } }, order: [dimensions], card: { image, title, description } }`. They are applied after all the automatic passes and win over them. When a column becomes a measure, its values are parsed as numbers and it gets bins. When it becomes a dimension, its values become text. Changed columns keep the automatic choice in `c.auto`, and a "Changed by you" note is added to the transforms.
+- **`reader/open-page.js`**: the `OpenPage` React component. It is written with `React.createElement` (no JSX) so FilterPanel's Next 12 can import it from `node_modules` without a transpile step. React is a peer dependency. Its styles are injected and prefixed `dsr-`.
+  - Sources: the catalog (fetched at run time from `datasets.json` on GitHub, so it stays current without reinstalling the package), a URL, and a local file. Apps can add more sources (Breakdown's MySQL form) and settings (Breakdown's bar measure, CSV download of a joined SQLite view).
+  - Analysis: row and column counts, source URL, the SQL for a flattened SQLite database, and the transform list.
+  - Schema: the role and aggregate selects, dimension order arrows, card fields, Apply and explore, Undo changes, and Reset to automatic.
+- **`readFile(file)`, `loadOverrides(key)`, `saveOverrides(key, overrides)`** in `reader/index.js`. Overrides are saved in localStorage per dataset URL (or `file:<name>`).
+- **FilterPanel.** `/` is now the Open page. The material that used to be on the front page (examples, sample records, the ecommerce essay, GitHub links, data hosting tips) moved to `/guide`, which is linked from the Open page and the About page. The explore view has an Open link and shows the dataset name. Local SQLite files now work in FilterPanel too.
+- **Breakdown.** The import screen and `SchemaReview` are replaced by the Open page. The Schema link is gone. The bar-measure setting is on the Open page. The dimension order from the Open page is respected, with range dimensions last. Dead code was removed: `saveSettings`, `getSampleValues`, `convertToMeasure`, and others, plus the unused CSS. In the Datasette embed (`hideImport`), the Open link still appears but shows only the schema.
+
+### Still open
+
+- Overrides live in each app's localStorage, because the apps run on different sites. Sharing them, and sharing the loaded data, is the next step (see the IndexedDB / pinning prompt).
+- After merging `test-datasets`, run `npm update dataset-reader` in both apps so their lock files pick up the new commit.
+- FilterPanel's Next 12 does not run on Node 25 (`SlowBuffer` was removed). For local testing it was started with a one-line shim (`require('buffer').SlowBuffer = Buffer`). Vercel builds use Node 22 (`engines`), so deploys are not affected.
+
+---
+
 ## 2026-12-16: Shared column analysis
 
 ### Goal

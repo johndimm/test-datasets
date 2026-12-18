@@ -6,10 +6,19 @@
   "type": "module",
   "files": [
     "reader/index.js",
-    "reader/analyze.js"
+    "reader/analyze.js",
+    "reader/open-page.js"
   ],
   "dependencies": {
     "papaparse": "^5.4.1",
     "sql.js": "^1.11.0"
+  },
+  "peerDependencies": {
+    "react": ">=17"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
   }
 }
