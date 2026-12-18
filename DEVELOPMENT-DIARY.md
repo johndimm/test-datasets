@@ -9,6 +9,18 @@ Related documents:
 
 ---
 
+## 2026-12-18: data.world is gone; Source links corrected
+
+- **Why.** data.world retired its open data community on 2026-07-13 and says it is deleting the data. Its pages now redirect to a goodbye page.
+- **Movies** loads from `csv/IMDBdata_MainData_poster_refresh.csv` here, byte-identical to the data.world file. The original page has no working copy, the Internet Archive included, so there is no Source link.
+- **Olympics** is `olympics-kaggle/olympics_1896_2014.csv`: the Guardian's `summer.csv` and `winter.csv` from Kaggle (CC BY-SA 4.0), concatenated, with a Season column. Same medals as the old file, but countries are codes only.
+- **A Source link points at the data we serve**, not just its topic. Fixed for Video Game Sales, MovieLens, Firearm Deaths, Sakila, Cocktails and Zara.
+- **FilterPanel** moves to `/` when a file is opened over a URL dataset, so the address doesn't name the old dataset and the file doesn't inherit its `imageBaseUrl`.
+- **Workflow.** Commits go straight to `main` (`master` in the app repos). No branches or PRs, since there is one developer.
+- **Still open.** Wrong stats: Amazon (551,585 rows, 10 columns), Chinook (the CSV has 1,000 rows, 43 columns), FIFA (37 columns), Bob Ross (27 columns), Firearms (9,100 rows, and national only despite its name). Breakdown keeps the old URL and `imageBaseUrl` when a file is opened.
+
+---
+
 ## 2026-12-18: One Open link, with the way back to the catalog
 
 - **One link.** FilterPanel had two Open links. The one in the left panel reloaded `/` and lost the dataset and schema. It is now the only one and opens the Open page in place, like Breakdown's.

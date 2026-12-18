@@ -2,9 +2,10 @@
 
 ## Olympics
 Olympic medals from 1896 to 2014 by sport, country, athlete, and event
-File: ./csv/olympic_medals_fact.csv
-FilterPanel: https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fquery.data.world%2Fs%2F45jwacgkggx55n2p3yox4qyiug7n6l
-Breakdown: https://breakdown.johndimm.org/?url=https%3A%2F%2Fquery.data.world%2Fs%2F45jwacgkggx55n2p3yox4qyiug7n6l&title=Olympics
+File: ./olympics-kaggle/olympics_1896_2014.csv
+Source: https://www.kaggle.com/datasets/the-guardian/olympic-games/data (CC BY-SA 4.0; summer.csv and winter.csv combined, with a Season column)
+FilterPanel: https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjohndimm%2Ftest-datasets%2Fmain%2Folympics-kaggle%2Folympics_1896_2014.csv&title=Olympics
+Breakdown: https://breakdown.johndimm.org/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjohndimm%2Ftest-datasets%2Fmain%2Folympics-kaggle%2Folympics_1896_2014.csv&title=Olympics
 
 **FilterPanel Notes:**
 Athlete names are split
@@ -17,8 +18,8 @@ Athlete names are split
 ## Movies
 IMDB top 250 and 5000+ movies with ratings, genres, directors, awards, and box office data
 File: ./csv/IMDBdata_MainData_poster_refresh.csv
-FilterPanel: https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fquery.data.world%2Fs%2Flt76nsufm5v76w2au4mmkksoh6wu6a
-Breakdown: https://breakdown.johndimm.org/?url=https%3A%2F%2Fquery.data.world%2Fs%2Flt76nsufm5v76w2au4mmkksoh6wu6a&title=Movies
+FilterPanel: https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjohndimm%2Ftest-datasets%2Fmain%2Fcsv%2FIMDBdata_MainData_poster_refresh.csv&title=Movies
+Breakdown: https://breakdown.johndimm.org/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjohndimm%2Ftest-datasets%2Fmain%2Fcsv%2FIMDBdata_MainData_poster_refresh.csv&title=Movies
 
 **FilterPanel Notes:**
 genre is split but genre_etc does not appear after a genre selection.  Same for language and actors and country.
