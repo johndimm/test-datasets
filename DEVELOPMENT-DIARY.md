@@ -34,9 +34,12 @@ The question was how to edit one schema when the apps use columns differently. T
 
 ### Still open
 
-- Overrides live in each app's localStorage, because the apps run on different sites. Sharing them, and sharing the loaded data, is the next step (see the IndexedDB / pinning prompt).
-- After merging `test-datasets`, run `npm update dataset-reader` in both apps so their lock files pick up the new commit.
-- FilterPanel's Next 12 does not run on Node 25 (`SlowBuffer` was removed). For local testing it was started with a one-line shim (`require('buffer').SlowBuffer = Buffer`). Vercel builds use Node 22 (`engines`), so deploys are not affected.
+- Overrides live in each app's localStorage, because the apps run on different sites. Sharing them between the apps was considered and dropped: it is not needed.
+
+### Deployment
+
+- Both apps' lock files point at test-datasets `73cee77`, the merge of this work. All three PRs are merged and deployed on Vercel.
+- FilterPanel's Next 12 does not start on Node 25, which removed `buffer.SlowBuffer`. `scripts/node-compat.cjs` restores it as an alias, and the `dev`, `build`, and `start` scripts load it. On Node 22 (Vercel, `engines`) it does nothing. Moving to Next 13 or later would remove the need for it, but that also means moving to React 18.
 
 ---
 
