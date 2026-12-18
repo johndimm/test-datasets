@@ -131,53 +131,55 @@ function Sources({ app, onOpenUrl, onOpenFile, extraSources, current }) {
   }, []);
   const shown = (catalog || []).filter((d) => !filter || (d.name + " " + d.description).toLowerCase().includes(filter.toLowerCase()));
 
-  return h("div", { className: "dsr-sources" },
-    h("div", { className: "dsr-card dsr-catalog" },
-      h("h3", null, "Test datasets"),
-      h("input", { type: "search", placeholder: "Search the catalog", value: filter, onChange: (e) => setFilter(e.target.value) }),
-      h("div", { className: "dsr-catalog-list" },
-        catalog == null ? h("div", { className: "dsr-small dsr-pad" }, "Loading the catalog…") : null,
-        catalog && !catalog.length ? h("div", { className: "dsr-small dsr-pad" }, "Could not load the catalog.") : null,
-        shown.map((d) =>
-          h("a", {
-            key: d.name,
-            href: "#",
-            className: "dsr-catalog-item" + (current && current.url === d.url ? " dsr-current" : ""),
-            title: d.description,
-            onClick: (e) => { e.preventDefault(); onOpenUrl(d.url, d.name, d.imageBaseUrl); },
-          },
-            h("span", { className: "dsr-catalog-name" }, d.name),
-            d.rows ? h("span", { className: "dsr-catalog-rows" }, Number(d.rows).toLocaleString()) : null,
+  return h(React.Fragment, null,
+    h("a", { className: "dsr-back", href: CATALOG_URL }, "← Back to the Test Datasets catalog"),
+    h("div", { className: "dsr-sources" },
+      h("div", { className: "dsr-card dsr-catalog" },
+        h("h3", null, "Test datasets"),
+        h("input", { type: "search", placeholder: "Search the catalog", value: filter, onChange: (e) => setFilter(e.target.value) }),
+        h("div", { className: "dsr-catalog-list" },
+          catalog == null ? h("div", { className: "dsr-small dsr-pad" }, "Loading the catalog…") : null,
+          catalog && !catalog.length ? h("div", { className: "dsr-small dsr-pad" }, "Could not load the catalog.") : null,
+          shown.map((d) =>
+            h("a", {
+              key: d.name,
+              href: "#",
+              className: "dsr-catalog-item" + (current && current.url === d.url ? " dsr-current" : ""),
+              title: d.description,
+              onClick: (e) => { e.preventDefault(); onOpenUrl(d.url, d.name, d.imageBaseUrl); },
+            },
+              h("span", { className: "dsr-catalog-name" }, d.name),
+              d.rows ? h("span", { className: "dsr-catalog-rows" }, Number(d.rows).toLocaleString()) : null,
+            )
           )
-        )
-      ),
-      h("a", { className: "dsr-small", href: CATALOG_URL, target: "_blank", rel: "noopener noreferrer" }, "About these datasets ↗"),
-    ),
-    h("div", { className: "dsr-col" },
-      h("div", { className: "dsr-card" },
-        h("h3", null, "From a URL"),
-        h("p", { className: "dsr-small" }, "A CSV, TSV, or SQLite file."),
-        h("form", {
-          className: "dsr-row",
-          onSubmit: (e) => { e.preventDefault(); if (url.trim()) onOpenUrl(url.trim()); },
-        },
-          h("input", { type: "text", placeholder: "https://…/data.csv", value: url, onChange: (e) => setUrl(e.target.value) }),
-          h("button", { type: "submit", className: "dsr-btn" }, "Open"),
         ),
       ),
-      h("div", { className: "dsr-card" },
-        h("h3", null, "From your computer"),
-        h("p", { className: "dsr-small" }, "Read in the browser. Nothing is uploaded."),
-        h("label", { className: "dsr-btn dsr-file" },
-          "Choose file",
-          h("input", {
-            type: "file",
-            accept: ".csv,.tsv,.tab,.txt,.db,.sqlite,.sqlite3",
-            onChange: (e) => { const f = e.target.files && e.target.files[0]; if (f) onOpenFile(f); e.target.value = ""; },
-          }),
+      h("div", { className: "dsr-col" },
+        h("div", { className: "dsr-card" },
+          h("h3", null, "From a URL"),
+          h("p", { className: "dsr-small" }, "A CSV, TSV, or SQLite file."),
+          h("form", {
+            className: "dsr-row",
+            onSubmit: (e) => { e.preventDefault(); if (url.trim()) onOpenUrl(url.trim()); },
+          },
+            h("input", { type: "text", placeholder: "https://…/data.csv", value: url, onChange: (e) => setUrl(e.target.value) }),
+            h("button", { type: "submit", className: "dsr-btn" }, "Open"),
+          ),
         ),
+        h("div", { className: "dsr-card" },
+          h("h3", null, "From your computer"),
+          h("p", { className: "dsr-small" }, "Read in the browser. Nothing is uploaded."),
+          h("label", { className: "dsr-btn dsr-file" },
+            "Choose file",
+            h("input", {
+              type: "file",
+              accept: ".csv,.tsv,.tab,.txt,.db,.sqlite,.sqlite3",
+              onChange: (e) => { const f = e.target.files && e.target.files[0]; if (f) onOpenFile(f); e.target.value = ""; },
+            }),
+          ),
+        ),
+        extraSources || null,
       ),
-      extraSources || null,
     ),
   );
 }
@@ -409,6 +411,7 @@ const CSS = `
 .dsr-open h3 { font-size: 15px; margin: 0 0 8px; }
 .dsr-open a { color: #2244aa; }
 .dsr-small { font-size: 12px; color: #666; margin: 2px 0; }
+.dsr-back { display: inline-block; margin-bottom: 14px; font-size: 14px; }
 .dsr-sources { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; }
 @media (max-width: 720px) { .dsr-sources { grid-template-columns: minmax(0, 1fr); } }
 .dsr-col { display: flex; flex-direction: column; gap: 14px; }
