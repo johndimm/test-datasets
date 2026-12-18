@@ -10,7 +10,10 @@
     "google_sheets_url": "https://docs.google.com/spreadsheets/d/1_aTOkjLMDw6Mjyxf3JvmwHnwj3P85CIcE-WfwHpB0Yk/edit?usp=sharing",
     "filterpanel_url": "https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fquery.data.world%2Fs%2F45jwacgkggx55n2p3yox4qyiug7n6l",
     "breakdown_url": "https://breakdown.johndimm.org/?url=https%3A%2F%2Fquery.data.world%2Fs%2F45jwacgkggx55n2p3yox4qyiug7n6l&title=Olympics",
-    "date_added": "2026-12-14"
+    "date_added": "2026-12-14",
+    "grade_fp": "A",
+    "grade_bd": "A",
+    "grade_note": "Clean dimensions; athlete names fixed"
   },
   {
     "name": "Movies",
@@ -23,11 +26,14 @@
     "google_sheets_url": "",
     "filterpanel_url": "https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fquery.data.world%2Fs%2Flt76nsufm5v76w2au4mmkksoh6wu6a",
     "breakdown_url": "https://breakdown.johndimm.org/?url=https%3A%2F%2Fquery.data.world%2Fs%2Flt76nsufm5v76w2au4mmkksoh6wu6a&title=Movies",
-    "date_added": "2026-12-14"
+    "date_added": "2026-12-14",
+    "grade_fp": "A",
+    "grade_bd": "A-",
+    "grade_note": "Lists, sliders, years, awards all parsed"
   },
   {
     "name": "Amazon Products",
-    "description": "Amazon product listings across 113 categories \u2014 name, category, image, ratings, and prices",
+    "description": "Amazon product listings across 113 categories — name, category, image, ratings, and prices",
     "rows": 851498,
     "columns": 9,
     "csv_file": "",
@@ -37,7 +43,10 @@
     "filterpanel_url": "",
     "breakdown_url": "",
     "browse_url": "./amazon/",
-    "date_added": "2026-12-14"
+    "date_added": "2026-12-14",
+    "grade_fp": "B-",
+    "grade_bd": "D",
+    "grade_note": "Per-category files have no real dimensions; images may be blocked"
   },
   {
     "name": "Spotify Songs",
@@ -50,7 +59,10 @@
     "google_sheets_url": "",
     "filterpanel_url": "https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fraw.githubusercontent.com%2Frfordatascience%2Ftidytuesday%2Fmaster%2Fdata%2F2020%2F2020-01-21%2Fspotify_songs.csv",
     "breakdown_url": "https://breakdown.johndimm.org/?url=https%3A%2F%2Fraw.githubusercontent.com%2Frfordatascience%2Ftidytuesday%2Fmaster%2Fdata%2F2020%2F2020-01-21%2Fspotify_songs.csv&title=Spotify%20Songs",
-    "date_added": "2026-12-14"
+    "date_added": "2026-12-14",
+    "grade_fp": "A-",
+    "grade_bd": "B+",
+    "grade_note": "Many averaged measures make Breakdown wide"
   },
   {
     "name": "Horror Movies",
@@ -63,7 +75,10 @@
     "google_sheets_url": "",
     "filterpanel_url": "https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fraw.githubusercontent.com%2Frfordatascience%2Ftidytuesday%2Fmaster%2Fdata%2F2022%2F2022-11-01%2Fhorror_movies.csv&imageBaseUrl=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw500",
     "breakdown_url": "https://breakdown.johndimm.org/?url=https%3A%2F%2Fraw.githubusercontent.com%2Frfordatascience%2Ftidytuesday%2Fmaster%2Fdata%2F2022%2F2022-11-01%2Fhorror_movies.csv&title=Horror%20Movies&imageBaseUrl=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Fw500",
-    "date_added": "2026-12-14"
+    "date_added": "2026-12-14",
+    "grade_fp": "A",
+    "grade_bd": "A-",
+    "grade_note": "Posters, genre list, language, year"
   },
   {
     "name": "Video Game Sales",
@@ -76,11 +91,14 @@
     "google_sheets_url": "",
     "filterpanel_url": "https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fraw.githubusercontent.com%2FAranaur%2Faranaur.rbind.io%2Fmain%2Fdatasets%2Fvideo_games_sales%2Fvgsales.csv",
     "breakdown_url": "https://breakdown.johndimm.org/?url=https%3A%2F%2Fraw.githubusercontent.com%2FAranaur%2Faranaur.rbind.io%2Fmain%2Fdatasets%2Fvideo_games_sales%2Fvgsales.csv&title=Video%20Game%20Sales",
-    "date_added": "2026-12-14"
+    "date_added": "2026-12-14",
+    "grade_fp": "A-",
+    "grade_bd": "A",
+    "grade_note": "Platform → Genre → Year with summed sales"
   },
   {
     "name": "MovieLens",
-    "description": "MovieLens 10K dataset \u2014 10,329 movies with genres and 105,339 user ratings",
+    "description": "MovieLens 10K dataset — 10,329 movies with genres and 105,339 user ratings",
     "rows": 10329,
     "columns": 3,
     "csv_file": "./movielens/movies.csv",
@@ -89,11 +107,14 @@
     "google_sheets_url": "",
     "filterpanel_url": "https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjohndimm%2Ftest-datasets%2Fmain%2Fmovielens%2Fmovies.csv",
     "breakdown_url": "https://breakdown.johndimm.org/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjohndimm%2Ftest-datasets%2Fmain%2Fmovielens%2Fmovies.csv&title=MovieLens",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-15",
+    "grade_fp": "C+",
+    "grade_bd": "C",
+    "grade_note": "Only genres and year"
   },
   {
     "name": "US Firearm Deaths by State & Intent (CDC)",
-    "description": "CDC firearm mortality data \u2014 deaths by intent, demographics, and state-level rates (2001\u20132024)",
+    "description": "CDC firearm mortality data — deaths by intent, demographics, and state-level rates (2001–2024)",
     "rows": 9101,
     "columns": 14,
     "csv_file": "./firearms/firearm_deaths_by_intent.csv",
@@ -102,7 +123,10 @@
     "google_sheets_url": "",
     "filterpanel_url": "https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjohndimm%2Ftest-datasets%2Fmain%2Ffirearms%2Ffirearm_deaths_by_intent.csv",
     "breakdown_url": "https://breakdown.johndimm.org/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjohndimm%2Ftest-datasets%2Fmain%2Ffirearms%2Ffirearm_deaths_by_intent.csv&title=US%20Firearm%20Deaths%20by%20Intent",
-    "date_added": "2026-12-14"
+    "date_added": "2026-12-14",
+    "grade_fp": "C",
+    "grade_bd": "B",
+    "grade_note": "Pre-aggregated cube; FilterPanel shows the All rows"
   },
   {
     "name": "Netflix Titles",
@@ -115,7 +139,10 @@
     "google_sheets_url": "",
     "filterpanel_url": "https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fraw.githubusercontent.com%2Frfordatascience%2Ftidytuesday%2Fmaster%2Fdata%2F2021%2F2021-04-20%2Fnetflix_titles.csv",
     "breakdown_url": "https://breakdown.johndimm.org/?url=https%3A%2F%2Fraw.githubusercontent.com%2Frfordatascience%2Ftidytuesday%2Fmaster%2Fdata%2F2021%2F2021-04-20%2Fnetflix_titles.csv&title=Netflix%20Titles",
-    "date_added": "2026-12-14"
+    "date_added": "2026-12-14",
+    "grade_fp": "A-",
+    "grade_bd": "B+",
+    "grade_note": "Good lists; duration stays a category"
   },
   {
     "name": "DC Comics Characters",
@@ -128,11 +155,14 @@
     "google_sheets_url": "",
     "filterpanel_url": "https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fraw.githubusercontent.com%2Ffivethirtyeight%2Fdata%2Fmaster%2Fcomic-characters%2Fdc-wikia-data.csv",
     "breakdown_url": "https://breakdown.johndimm.org/?url=https%3A%2F%2Fraw.githubusercontent.com%2Ffivethirtyeight%2Fdata%2Fmaster%2Fcomic-characters%2Fdc-wikia-data.csv&title=DC%20Comics%20Characters",
-    "date_added": "2026-12-14"
+    "date_added": "2026-12-14",
+    "grade_fp": "B+",
+    "grade_bd": "A-",
+    "grade_note": "Solid categorical columns"
   },
   {
     "name": "Chinook",
-    "description": "Chinook sample database \u2014 music store with albums, artists, tracks, invoices, and customers",
+    "description": "Chinook sample database — music store with albums, artists, tracks, invoices, and customers",
     "rows": 3503,
     "columns": 9,
     "csv_file": "./chinook/chinook.csv",
@@ -141,7 +171,10 @@
     "google_sheets_url": "",
     "filterpanel_url": "https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjohndimm%2Ftest-datasets%2Fmain%2Fchinook%2Fchinook.csv",
     "breakdown_url": "https://breakdown.johndimm.org/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjohndimm%2Ftest-datasets%2Fmain%2Fchinook%2Fchinook.csv&title=Chinook",
-    "date_added": "2026-12-14"
+    "date_added": "2026-12-14",
+    "grade_fp": "B",
+    "grade_bd": "C+",
+    "grade_note": "Invoice total repeats per line, so sums overcount"
   },
   {
     "name": "Coffee Ratings",
@@ -154,7 +187,10 @@
     "google_sheets_url": "",
     "filterpanel_url": "https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fraw.githubusercontent.com%2Frfordatascience%2Ftidytuesday%2Fmaster%2Fdata%2F2020%2F2020-07-07%2Fcoffee_ratings.csv",
     "breakdown_url": "https://breakdown.johndimm.org/?url=https%3A%2F%2Fraw.githubusercontent.com%2Frfordatascience%2Ftidytuesday%2Fmaster%2Fdata%2F2020%2F2020-07-07%2Fcoffee_ratings.csv&title=Coffee%20Ratings",
-    "date_added": "2026-12-14"
+    "date_added": "2026-12-14",
+    "grade_fp": "B-",
+    "grade_bd": "B-",
+    "grade_note": "Good top dimensions, cluttered tail"
   },
   {
     "name": "FIFA World Cup Matches",
@@ -167,7 +203,10 @@
     "google_sheets_url": "",
     "filterpanel_url": "https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjfjelstul%2Fworldcup%2Fmaster%2Fdata-csv%2Fmatches.csv",
     "breakdown_url": "https://breakdown.johndimm.org/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjfjelstul%2Fworldcup%2Fmaster%2Fdata-csv%2Fmatches.csv&title=FIFA%20World%20Cup%20Matches",
-    "date_added": "2026-12-14"
+    "date_added": "2026-12-14",
+    "grade_fp": "A-",
+    "grade_bd": "A-",
+    "grade_note": "tournament → stage → group"
   },
   {
     "name": "Sakila",
@@ -180,11 +219,14 @@
     "google_sheets_url": "",
     "filterpanel_url": "https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjohndimm%2Ftest-datasets%2Fmain%2Fsakila%2Fsakila.db",
     "breakdown_url": "https://breakdown.johndimm.org/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjohndimm%2Ftest-datasets%2Fmain%2Fsakila%2Fsakila.db&title=Sakila",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-15",
+    "grade_fp": "B+",
+    "grade_bd": "B+",
+    "grade_note": "Flattened from payments; may prefer film-centric"
   },
   {
     "name": "Northwind",
-    "description": "Northwind sample database \u2014 830 orders and 2,155 order details from a fictional trading company",
+    "description": "Northwind sample database — 830 orders and 2,155 order details from a fictional trading company",
     "rows": 830,
     "columns": 14,
     "csv_file": "./northwind/northwind_orders.csv",
@@ -193,7 +235,10 @@
     "google_sheets_url": "",
     "filterpanel_url": "https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjohndimm%2Ftest-datasets%2Fmain%2Fnorthwind%2Fnorthwind_orders.csv",
     "breakdown_url": "https://breakdown.johndimm.org/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjohndimm%2Ftest-datasets%2Fmain%2Fnorthwind%2Fnorthwind_orders.csv&title=Northwind%20Orders",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-15",
+    "grade_fp": "B",
+    "grade_bd": "B",
+    "grade_note": "Few dimensions, but clean"
   },
   {
     "name": "Scooby Doo Episodes",
@@ -206,7 +251,10 @@
     "google_sheets_url": "",
     "filterpanel_url": "https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fraw.githubusercontent.com%2Frfordatascience%2Ftidytuesday%2Fmaster%2Fdata%2F2021%2F2021-07-13%2Fscoobydoo.csv",
     "breakdown_url": "https://breakdown.johndimm.org/?url=https%3A%2F%2Fraw.githubusercontent.com%2Frfordatascience%2Ftidytuesday%2Fmaster%2Fdata%2F2021%2F2021-07-13%2Fscoobydoo.csv&title=Scooby%20Doo%20Episodes",
-    "date_added": "2026-12-14"
+    "date_added": "2026-12-14",
+    "grade_fp": "C+",
+    "grade_bd": "C",
+    "grade_note": "75 columns, many 0/1/2 counters"
   },
   {
     "name": "Cocktails",
@@ -219,7 +267,10 @@
     "google_sheets_url": "",
     "filterpanel_url": "https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Ffilterpanel-csv.vercel.app%2Fcocktails.csv",
     "breakdown_url": "https://breakdown.johndimm.org/?url=https%3A%2F%2Ffilterpanel-csv.vercel.app%2Fcocktails.csv&title=Cocktails",
-    "date_added": "2026-12-14"
+    "date_added": "2026-12-14",
+    "grade_fp": "A",
+    "grade_bd": "B+",
+    "grade_note": "Ingredients list works well"
   },
   {
     "name": "Bob Ross Paintings",
@@ -232,7 +283,10 @@
     "google_sheets_url": "",
     "filterpanel_url": "https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fraw.githubusercontent.com%2Frfordatascience%2Ftidytuesday%2Fmaster%2Fdata%2F2023%2F2023-02-21%2Fbob_ross.csv",
     "breakdown_url": "https://breakdown.johndimm.org/?url=https%3A%2F%2Fraw.githubusercontent.com%2Frfordatascience%2Ftidytuesday%2Fmaster%2Fdata%2F2023%2F2023-02-21%2Fbob_ross.csv&title=Bob%20Ross%20Paintings",
-    "date_added": "2026-12-14"
+    "date_added": "2026-12-14",
+    "grade_fp": "A-",
+    "grade_bd": "B+",
+    "grade_note": "Colors list; flags hidden"
   },
   {
     "name": "Zara Products",
@@ -245,6 +299,9 @@
     "google_sheets_url": "",
     "filterpanel_url": "https://filterpanel-csv.vercel.app/FetchCSV?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjohndimm%2Ftest-datasets%2Fmain%2Fcsv%2Fzara.csv",
     "breakdown_url": "https://breakdown.johndimm.org/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjohndimm%2Ftest-datasets%2Fmain%2Fcsv%2Fzara.csv&title=Zara%20Products",
-    "date_added": "2026-12-15"
+    "date_added": "2026-12-15",
+    "grade_fp": "B-",
+    "grade_bd": "C+",
+    "grade_note": "Small, few dimensions"
   }
 ]
