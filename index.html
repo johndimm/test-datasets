@@ -41,29 +41,7 @@
 
   .catalog .card .csv-path { margin-top: auto; padding-top: 0.75rem; }
 
-  .grades {
-    display: flex;
-    gap: 0.5rem;
-    margin-bottom: 1rem;
-  }
-
   .grade {
-    display: flex;
-    align-items: center;
-    gap: 0.4rem;
-    font-size: 0.75rem;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    color: #666;
-    background: #f5f5f5;
-    border-radius: 4px;
-    padding: 0.25rem 0.5rem;
-  }
-
-  .grade b {
-    font-size: 1rem;
-    text-transform: none;
-    letter-spacing: 0;
     min-width: 1.6em;
     text-align: center;
     border-radius: 3px;
@@ -71,15 +49,15 @@
     color: #fff;
   }
 
-  .grade-A b { background: #188038; }
-  .grade-B b { background: #5f9e2f; }
-  .grade-C b { background: #e37400; }
-  .grade-D b { background: #c5221f; }
+  .grade-A { background: #188038; }
+  .grade-B { background: #5f9e2f; }
+  .grade-C { background: #e37400; }
+  .grade-D { background: #c5221f; }
 
   .grade-note {
     font-size: 0.8rem;
     color: #888;
-    margin: -0.5rem 0 1rem;
+    margin: 0.5rem 0 0;
     font-style: italic;
   }
 
@@ -151,8 +129,10 @@
     gap: 0.5rem;
   }
 
-  .links a {
-    display: inline-block;
+  .links a, .links .no-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
     padding: 0.35rem 0.75rem;
     background: #e8f0fe;
     color: #1a73e8;
@@ -160,6 +140,13 @@
     text-decoration: none;
     font-size: 0.85rem;
     transition: background 0.15s;
+  }
+
+  /* Graded, but there is nothing to open. */
+  .links .no-link {
+    background: none;
+    color: #888;
+    cursor: default;
   }
 
   .links a:hover {
@@ -392,9 +379,10 @@
     return n.toLocaleString();
   }
 
-  function linkBtn(url, label) {
-    if (!url) return '';
-    return `<a href="${url}" target="_blank" rel="noopener">${label}</a>`;
+  function linkBtn(url, label, grade) {
+    const badge = grade ? `<b class="grade grade-${grade[0]}" title="Grade ${grade}">${grade}</b>` : '';
+    if (url) return `<a href="${url}" target="_blank" rel="noopener">${label}${badge}</a>`;
+    return grade ? `<span class="no-link" title="No ${label} link for this dataset">${label}${badge}</span>` : '';
   }
 
   let editingIndex = -1;
@@ -419,29 +407,18 @@
               <span class="stat-value">${formatNumber(d.columns)}</span>
             </div>
           </div>
-          ${gradesHtml(d)}
           <div class="links">
             ${linkBtn(d.browse_url, 'Browse Categories')}
             ${linkBtn(d.source_url, 'Source')}
             ${linkBtn(d.repo_url, 'Repo')}
             ${linkBtn(d.google_sheets_url, 'Google Sheets')}
-            ${linkBtn(d.filterpanel_url, 'FilterPanel')}
-            ${linkBtn(d.breakdown_url, 'Breakdown')}
+            ${linkBtn(d.filterpanel_url, 'FilterPanel', d.grade_fp)}
+            ${linkBtn(d.breakdown_url, 'Breakdown', d.grade_bd)}
           </div>
+          ${d.grade_note ? `<p class="grade-note">${d.grade_note}</p>` : ''}
           <div class="csv-path">${d.csv_file}</div>
         </div>
     `).join('');
-  }
-
-  function gradeBadge(label, g) {
-    if (!g) return '';
-    return `<span class="grade grade-${g[0]}">${label} <b>${g}</b></span>`;
-  }
-
-  function gradesHtml(d) {
-    if (!d.grade_fp && !d.grade_bd) return '';
-    return `<div class="grades">${gradeBadge('FilterPanel', d.grade_fp)}${gradeBadge('Breakdown', d.grade_bd)}</div>`
-      + (d.grade_note ? `<p class="grade-note">${d.grade_note}</p>` : '');
   }
 
   function readForm() {

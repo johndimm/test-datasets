@@ -393,6 +393,7 @@
     <li>Click a dimension's name to group the report by it.</li>
     <li>A dimension is hidden when it has only one value in the current selection, or more than 500 values. Large ones such as <code>director</code>, <code>actors</code>, or <code>Athlete</code> appear once your selections narrow them. A dimension you have selected always stays visible so you can remove it.</li>
     <li>A list's <code>_etc</code> companion appears right after the list, once the list has a selection.</li>
+    <li>The dimensions run across the top. To use a left panel, change <strong>Dimensions</strong> on the Open page; your browser remembers it. On screens up to 700 pixels wide they are always on top.</li>
   </ul>
   <h3>Drilling down</h3>
   <ul>
@@ -414,7 +415,15 @@
   <h3>Show Detail and Search</h3>
   <ul>
     <li><strong>Show Detail</strong> lists the rows in the selection with all their columns. Sort by any column, load more, or download as a tab-separated file.</li>
-    <li><strong>Search</strong> finds rows where any text column contains your words, and works together with your selections.</li>
+    <li><strong>Search</strong> finds rows where any text column contains your words, and works together with your selections. With a MySQL or Postgres database it looks only at the dimensions.</li>
+  </ul>
+  <h3>Large fact tables</h3>
+  <p>A summary table groups the fact table by the dimensions and holds every measure. It drives the display. The fact table is used for detail.</p>
+  <ul>
+    <li><strong>Files and URLs</strong> with more than 100,000 rows get a summary of at most 50,000 rows. Dimensions that don't fit are left out and named in the panel. The first three dimensions get priority, so to keep one, move it into the top three on the Open page. Then come those with the fewest values, with ranges and dimensions over 500 values last. Search still looks at every text column.</li>
+    <li><strong>MySQL and Postgres</strong> connections work only when you run Breakdown yourself with <code>npm run dev</code>, not on the public site. Tables are never copied: Breakdown runs SQL on the database. At 100,000 rows or more it suggests dimensions from the first 100,000 rows (check them if the table is sorted) and shows the SQL that builds the summary. Run it yourself, then click "Explore the summary". An existing <code>&lt;table&gt;_summary</code> is found when you connect. It is not refreshed when the fact table changes.</li>
+    <li>Lists, ranges, and "All" rollup rows are not detected in MySQL and Postgres tables. A report there shows at most 2,000 values, and a detail download at most 10,000 rows.</li>
+    <li>Connect as a user with only SELECT permission.</li>
   </ul>
 </div>
 
