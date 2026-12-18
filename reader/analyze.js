@@ -448,8 +448,10 @@ export function analyzeDataset(inputRows, options = {}) {
       store({ ...base, role: "detail", kind: "text", cardinality: distinct }, (v) => v);
       for (const f of ["Oscar_wins", "Oscar_noms", "Other_wins", "Other_noms"]) {
         const fName = uniqueName(f);
-        add({ name: fName, label: fName.replace(/_/g, " "), source: raw, fill: 1, position: ci + 0.1, role: "measure", kind: "number", agg: "SUM", derived: "awards", from: name, integer: true, cardinality: 0 });
-        for (let i = 0; i < N; i++) out[i][fName] = parseAwards(vals[i])[f];
+        const fCol = add({ name: fName, label: fName.replace(/_/g, " "), source: raw, fill: 1, position: ci + 0.1, role: "measure", kind: "number", agg: "SUM", derived: "awards", from: name, integer: true, cardinality: 0 });
+        const seen = new Set();
+        for (let i = 0; i < N; i++) { out[i][fName] = parseAwards(vals[i])[f]; seen.add(out[i][fName]); }
+        fCol.cardinality = seen.size;
       }
       transforms.push({ type: "parse", description: `Parsed "${name}" into Oscar_wins, Oscar_noms, Other_wins, Other_noms`, columns: [name] });
       return;
@@ -612,6 +614,65 @@ export function analyzeDataset(inputRows, options = {}) {
     }
   }
 
+  // User overrides from the Open page. They win over every automatic decision.
+  //   overrides = {
+  //     columns: { <name>: { role: "dimension" | "measure" | "both" | "detail" | "hidden", agg: "SUM" | "AVG" } },
+  //     order:   [<dimension names, best first>],
+  //     card:    { image, title, description },
+  //   }
+  // Columns that were changed keep the automatic decision in c.auto.
+  const ov = options.overrides || {};
+  const changed = [];
+  for (const [name, o] of Object.entries(ov.columns || {})) {
+    const c = columns.find((x) => x.name === name);
+    if (!c || !o) continue;
+    const auto = { role: c.alsoMeasure && c.role === "dimension" ? "both" : c.role, agg: c.agg };
+    let role = o.role || auto.role;
+    if (c.kind === "list" && (role === "measure" || role === "both")) role = auto.role;
+    if (role === auto.role && (!o.agg || o.agg === auto.agg)) continue;
+    c.auto = auto;
+    c.overridden = true;
+    c.alsoMeasure = role === "both";
+    c.role = role === "both" ? "dimension" : role;
+    if (role === "measure" || role === "both") {
+      // Make sure the values are numbers.
+      const nums = [];
+      for (let i = 0; i < N; i++) {
+        const v = out[i][name];
+        let n = typeof v === "number" ? v : v == null || v === "" ? null : (parseLooseNumber(v) || {}).value;
+        if (n == null || !isFinite(n)) n = null;
+        if (role === "measure") out[i][name] = n;
+        if (n != null) nums.push(n);
+      }
+      if (role === "measure" && c.kind !== "number") {
+        nums.sort((a, b) => a - b);
+        c.kind = "number";
+        c.ordinal = false;
+        c.min = nums[0];
+        c.max = nums[nums.length - 1];
+        c.integer = nums.every((x) => Number.isInteger(x));
+        c.bins = makeBins(nums, c.unit);
+        c.cardinality = new Set(nums).size;
+      }
+      c.agg = o.agg || c.agg || (SUM_NAME.test(name) ? "SUM" : "AVG");
+    }
+    if (c.role === "dimension" && c.kind === "number") {
+      // A measure used as a category: values become text.
+      for (let i = 0; i < N; i++) out[i][name] = out[i][name] == null ? "" : String(out[i][name]);
+      c.kind = "ordinal";
+      c.ordinal = true;
+    }
+    if (c.role === "dimension" && !c.cardinality) {
+      const s = new Set();
+      for (let i = 0; i < N; i++) if (out[i][name] !== "") s.add(out[i][name]);
+      c.cardinality = s.size;
+    }
+    if (c.role === "dimension" || c.role === "measure") delete c.reason;
+    else c.reason = c.reason || "set by you";
+    changed.push(`${name} → ${role}${c.agg && (role === "measure" || role === "both") ? ` (${c.agg})` : ""}`);
+  }
+  if (changed.length) transforms.push({ type: "override", description: `Changed by you: ${changed.join(", ")}`, columns: Object.keys(ov.columns || {}) });
+
   // Rollup values: a dimension with an "All ..." or "Total" member that is
   // the sum of the other members (pre-aggregated cubes).
   for (const c of columns) {
@@ -657,9 +718,31 @@ export function analyzeDataset(inputRows, options = {}) {
     .filter((c) => c.kind === "text" && (c.avgLen || 0) >= 60 && (!title || c.name !== title.name))
     .sort((a, b) => (b.avgLen || 0) - (a.avgLen || 0))[0];
 
+  const orderIdx = new Map((ov.order || []).map((n, i) => [n, i]));
+  const rank = (c) => (orderIdx.has(c.name) ? orderIdx.get(c.name) : Infinity);
+  function cardFields() {
+    const auto = {
+      image: image ? image.name : "",
+      imageBaseUrl: image ? image.imageBaseUrl || "" : "",
+      title: title ? title.name : "",
+      description: description ? description.name : "",
+    };
+    const card = { ...auto };
+    for (const k of ["image", "title", "description"]) {
+      if (ov.card && ov.card[k] != null && (ov.card[k] === "" || columns.some((c) => c.name === ov.card[k]))) card[k] = ov.card[k];
+    }
+    if (card.image !== auto.image) {
+      const ic = columns.find((c) => c.name === card.image);
+      card.imageBaseUrl = (ic && ic.imageBaseUrl) || imageBaseUrl;
+    }
+    card.auto = auto;
+    return card;
+  }
+
   const dimensions = columns
     .filter((c) => c.role === "dimension")
     .sort((a, b) => b.score - a.score)
+    .sort((a, b) => (rank(a) === rank(b) ? 0 : rank(a) - rank(b)))
     .map((c) => c.name);
   const measures = columns
     .filter((c) => c.role === "measure" || c.alsoMeasure)
@@ -672,12 +755,7 @@ export function analyzeDataset(inputRows, options = {}) {
     columnMap: Object.fromEntries(columns.map((c) => [c.name, c])),
     dimensions,
     measures,
-    card: {
-      image: image ? image.name : "",
-      imageBaseUrl: image ? image.imageBaseUrl || "" : "",
-      title: title ? title.name : "",
-      description: description ? description.name : "",
-    },
+    card: cardFields(),
     transforms,
     rowCount: N,
   };

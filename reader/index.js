@@ -285,3 +285,35 @@ export async function readDataset(urlOrInput, options = {}) {
 
   throw new Error("readDataset expects a URL string or ArrayBuffer");
 }
+
+// Read a File (from an <input type="file">): CSV, TSV, or SQLite.
+export async function readFile(file, options = {}) {
+  const format = detectFormat(file.name || "");
+  if (format === "sqlite") return parseSQLite(await file.arrayBuffer(), options);
+  const text = await file.text();
+  return format === "tsv" ? parseTSV(text) : parseCSV(text);
+}
+
+// Schema edits made on the Open page, saved per dataset in localStorage.
+const OVERRIDES_PREFIX = "dataset-reader:overrides:";
+
+export function loadOverrides(key) {
+  if (!key) return {};
+  try {
+    const raw = window.localStorage.getItem(OVERRIDES_PREFIX + key);
+    return raw ? JSON.parse(raw) : {};
+  } catch {
+    return {};
+  }
+}
+
+export function saveOverrides(key, overrides) {
+  if (!key) return;
+  try {
+    const empty = !overrides || (!Object.keys(overrides.columns || {}).length && !(overrides.order || []).length && !Object.keys(overrides.card || {}).length);
+    if (empty) window.localStorage.removeItem(OVERRIDES_PREFIX + key);
+    else window.localStorage.setItem(OVERRIDES_PREFIX + key, JSON.stringify(overrides));
+  } catch {
+    // storage unavailable: edits last until the page is reloaded
+  }
+}

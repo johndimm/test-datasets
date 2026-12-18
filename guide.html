@@ -209,7 +209,7 @@
   <p>Strings like <code>$1000</code>, <code>1,825,626</code>, <code>142 min</code>, or <code>9.3/10</code> are converted to numbers so they can be summed or averaged. A few stray labels in a numeric column (Amazon's <code>Get</code> or <code>FREE Delivery</code>) are treated as missing. Missing values stay missing: they are left out of averages instead of counting as zero.</p>
 
   <h3>Sum or average</h3>
-  <p>Amounts that add up (sales, revenue, deaths, votes, payment amount) are summed. Everything else (ratings, scores, prices, runtimes, audio features) is averaged. The column name decides; the Schema page can override it.</p>
+  <p>Amounts that add up (sales, revenue, deaths, votes, payment amount) are summed. Everything else (ratings, scores, prices, runtimes, audio features) is averaged. The column name decides; the Open page can override it.</p>
 
   <h3>Numbers as dimensions</h3>
   <p>Some numeric columns are really categories: years, seasons, episodes, a musical key, 0/1 flags. These become dimensions shown in their natural order. Other numbers become measures, and in Breakdown each measure also gets a <code>_range</code> dimension (for example <code>runtime range</code>: <code>90–120 min</code>) so it can be broken down.</p>
@@ -227,7 +227,7 @@
     <li><strong>Bridge tables</strong> that only link two other tables (<code>film_actor</code>, <code>film_category</code>) become list columns, so <code>actor</code> holds <code>PENELOPE GUINESS, NICK WAHLBERG, ...</code> and works like any other list.</li>
     <li>Key columns, passwords, and blobs are left out. If there are no foreign keys, the largest table is used.</li>
   </ul>
-  <p>Both apps use the same flattening, so a database explores the same way in FilterPanel and Breakdown. The join is shown on Breakdown's Schema page.</p>
+  <p>Both apps use the same flattening, so a database explores the same way in FilterPanel and Breakdown. The join is shown on the Open page of either app.</p>
 </div>
 
 <div class="section">

@@ -130,10 +130,21 @@
   <h3>Opening a dataset</h3>
   <table>
     <tr><th>App</th><th>URL</th></tr>
-    <tr><td>FilterPanel</td><td><code>/FetchCSV?url=&lt;data url&gt;&amp;imageBaseUrl=&lt;optional&gt;</code></td></tr>
+    <tr><td>FilterPanel</td><td><code>/FetchCSV?url=&lt;data url&gt;&amp;title=&lt;optional&gt;&amp;imageBaseUrl=&lt;optional&gt;</code></td></tr>
     <tr><td>Breakdown</td><td><code>/?url=&lt;data url&gt;&amp;title=&lt;optional&gt;&amp;imageBaseUrl=&lt;optional&gt;</code></td></tr>
   </table>
-  <p>The data URL must be URL-encoded. <code>imageBaseUrl</code> is for files that store image paths without a host, such as TMDB's <code>/pHkKbIRoCe7z.jpg</code>; the base is put in front of each path. Breakdown also accepts files from your computer and MySQL queries on its Open page.</p>
+  <p>The data URL must be URL-encoded. <code>imageBaseUrl</code> is for files that store image paths without a host, such as TMDB's <code>/pHkKbIRoCe7z.jpg</code>; the base is put in front of each path.</p>
+
+  <h3 id="open">The Open page</h3>
+  <p>Both apps share one Open page (the <code>OpenPage</code> component in <code>dataset-reader</code>). It is the front page of each app, and the <strong>Open</strong> link brings it back while you explore.</p>
+  <ul>
+    <li><strong>Sources.</strong> The test-datasets catalog (read from <code>datasets.json</code> on GitHub), a URL, or a file from your computer (CSV, TSV, or SQLite). Breakdown adds a MySQL query form.</li>
+    <li><strong>What the analysis did.</strong> Every transformation, in plain words.</li>
+    <li><strong>Schema.</strong> One row per column: kind, distinct values, fill rate, most common values, role, and sum/average. Two columns show what the role means in each app. The app you are in is highlighted.</li>
+    <li><strong>Editing.</strong> Change a role (dimension, measure, dimension + measure, detail, hidden) or sum/average, reorder the dimensions with the arrows, and choose the card image, title, and description. <strong>Apply and explore</strong> runs the analysis again with your changes. Changed rows are highlighted and show the automatic choice. <strong>Reset to automatic</strong> removes all changes.</li>
+    <li><strong>Saving.</strong> Changes are saved in the browser per dataset (by URL, or by file name), so they are applied again the next time it is opened. Each app has its own copy for now, because the two apps run on different sites.</li>
+  </ul>
+  <p>FilterPanel's "filters" (the left panel) are the dimensions, shown as checkboxes, plus the measures, shown as range sliders. So one schema serves both apps: the role decides how a column appears in each.</p>
 
   <h3>File formats</h3>
   <ul>
@@ -161,7 +172,7 @@
     <li><strong>Bridge tables become lists.</strong> A table that only links two others (<code>film_actor</code>, <code>film_category</code>) adds a list column to the row: <code>actor</code> = <code>PENELOPE GUINESS, NICK WAHLBERG, ...</code>. The list uses the linked table's name or title column, or first name + last name.</li>
     <li><strong>Leave out plumbing.</strong> Primary keys (except the fact table's own) and foreign key columns are dropped, along with <code>last_update</code>, <code>password</code>, <code>username</code>, and binary blobs.</li>
   </ol>
-  <p>If the database has no foreign keys, its largest table is used. Breakdown's Schema page shows the generated SQL.</p>
+  <p>If the database has no foreign keys, its largest table is used. The <a href="#open">Open page</a> shows the generated SQL, and Breakdown can download the joined table as CSV.</p>
 </div>
 
 <div class="section" id="roles">
@@ -173,6 +184,7 @@
     <tr><td><span class="role r-mea">measure</span></td><td>A number to filter or total</td><td>Range slider</td><td>Summed or averaged column, plus a range dimension</td></tr>
     <tr><td><span class="role r-det">detail</span></td><td>Worth reading, not for selection (titles, plots, links, exact dates)</td><td>Card caption and popup</td><td>Detail table</td></tr>
     <tr><td><span class="role r-hid">hidden</span></td><td>Noise (ids, hashes, constant columns)</td><td>Not shown</td><td>Not loaded</td></tr>
+    <tr><td><span class="role r-dim">dimension + measure</span></td><td>A small number scale (1&ndash;5 ratings) that works both ways</td><td>Checkbox list</td><td>Dimension, and a summed or averaged column</td></tr>
   </table>
   <p>Each column is tested against these rules in order, and the first match wins:</p>
   <ol>
@@ -216,7 +228,7 @@
 
   <h3>Sum or average</h3>
   <p>A measure is <strong>summed</strong> when its name suggests an amount that adds up: sales, revenue, gross, budget, box office, deaths, population, votes, quantity, freight, appearances, number_of, bags, medals, goals, wins, nominations, units, sold, cases, engagement, no_of_ratings, a name ending in <code>count</code>, or exactly <code>amount</code> or <code>total</code>. Names that also say rate, avg, mean, pct, percent, or share are averaged instead.</p>
-  <p>Everything else is <strong>averaged</strong>: ratings, scores, prices, popularity, runtimes, tempo, audio features. Summing those would be meaningless, so average is the default. In Breakdown, the Schema page can change any of these choices.</p>
+  <p>Everything else is <strong>averaged</strong>: ratings, scores, prices, popularity, runtimes, tempo, audio features. Summing those would be meaningless, so average is the default. The <a href="#open">Open page</a> can change any of these choices.</p>
 
   <h3>Ranges</h3>
   <p>To group by a measure, Breakdown cuts it into about eight equal, round-numbered ranges. The ranges span the 2nd to 98th percentile, with an open range at each end so outliers don't squash the rest: <code>&lt; 90 min</code>, <code>90–100 min</code>, &hellip;, <code>&ge; 180 min</code>. See <a href="#breakdown">Using Breakdown</a>.</p>
@@ -393,17 +405,16 @@
     <li>One row per value, with a <strong>count</strong> column and one column per measure. Averaged measures are marked "avg"; measures with a unit show it (<code>runtime (min)</code>).</li>
     <li>Ordered dimensions (years, months, ranges, ordered numbers) are sorted by value. Others are sorted by count, largest first. Click any column heading to sort by it.</li>
     <li>Blank values are shown as "(blank)" and always sorted last.</li>
-    <li>The bar shows the bar measure (count by default; changeable on the Schema page).</li>
+    <li>The bar shows the bar measure (count by default; changeable on the Open page).</li>
     <li><strong>Totals</strong> are computed over the whole selection. Averages are true averages over the rows, not an average of the group averages.</li>
     <li>Click a count to see the rows behind it.</li>
   </ul>
   <h3>Range dimensions</h3>
   <p>Each measure with at least 15 distinct values gets a <code>_range</code> dimension, such as <code>runtime range (min)</code> or <code>boxoffice range</code>. Ranges are made for the first six measures in the file. They rank low, so they sit near the bottom of the panel, but they let you ask "how do long movies rate?"</p>
-  <h3>Show Detail, Search, and Schema</h3>
+  <h3>Show Detail and Search</h3>
   <ul>
     <li><strong>Show Detail</strong> lists the rows in the selection with all their columns. Sort by any column, load more, or download as a tab-separated file.</li>
     <li><strong>Search</strong> finds rows where any text column contains your words, and works together with your selections.</li>
-    <li><strong>Schema</strong> lists every column with its role, distinct-value count, and examples. You can change roles and sum/average, reorder dimensions, and choose the bar measure. It also lists every transformation that was applied and shows the join SQL for a database.</li>
   </ul>
 </div>
 
