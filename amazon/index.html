@@ -212,7 +212,9 @@ function render(files, query) {
 
 fetch('files.json')
   .then(r => r.json())
-  .then(files => {
+  .then(all => {
+    // The combined file repeats every category, and is too large to be in the repository.
+    const files = all.filter(f => f.file !== 'Amazon-Products.csv');
     files.sort((a, b) => b.rows - a.rows);
     render(files, '');
     document.getElementById('search').addEventListener('input', e => {

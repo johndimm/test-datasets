@@ -17,7 +17,18 @@ Related documents:
 - **A Source link points at the data we serve**, not just its topic. Fixed for Video Game Sales, MovieLens, Firearm Deaths, Sakila, Cocktails and Zara.
 - **FilterPanel** moves to `/` when a file is opened over a URL dataset, so the address doesn't name the old dataset and the file doesn't inherit its `imageBaseUrl`.
 - **Workflow.** Commits go straight to `main` (`master` in the app repos). No branches or PRs, since there is one developer.
-- **Still open.** Wrong stats: Amazon (551,585 rows, 10 columns), Chinook (the CSV has 1,000 rows, 43 columns), FIFA (37 columns), Bob Ross (27 columns), Firearms (9,100 rows, and national only despite its name). Breakdown keeps the old URL and `imageBaseUrl` when a file is opened.
+- **Open issues closed.**
+  - Breakdown also moves to `/` for a file or server table opened over a URL dataset.
+  - Breakdown no longer closes the Open page when a load finishes. That was the "ignored early click": it happens only during loading.
+  - Breakdown's Open page fits narrow windows. Phones were never affected: their viewport is 1200px.
+  - FilterPanel keeps its filters through Open → Explore.
+  - Catalog stats fixed. Amazon is 551,585 rows in 112 categories of 9 columns; its browse page counted the combined file too, and linked to it though it isn't in the repository. Firearms is renamed, as it is national only.
+- **Cards and images.**
+  - FilterPanel cards take their height from the image, so there is no gray band under landscape or square ones, whose titles now sit below the image. A card with neither image nor description is just its title. When short cards don't fill the window, more load.
+  - A FilterPanel card no longer inherits "broken image" from the item that held its position before a filter.
+  - Amazon answers 400 to image URLs with a `/W/IMAGERENDERING…/` segment (183,479 of 551,585). The reader drops the segment and leaves the CSVs as they are. This explains the 2026-12-16 note blaming hotlink protection.
+  - The reader decodes escapes in Python-style lists, so Bob Ross's `Midnight Black\r\n` counts as Midnight Black (317 paintings).
+- **Still open.** `chinook.csv` holds 1,000 of the 2,240 invoice lines. Breakdown never applies `imageBaseUrl` when it draws an image, so relative paths resolve against its own site: all 196 Horror posters checked in one detail view were broken.
 
 ---
 

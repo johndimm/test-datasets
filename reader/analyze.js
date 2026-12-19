@@ -29,6 +29,8 @@ const MONTHS = {
   october: 10, november: 11, december: 12,
 };
 
+// Amazon now answers 400 to image URLs with a /W/<rendering>/ segment; the same file loads without it.
+const AMAZON_RENDERING = /^(https?:\/\/m\.media-amazon\.com\/images\/)W\/[^/]+\/images\//;
 const IMAGE_NAME = /(poster|image|img|photo|thumb|avatar|logo|icon|picture|cover)/i;
 const IMAGE_EXT = /\.(jpe?g|png|gif|webp|svg)(\?.*)?$/i;
 const ID_NAME = /(^|_|\s)(id|uuid|guid|key|index|rank|isbn|sku)$|[a-z]Id$|^id_|_id_/i;
@@ -98,11 +100,14 @@ export function parseDate(raw) {
 
 // ---------- lists ----------
 
+// Escapes appear as text in a list's repr: 'Midnight Black\r\n'.
+const unescapePython = (s) => s.replace(/\\([rnt\\])/g, (_, c) => (c === "\\" ? c : " "));
+
 function splitPythonList(s) {
   const items = [];
   const re = /'((?:[^'\\]|\\.)*)'|"((?:[^"\\]|\\.)*)"/g;
   let m;
-  while ((m = re.exec(s))) items.push((m[1] ?? m[2]).trim());
+  while ((m = re.exec(s))) items.push(unescapePython(m[1] ?? m[2]).trim());
   return items;
 }
 
@@ -310,10 +315,12 @@ export function analyzeDataset(inputRows, options = {}) {
     if (urlLike > 0.8 || (relImage > 0.9 && (imageBaseUrl || IMAGE_NAME.test(name)))) {
       const imgExt = nonEmpty.filter((v) => IMAGE_EXT.test(v)).length / nonEmpty.length;
       const isImage = IMAGE_NAME.test(name) || imgExt > 0.5;
+      const retired = isImage ? nonEmpty.filter((v) => AMAZON_RENDERING.test(v)).length : 0;
+      if (retired) transforms.push({ type: "parse", description: `"${name}": shortened ${retired.toLocaleString()} Amazon image URLs that no longer load in their long form`, columns: [name] });
       store({
         ...base, role: "detail", kind: isImage ? "image" : "link", cardinality: distinct,
         imageBaseUrl: isImage && relImage > 0.9 ? imageBaseUrl : "",
-      }, (v) => v);
+      }, retired ? (v) => v.replace(AMAZON_RENDERING, "$1") : (v) => v);
       return;
     }
 
