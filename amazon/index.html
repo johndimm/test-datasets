@@ -193,7 +193,7 @@ function render(files, query) {
     const releaseFile = f.release_file || f.file.replace(/ /g, '.');
     const csvUrl = rawUrl;
     const encodedCsvUrl = encodeURIComponent(csvUrl);
-    const fpUrl = FILTERPANEL_BASE + encodedCsvUrl;
+    const fpUrl = FILTERPANEL_BASE + encodedCsvUrl + '&title=' + encodeURIComponent(f.name);
     const bdUrl = BREAKDOWN_BASE + encodedCsvUrl + '&title=' + encodeURIComponent(f.name);
 
     return `<div class="card">

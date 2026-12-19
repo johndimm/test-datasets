@@ -29,7 +29,11 @@ Related documents:
   - Amazon answers 400 to image URLs with a `/W/IMAGERENDERING…/` segment (183,479 of 551,585). The reader drops the segment and leaves the CSVs as they are. This explains the 2026-12-16 note blaming hotlink protection.
   - The reader decodes escapes in Python-style lists, so Bob Ross's `Midnight Black\r\n` counts as Midnight Black (317 paintings).
   - Breakdown applies `imageBaseUrl` when it draws an image, as FilterPanel does, so Horror posters show (196 of 196 in the detail view that had none). It isn't applied to stored values, because search looks in image columns.
-- **Still open.** `chinook.csv` holds 1,000 of the 2,240 invoice lines.
+- **Titles, Chinook, posters.**
+  - FilterPanel links from the catalog, the Amazon page and Examples pass `title`, so the header shows a name, not the URL.
+  - `chinook.csv` has all 2,240 invoice lines: `chinook.db` joined, ordered by `InvoiceLineId`. The first 1,000 rows are byte-identical to the old file.
+  - Movies: 717 of the 730 dead or missing posters are replaced, so the file is no longer byte-identical to data.world's. 17 are the same IMDb image on its new host, 700 are TMDB posters matched by IMDb ID. 13 have no replacement.
+  - Cocktails: Rum Screwdriver has TheCocktailDB's current image.
 
 ---
 
