@@ -151,12 +151,16 @@ export function flattenSQLite(db, tables) {
     return `${short}_${i}`;
   };
 
+  const outputs = {}; // view columns that come from each alias
   const addColumns = (alias, t, hops) => {
     const keys = keyCols(t);
+    outputs[alias] = [];
     for (const c of info[t]) {
       if (skipCol(c)) continue;
       if (keys.has(c.name) && !(alias === "t0" && c.pk)) continue;
-      selects.push(`${alias}.${q(c.name)} AS ${q(nameFor(hops, c.name))}`);
+      const out = nameFor(hops, c.name);
+      outputs[alias].push(out);
+      selects.push(`${alias}.${q(c.name)} AS ${q(out)}`);
     }
     // Many-to-many lists through bridge tables
     for (const b of bridges) {
@@ -180,6 +184,7 @@ export function flattenSQLite(db, tables) {
   let n = 0;
   addColumns("t0", fact, []);
   const used = {};
+  const parents = [];
   const direct = new Set(fks[fact].map((f) => f.to));
   const queue = [{ alias: "t0", t: fact, hops: [], path: [fact], depth: 0 }];
   while (queue.length) {
@@ -196,12 +201,35 @@ export function flattenSQLite(db, tables) {
       const on = f.pairs.map((pr) => `${a}.${q(pr.to)} = ${alias}.${q(pr.from)}`).join(" AND ");
       joins.push(`LEFT JOIN ${q(f.to)} ${a} ON ${on}`);
       addColumns(a, f.to, [...hops, hop]);
+      parents.push({ alias: a, table: f.to, key: f.pairs.map((pr) => pr.to) });
       queue.push({ alias: a, t: f.to, hops: [...hops, hop], path: [...path, f.to], depth: depth + 1 });
     }
   }
 
-  const sql = `SELECT ${selects.join(", ")} FROM ${q(fact)} t0 ${joins.join(" ")}`;
-  return { sql, fact };
+  const from = `FROM ${q(fact)} t0 ${joins.join(" ")}`;
+  const sql = `SELECT ${selects.join(", ")} ${from}`;
+  return { sql, fact, repeated: findRepeated(db, from, fact, rowCount[fact], parents, outputs) };
+}
+
+// The grain rule: a number can be a measure only if each row of its table
+// appears at most once in the view. Equal row counts don't show that, so
+// count how often the keys of each joined table occur. The fact table itself
+// repeats when a join matches more than one row.
+function findRepeated(db, from, fact, factRows, parents, outputs) {
+  const counts = ["COUNT(*)"];
+  for (const { alias, key } of parents) {
+    const cols = key.map((k) => `${alias}.${q(k)}`);
+    const value = cols.length === 1
+      ? cols[0]
+      : `CASE WHEN ${cols.map((c) => `${c} IS NULL`).join(" OR ")} THEN NULL ELSE ${cols.map((c) => `quote(${c})`).join(" || ',' || ")} END`;
+    counts.push(`COUNT(${value})`, `COUNT(DISTINCT ${value})`);
+  }
+  const [total, ...n] = execRows(db, `SELECT ${counts.join(", ")} ${from}`).values[0].map(Number);
+  const tables = [{ alias: "t0", table: fact, uses: total, rows: factRows }];
+  parents.forEach((p, i) => tables.push({ ...p, uses: n[2 * i], rows: n[2 * i + 1] }));
+  return tables
+    .filter((t) => t.uses > t.rows && outputs[t.alias].length)
+    .map(({ alias, table, uses, rows }) => ({ table, uses, rows, columns: outputs[alias] }));
 }
 
 export async function parseSQLite(buffer, options = {}) {
@@ -224,6 +252,7 @@ export async function parseSQLite(buffer, options = {}) {
 
   let sql;
   let source;
+  let repeated = [];
   if (table) {
     if (!tables.includes(table)) {
       db.close();
@@ -238,6 +267,7 @@ export async function parseSQLite(buffer, options = {}) {
     const flat = flattenSQLite(db, tables);
     if (flat) {
       sql = flat.sql;
+      repeated = flat.repeated;
       source = `${flat.fact} (joined)`;
     } else {
       // No foreign keys: use the largest table.
@@ -255,7 +285,7 @@ export async function parseSQLite(buffer, options = {}) {
   db.close();
 
   if (result.length === 0) {
-    return { columns: [], rows: [], tables, source, sql };
+    return { columns: [], rows: [], tables, source, sql, repeated };
   }
 
   const columns = result[0].columns;
@@ -268,7 +298,7 @@ export async function parseSQLite(buffer, options = {}) {
     return obj;
   });
 
-  return { columns, rows, tables, source, sql };
+  return { columns, rows, tables, source, sql, repeated };
 }
 
 export async function readDataset(urlOrInput, options = {}) {

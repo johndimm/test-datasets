@@ -34,6 +34,21 @@ Related documents:
   - `chinook.csv` has all 2,240 invoice lines: `chinook.db` joined, ordered by `InvoiceLineId`. The first 1,000 rows are byte-identical to the old file.
   - Movies: 717 of the 730 dead or missing posters are replaced, so the file is no longer byte-identical to data.world's. 17 are the same IMDb image on its new host, 700 are TMDB posters matched by IMDb ID. 13 have no replacement.
   - Cocktails: Rum Screwdriver has TheCocktailDB's current image.
+- **Grain of a fact view.**
+  - A number can be a measure only if each row of its table appears at most once in the view. The test is repeats, not row counts: Sakila's 16,044 rentals join 16,049 payments and none repeats.
+  - The reader checks each join when it flattens SQLite and passes `repeated` to `analyzeDataset`. Such numbers become dimensions (ranges in Breakdown, sliders in FilterPanel), and the Open page can switch them back.
+  - A flat CSV has lost its table boundaries, and guessing them flagged real measures in four datasets, so there is no guess. The SELECT that writes the CSV must get the grain right.
+  - `chinook.csv` has `Sales` (price × quantity) in place of `Total` and the two prices.
+- **Detail in Breakdown.** Clicking a count no longer widens the report's columns. The detail has its own box, as wide as the view, that scrolls both ways under a sticky header.
+- **Still open.**
+  - The detail box is tested in Chromium and WebKit, not Firefox.
+  - The catalog's and Amazon page's app links, and the apps' link back to the catalog, point at production when run locally. Meanwhile, the Open page of a local app lists the catalog and stays local.
+  - `chinook.csv` averages `Milliseconds` and `Bytes` over invoice lines, since a CSV can't carry its grain. `chinook.db` gets this right.
+  - Server databases (one table or view) don't get the grain check.
+  - Nothing credits TMDB for the 700 Movies posters and the Horror posters, as TMDB asks.
+  - 13 movies have no poster. Only a sample of the shortened Amazon image URLs has been loaded.
+  - The Postgres end-to-end check wasn't rerun after the last releases.
+  - The Datasette plugin's bundle hasn't been rebuilt with these changes.
 
 ---
 

@@ -164,7 +164,7 @@
     "name": "Chinook",
     "description": "Chinook sample database — music store with albums, artists, tracks, invoices, and customers. The CSV joins all 2,240 invoice lines",
     "rows": 2240,
-    "columns": 43,
+    "columns": 41,
     "csv_file": "./chinook/chinook.csv",
     "source_url": "https://github.com/lerocha/chinook-database",
     "repo_url": "https://raw.githubusercontent.com/johndimm/test-datasets/main/chinook/chinook.db",
@@ -174,7 +174,7 @@
     "date_added": "2026-12-14",
     "grade_fp": "B",
     "grade_bd": "C+",
-    "grade_note": "Invoice total repeats per line, so sums overcount"
+    "grade_note": "Sales is price x quantity per invoice line"
   },
   {
     "name": "Coffee Ratings",

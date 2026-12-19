@@ -258,6 +258,9 @@ function dimScore(col, rowCount, position) {
 
 export function analyzeDataset(inputRows, options = {}) {
   const imageBaseUrl = options.imageBaseUrl || "";
+  // options.repeated, from parseSQLite: tables whose rows repeat in the view.
+  const repeatedFrom = new Map();
+  for (const t of options.repeated || []) for (const c of t.columns) repeatedFrom.set(c, t);
   const rawNames = inputRows.length ? Object.keys(inputRows[0]) : [];
   const transforms = [];
 
@@ -613,12 +616,36 @@ export function analyzeDataset(inputRows, options = {}) {
         if (x === y) same++;
       }
       if (tot > 0 && same / tot > 0.99) {
-        const [keep, drop] = meas[a].unit && !meas[b].unit ? [meas[b], meas[a]] : [meas[a], meas[b]];
+        let [keep, drop] = meas[a].unit && !meas[b].unit ? [meas[b], meas[a]] : [meas[a], meas[b]];
+        if (repeatedFrom.has(keep.source) && !repeatedFrom.has(drop.source)) [keep, drop] = [drop, keep];
         drop.role = "detail";
         drop.reason = `duplicates ${keep.name}`;
         transforms.push({ type: "exclude", description: `"${drop.name}" duplicates "${keep.name}"`, columns: [drop.name] });
       }
     }
+  }
+
+  // The grain rule: a number that repeats in the view is a dimension, as its
+  // copies can't be totaled and their average is weighted by the repeats. With
+  // many values it keeps kind "number" (ranges, slider); with few, they are categories.
+  const demoted = new Map();
+  for (const c of columns) {
+    const from = repeatedFrom.get(c.source);
+    if (!from || !(c.role === "measure" || c.alsoMeasure)) continue;
+    if (c.role === "measure" && !(c.bins && c.cardinality >= 15)) {
+      for (let i = 0; i < N; i++) out[i][c.name] = out[i][c.name] == null ? "" : String(out[i][c.name]);
+      c.kind = "ordinal";
+      c.ordinal = true;
+    }
+    c.role = "dimension";
+    c.alsoMeasure = false;
+    c.agg = "AVG"; // if it is made a measure by hand
+    c.reason = `not a measure: ${from.table} rows repeat (${from.rows.toLocaleString()} in ${from.uses.toLocaleString()} rows)`;
+    if (!demoted.has(from)) demoted.set(from, []);
+    demoted.get(from).push(c.name);
+  }
+  for (const [from, cols] of demoted) {
+    transforms.push({ type: "detect", description: `${cols.map((c) => `"${c}"`).join(", ")}: ${cols.length > 1 ? "dimensions, not measures" : "a dimension, not a measure"}, because each ${from.table} row can repeat (${from.rows.toLocaleString()} in ${from.uses.toLocaleString()} rows)`, columns: cols });
   }
 
   // User overrides from the Open page. They win over every automatic decision.

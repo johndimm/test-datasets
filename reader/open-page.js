@@ -82,15 +82,16 @@ function autoAgg(c) {
 
 function usage(c, role, agg) {
   const list = c.kind === "list";
+  const ranged = c.kind === "number" && autoRole(c) === "dimension";
   const fp = {
-    dimension: list ? "checkboxes, + etc" : "checkboxes",
+    dimension: ranged ? "range slider" : list ? "checkboxes, + etc" : "checkboxes",
     both: "checkboxes",
     measure: "range slider",
     detail: c.kind === "image" ? "card image" : "detail",
     hidden: "—",
   }[role];
   const bd = {
-    dimension: list ? "group by, + etc" : "group by",
+    dimension: ranged ? "group by range" : list ? "group by, + etc" : "group by",
     both: `group by, ${agg || "AVG"}`,
     measure: `${agg || "AVG"}${c.bins && (c.cardinality || 0) >= 15 ? ", + range" : ""}`,
     detail: c.kind === "image" ? "image" : "detail",
