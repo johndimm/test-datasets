@@ -28,7 +28,8 @@ Related documents:
   - A FilterPanel card no longer inherits "broken image" from the item that held its position before a filter.
   - Amazon answers 400 to image URLs with a `/W/IMAGERENDERING…/` segment (183,479 of 551,585). The reader drops the segment and leaves the CSVs as they are. This explains the 2026-12-16 note blaming hotlink protection.
   - The reader decodes escapes in Python-style lists, so Bob Ross's `Midnight Black\r\n` counts as Midnight Black (317 paintings).
-- **Still open.** `chinook.csv` holds 1,000 of the 2,240 invoice lines. Breakdown never applies `imageBaseUrl` when it draws an image, so relative paths resolve against its own site: all 196 Horror posters checked in one detail view were broken.
+  - Breakdown applies `imageBaseUrl` when it draws an image, as FilterPanel does, so Horror posters show (196 of 196 in the detail view that had none). It isn't applied to stored values, because search looks in image columns.
+- **Still open.** `chinook.csv` holds 1,000 of the 2,240 invoice lines.
 
 ---
 
